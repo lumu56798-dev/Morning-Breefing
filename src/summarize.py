@@ -19,6 +19,9 @@ Regeln:
 - Jede Meldung im Briefing nennt mindestens eine Quell-ID aus der Liste (z. B. "T3", "H7").
 - Fasse Meldungen zum selben Ereignis aus beiden Quellen zusammen und nenne beide IDs.
 - Wähle die wichtigsten Ereignisse; Boulevard und Service-Themen weglassen.
+- Weltpolitik und Deutschland: nur die zwei bedeutendsten politischen Ereignisse.
+- Startup-Szene: nur Neuigkeiten über deutsche Startups (Finanzierungsrunden, Gründungen,
+  Übernahmen, Exits, Insolvenzen, neue Produkte). Keine Ratgeber, Kolumnen oder Stellenanzeigen.
 - Sachlich und neutral, deutsch, je Meldung: Titel (max. 8 Wörter) und 1–2 kurze Sätze.
 - Das gesamte Briefing soll in 2 Minuten lesbar sein (ca. 300–350 Wörter).
 - Gib das Ergebnis ausschließlich über das Werkzeug briefing_speichern zurück."""
@@ -97,6 +100,8 @@ def attach_sources(raw: dict, items: list[Item]) -> dict:
                     "title": entry["title"].strip(),
                     "text": (entry.get("text") or "").strip(),
                     "sources": [{"name": s.source, "url": s.url} for s in srcs],
+                    "channel": srcs[0].channel,
+                    "published": srcs[0].published,
                 }
             )
         if out:

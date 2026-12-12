@@ -12,8 +12,8 @@ import feedparser
 import requests
 
 from config import (
-    HANDELSBLATT_FEEDS,
     LOOKBACK_HOURS,
+    RSS_FEEDS,
     TAGESSCHAU_ENDPOINTS,
     TEASER_CHARS,
     USER_AGENT,
@@ -23,7 +23,7 @@ from config import (
 @dataclass
 class Item:
     id: str
-    source: str  # "Tagesschau" oder "Handelsblatt"
+    source: str  # z. B. "Tagesschau", "Handelsblatt", "deutsche-startups.de"
     channel: str  # z. B. "ausland", "Top-Themen"
     title: str
     teaser: str
@@ -101,25 +101,30 @@ def fetch_tagesschau(session: requests.Session, now: datetime) -> list[Item]:
     return items
 
 
-def fetch_handelsblatt(session: requests.Session, now: datetime) -> list[Item]:
+def fetch_rss(session: requests.Session, now: datetime) -> list[Item]:
     items: list[Item] = []
-    for channel, url, limit in HANDELSBLATT_FEEDS:
+    counters: dict[str, int] = {}
+    for source, channel, url, limit, prefix in RSS_FEEDS:
         try:
-            raw = session.get(url, timeout=20).content
-            feed = feedparser.parse(raw)
-        except Exception as exc:
-            print(f"[warn] Handelsblatt {channel}: {exc}")
+            resp = session.get(url, timeout=20)
+            resp.raise_for_status()
+            feed = feedparser.parse(resp.content)
+        except Exception as exc:  # eine Quelle fällt aus -> Rest läuft weiter
+            print(f"[warn] {source}: {exc}")
             continue
+        n = 0
         for e in feed.entries[:limit]:
             if not e.get("link") or not e.get("title"):
                 continue
-            dt = _parse_date(e.get("published"))
+            dt = _parse_date(e.get("published") or e.get("updated"))
             if not _recent(dt, now):
                 continue
+            counters[prefix] = counters.get(prefix, 0) + 1
+            n += 1
             items.append(
                 Item(
-                    id="",
-                    source="Handelsblatt",
+                    id=f"{prefix}{counters[prefix]}",
+                    source=source,
                     channel=channel,
                     title=_clean(e.get("title")),
                     teaser=_clean(e.get("summary")),
@@ -127,6 +132,7 @@ def fetch_handelsblatt(session: requests.Session, now: datetime) -> list[Item]:
                     published=dt.isoformat() if dt else "",
                 )
             )
+        print(f"[info] {source}: {n} Meldungen")
     return items
 
 
@@ -135,10 +141,8 @@ def fetch_all(now: datetime | None = None) -> list[Item]:
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
     ts = fetch_tagesschau(session, now)
-    hb = fetch_handelsblatt(session, now)
+    rss = fetch_rss(session, now)
     for i, it in enumerate(ts, 1):
         it.id = f"T{i}"
-    for i, it in enumerate(hb, 1):
-        it.id = f"H{i}"
-    print(f"[info] {len(ts)} Tagesschau- und {len(hb)} Handelsblatt-Meldungen")
-    return ts + hb
+    print(f"[info] Tagesschau: {len(ts)} Meldungen")
+    return ts + rss

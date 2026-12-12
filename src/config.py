@@ -17,16 +17,21 @@ TAGESSCHAU_ENDPOINTS = [
     ("Sport", "https://www.tagesschau.de/api2u/news/?ressort=sport", 8),
 ]
 
-HANDELSBLATT_FEEDS = [
-    ("Top-Themen", "https://www.handelsblatt.com/contentexport/feed/top-themen/", 25),
+# RSS-Feeds: (Quelle, Kanal, URL, max. Meldungen, ID-Präfix)
+RSS_FEEDS = [
+    ("Handelsblatt", "Top-Themen", "https://www.handelsblatt.com/contentexport/feed/top-themen/", 25, "H"),
+    # Startup-Szene Deutschland
+    ("deutsche-startups.de", "Startups", "https://www.deutsche-startups.de/feed/", 12, "S"),
+    ("Gründerszene", "Startups", "https://www.businessinsider.de/gruenderszene/feed/", 10, "G"),
 ]
 
 # Rubriken in der Reihenfolge, in der sie im Briefing erscheinen,
 # mit der maximalen Anzahl Meldungen je Rubrik.
 SECTIONS = [
-    ("Weltpolitik", 4),
-    ("Deutschland", 4),
+    ("Weltpolitik", 2),
+    ("Deutschland", 2),
     ("Wirtschaft & Märkte", 4),
+    ("Startup-Szene", 3),
     ("Sport & Gesellschaft", 3),
 ]
 
