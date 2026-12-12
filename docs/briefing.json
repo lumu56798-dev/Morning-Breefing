@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "lead": "Israel hat einen neuen Regierungschef, die Börsen geben nach, und der Bundestag beschließt die Pflegereform.",
+  "sections": [
+    {
+      "name": "Weltpolitik",
+      "items": [
+        {
+          "title": "Israel wählt neuen Regierungschef",
+          "text": "Das Parlament hat einen neuen Ministerpräsidenten bestimmt.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/beispiel-1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deutschland",
+      "items": [
+        {
+          "title": "Pflegereform beschlossen",
+          "text": "Das Spargesetz soll die Finanzlücke der Pflegeversicherung schließen.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/beispiel-2.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/beispiel-2.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wirtschaft & Märkte",
+      "items": [
+        {
+          "title": "Dax unter Druck",
+          "text": "Zinssorgen und Zweifel an KI-Investitionen drücken die Kurse.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/beispiel-1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sport & Gesellschaft",
+      "items": [
+        {
+          "title": "Schalke gewinnt beim HSV",
+          "text": "Im Freitagsspiel siegt Schalke 3:1.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/sport/beispiel-3.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

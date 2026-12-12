@@ -1,0 +1,50 @@
+name: Morgen-Briefing
+
+on:
+  schedule:
+    # GitHub rechnet in UTC. Zwei Termine decken Winter- und Sommerzeit ab;
+    # das Skript läuft nur, wenn es in Berlin gerade 6 Uhr ist.
+    # Startet um 6:10 Uhr, damit das Briefing trotz GitHub-Verzögerungen
+    # meist bis 6:30 Uhr fertig ist.
+    - cron: "10 5 * * *"   # Winterzeit (MEZ)
+    - cron: "10 4 * * *"   # Sommerzeit (MESZ)
+  workflow_dispatch:        # Button "Run workflow" für manuelle Läufe
+
+permissions:
+  contents: write
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Briefing erstellen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python src/main.py
+          else
+            python src/main.py --only-at 6
+          fi
+
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "briefing-bot"
+          git config user.email "briefing-bot@users.noreply.github.com"
+          git add docs data
+          git diff --cached --quiet || git commit -m "Briefing $(TZ=Europe/Berlin date +%F)"
+          git push

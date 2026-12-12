@@ -1,0 +1,22 @@
+{
+  "_hinweis": "Beispieldaten für den Demo-Modus. Kein echter Abruf, keine echte KI-Antwort.",
+  "items": [
+    {"id": "T1", "source": "Tagesschau", "channel": "ausland", "title": "Israel: Neuer Regierungschef gewählt", "teaser": "Das Parlament hat einen neuen Ministerpräsidenten gewählt.", "url": "https://www.tagesschau.de/ausland/beispiel-1.html", "published": "2026-12-11T18:00:00+01:00"},
+    {"id": "T2", "source": "Tagesschau", "channel": "inland", "title": "Bundestag: Pflegereform beschlossen", "teaser": "Das Spargesetz soll die Lücke in der Pflegeversicherung schließen.", "url": "https://www.tagesschau.de/inland/beispiel-2.html", "published": "2026-12-11T14:00:00+01:00"},
+    {"id": "T3", "source": "Tagesschau", "channel": "sport", "title": "Bundesliga: Schalke gewinnt beim HSV", "teaser": "Im Freitagsspiel siegt Schalke 3:1 in Hamburg.", "url": "https://www.tagesschau.de/sport/beispiel-3.html", "published": "2026-12-11T22:30:00+01:00"},
+    {"id": "H1", "source": "Handelsblatt", "channel": "Top-Themen", "title": "Dax rutscht zeitweise unter 25.000 Punkte", "teaser": "Zinssorgen und Zweifel an KI-Projekten belasten die Börsen.", "url": "https://www.handelsblatt.com/beispiel-1.html", "published": "2026-12-11T09:00:00+01:00"},
+    {"id": "H2", "source": "Handelsblatt", "channel": "Top-Themen", "title": "Bundestag beschließt Pflegereform", "teaser": "Die Koalition will den Beitrag stabil halten.", "url": "https://www.handelsblatt.com/beispiel-2.html", "published": "2026-12-11T15:00:00+01:00"}
+  ],
+  "model_answer": {
+    "lead": "Israel hat einen neuen Regierungschef, die Börsen geben nach, und der Bundestag beschließt die Pflegereform.",
+    "sections": [
+      {"name": "Weltpolitik", "items": [{"title": "Israel wählt neuen Regierungschef", "text": "Das Parlament hat einen neuen Ministerpräsidenten bestimmt.", "sources": ["T1"]}]},
+      {"name": "Deutschland", "items": [
+        {"title": "Pflegereform beschlossen", "text": "Das Spargesetz soll die Finanzlücke der Pflegeversicherung schließen.", "sources": ["T2", "H2"]},
+        {"title": "Diese Meldung hat keine gültige Quelle", "text": "Sie muss vom Skript entfernt werden.", "sources": ["X9"]}
+      ]},
+      {"name": "Wirtschaft & Märkte", "items": [{"title": "Dax unter Druck", "text": "Zinssorgen und Zweifel an KI-Investitionen drücken die Kurse.", "sources": ["H1"]}]},
+      {"name": "Sport & Gesellschaft", "items": [{"title": "Schalke gewinnt beim HSV", "text": "Im Freitagsspiel siegt Schalke 3:1.", "sources": ["T3"]}]}
+    ]
+  }
+}
