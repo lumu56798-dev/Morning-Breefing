@@ -21,7 +21,42 @@ Regeln:
 - Wähle die wichtigsten Ereignisse; Boulevard und Service-Themen weglassen.
 - Sachlich und neutral, deutsch, je Meldung: Titel (max. 8 Wörter) und 1–2 kurze Sätze.
 - Das gesamte Briefing soll in 2 Minuten lesbar sein (ca. 300–350 Wörter).
-- Antworte nur mit JSON, ohne Erklärtext."""
+- Gib das Ergebnis ausschließlich über das Werkzeug briefing_speichern zurück."""
+
+
+BRIEFING_TOOL = {
+    "name": "briefing_speichern",
+    "description": "Speichert das fertige Morgen-Briefing.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "lead": {"type": "string", "description": "1–2 Sätze: das Wichtigste des Tages"},
+            "sections": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "name": {"type": "string", "enum": [name for name, _ in SECTIONS]},
+                        "items": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "title": {"type": "string"},
+                                    "text": {"type": "string"},
+                                    "sources": {"type": "array", "items": {"type": "string"}},
+                                },
+                                "required": ["title", "text", "sources"],
+                            },
+                        },
+                    },
+                    "required": ["name", "items"],
+                },
+            },
+        },
+        "required": ["lead", "sections"],
+    },
+}
 
 
 def build_prompt(items: list[Item]) -> str:
@@ -32,11 +67,7 @@ def build_prompt(items: list[Item]) -> str:
     return f"""Rubriken:
 {sections}
 
-Antwortformat:
-{{"lead": "1–2 Sätze: das Wichtigste des Tages",
-  "sections": [{{"name": "<Rubrik>", "items": [{{"title": "...", "text": "...", "sources": ["T1"]}}]}}]}}
-
-Meldungen:
+Meldungen (ID | Quelle | Ressort | Titel | Teaser):
 {lines}"""
 
 
@@ -83,18 +114,28 @@ def summarize(items: list[Item]) -> tuple[dict, dict]:
     prompt = build_prompt(items)
     last_error = None
     usage = {"input_tokens": 0, "output_tokens": 0}
-    for _ in range(2):  # ein Wiederholungsversuch, falls das JSON kaputt ist
+    for _ in range(2):  # ein Wiederholungsversuch bei Problemen
+        # Tool-Aufruf mit festem Schema: Die API liefert garantiert gültiges JSON.
         msg = client.messages.create(
             model=MODEL,
             max_tokens=MAX_OUTPUT_TOKENS,
             system=SYSTEM_PROMPT,
+            tools=[BRIEFING_TOOL],
+            tool_choice={"type": "tool", "name": BRIEFING_TOOL["name"]},
             messages=[{"role": "user", "content": prompt}],
         )
         usage["input_tokens"] += msg.usage.input_tokens
         usage["output_tokens"] += msg.usage.output_tokens
-        text = "".join(b.text for b in msg.content if b.type == "text")
         try:
-            return attach_sources(_extract_json(text), items), usage
-        except (ValueError, json.JSONDecodeError) as exc:
+            block = next(b for b in msg.content if b.type == "tool_use")
+            raw = block.input
+            if isinstance(raw, str):
+                raw = _extract_json(raw)
+            briefing = attach_sources(raw, items)
+            if not briefing["sections"]:
+                raise ValueError("Antwort enthielt keine Meldungen mit gültiger Quelle")
+            return briefing, usage
+        except (StopIteration, ValueError, json.JSONDecodeError) as exc:
             last_error = exc
+            print(f"[warn] Versuch fehlgeschlagen: {exc}; stop_reason={msg.stop_reason}")
     raise RuntimeError(f"Zusammenfassung fehlgeschlagen: {last_error}")
