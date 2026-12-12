@@ -1,13 +1,13 @@
 {
   "date": "2026-12-12",
-  "lead": "Klingbeil verzichtet auf eine erneute Kandidatur für den SPD-Vorsitz, und Putin stimmt laut Trump zwei Feuerpausen zu. Der Bundestag beschließt die Pflegereform.",
+  "lead": "Klingbeil verzichtet auf eine erneute Kandidatur für den SPD-Vorsitz, und der Bundestag beschließt die schwarz-rote Pflegereform. Im Ukraine-Krieg kündigt Trump laut eigenen Angaben Feuerpausen an.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Feuerpausen im Ukraine-Krieg vereinbart",
-          "text": "Putin stimmt laut Trump zwei Feuerpausen zu, auch Selenskyj unterstützt die Pläne. Die Waffen sollen rund um den Jahreswechsel schweigen.",
+          "title": "Trump: Putin stimmt zwei Feuerpausen zu",
+          "text": "Laut Trump hat Putin zwei Feuerpausen im Ukraine-Krieg zugestimmt. Selenskyj unterstützt die Pläne laut Handelsblatt.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -17,37 +17,21 @@
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-begrenzten-waffenruhen-zu/100277194.html"
             }
-          ]
-        },
-        {
-          "title": "Autoexplosion und Angriffe in der Ukraine",
-          "text": "In Kiew starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus. Bei Angriffen auf Busse gab es ebenfalls Tote.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
-            }
-          ]
+          ],
+          "channel": "ausland",
+          "published": "2026-12-11T22:31:20.106000+01:00"
         },
         {
           "title": "EU verbannt russische Teams aus Sportwettbewerben",
-          "text": "Ein neues Sanktionspaket sieht den Ausschluss russischer Teams vor. Die EU-Staaten einigten sich in Brüssel darauf.",
+          "text": "Ein neues Sanktionspaket der EU sieht vor, russische Teams aus Sportwettbewerben auszuschließen. Die EU-Staaten einigten sich in Brüssel.",
           "sources": [
             {
               "name": "Tagesschau",
               "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
             }
-          ]
-        },
-        {
-          "title": "Glückwünsche zum Regierungswechsel in Israel",
-          "text": "Staatschefs in der EU hoffen mit dem Regierungswechsel auf einen neuen politischen Kurs und Annäherung.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html"
-            }
-          ]
+          ],
+          "channel": "ausland",
+          "published": "2026-12-11T19:47:14.909000+01:00"
         }
       ]
     },
@@ -55,8 +39,8 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "SPD-Chef Klingbeil tritt nicht wieder an",
-          "text": "Klingbeil kandidiert auf dem Parteitag im Januar nicht erneut für den Vorsitz. Er zieht damit Konsequenzen aus interner Kritik.",
+          "title": "Klingbeil verzichtet auf erneute Kandidatur",
+          "text": "SPD-Chef Lars Klingbeil kandidiert auf dem Parteitag im Januar nicht wieder für den Vorsitz. Er zieht Konsequenzen aus interner Kritik.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -66,11 +50,13 @@
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/politik/deutschland/spd-lars-klingbeil-zieht-sich-von-parteivorsitz-zurueck/100277168.html"
             }
-          ]
+          ],
+          "channel": "inland",
+          "published": "2026-12-11T19:45:03.537000+01:00"
         },
         {
           "title": "Bundestag beschließt Pflegereform",
-          "text": "Die schwarz-rote Reform soll eine Milliardenlücke in der Pflegeversicherung schließen. Sie wurde nach langem Ringen verabschiedet.",
+          "text": "Der Bundestag hat die schwarz-rote Pflegereform beschlossen. Sie soll eine Milliardenlücke in der Pflegeversicherung schließen.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -80,27 +66,9 @@
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/politik/deutschland/pflegereform-wer-kuenftig-fuer-die-steigenden-kosten-in-der-pflege-aufkommt/100274497.html"
             }
-          ]
-        },
-        {
-          "title": "Wohngelderhöhung entfällt 2027",
-          "text": "Der Bundestag entschied, dass das Wohngeld 2027 nicht wie üblich alle zwei Jahre erhöht wird.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
-            }
-          ]
-        },
-        {
-          "title": "Hinweise auf Anschlagsplan in Köln",
-          "text": "Die Polizei hat einen Mann in Gewahrsam genommen, der Bezüge zum IS haben soll. Die Hintergründe werden noch geprüft.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www1.wdr.de/anschlagsziel-weihnachtsmarkt-koelner-polizei-nimmt-iraker-in-langzeitgewahrsam-100.html"
-            }
-          ]
+          ],
+          "channel": "inland",
+          "published": "2026-12-11T12:27:09.035000+01:00"
         }
       ]
     },
@@ -108,44 +76,97 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Zweifel am KI-Boom verunsichern Anleger",
-          "text": "Der Stopp eines US-Rechenzentrumsprojekts belastet die Stimmung. Die Folgen reichen laut Handelsblatt über Chip-Aktien hinaus.",
+          "title": "Anleger verunsichert durch KI-Projektstopp",
+          "text": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger weltweit. Die Folgen reichen laut Handelsblatt über Chip-Aktien hinaus.",
           "sources": [
             {
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
             }
-          ]
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-11T16:08:00+00:00"
         },
         {
-          "title": "USA wollen Chip-Exporte nach China beschränken",
-          "text": "Dem Chipausrüster ASML drohen massive Umsatzeinbußen. Auch deutsche Firmen könnten betroffen sein.",
+          "title": "USA planen Exportverbot für Chiptechnik",
+          "text": "Der US-Kongress will den Export von Halbleitertechnik nach China beschränken. Dem Chipausrüster ASML drohen dadurch massive Umsatzeinbußen.",
           "sources": [
             {
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/technik/it-internet/asml-usa-bremsen-europas-wertvollsten-konzern-aus/100276715.html"
             }
-          ]
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-11T16:57:16+00:00"
         },
         {
           "title": "Spritpreisdeckel ersetzt Tankrabatt",
-          "text": "Der Tankrabatt endet, der Spritpreisdeckel kommt. Was sich an der Tankstelle ändert, zeigt die Tagesschau.",
+          "text": "Der Tankrabatt endet, der Spritpreisdeckel kommt. Die Tagesschau erläutert die Änderungen an der Tankstelle.",
           "sources": [
             {
               "name": "Tagesschau",
               "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
             }
-          ]
+          ],
+          "channel": "wirtschaft",
+          "published": "2026-12-11T12:32:04.587000+01:00"
         },
         {
           "title": "Vonovia wickelt Neubautochter Buwog ab",
-          "text": "Deutschlands größter Vermieter gibt sein Neubaugeschäft auf und richtet das Projektgeschäft neu aus.",
+          "text": "Deutschlands größter Vermieter beendet das Neubaugeschäft der Tochter Buwog in Deutschland. Der Konzern richtet sein Projektgeschäft neu aus.",
           "sources": [
             {
               "name": "Handelsblatt",
               "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html"
             }
-          ]
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-11T13:06:54+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Startup-Szene",
+      "items": [
+        {
+          "title": "Black Forest Labs übernimmt Mimic",
+          "text": "Das Münchner KI-Startup Black Forest Labs übernimmt das Schweizer Robotik-Start-up Mimic. Ein Handelsblatt-Kommentar sieht darin ein Beispiel für Europas Stärke im Tech-Wettbewerb.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-zukauf-der-europas-tech-problem-loesen-koennte/100276775.html"
+            },
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/11/hellofresh-spin-offs-microagi-wefox-black-forest-labs-mimic-kenjo/"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-11T18:53:00+00:00"
+        },
+        {
+          "title": "WorkMotion gehört zu Upwork",
+          "text": "Das Berliner HR-Startup WorkMotion ist laut Interview Teil des US-Konzerns Upwork. Der Exit wird mit 130 Millionen beziffert.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/11/wir-hatten-ueberhaupt-nicht-vor-zu-verkaufen/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-11T10:55:00+00:00"
+        },
+        {
+          "title": "Wefox sucht neue Mehrheitseigner",
+          "text": "Der Versicherer Wefox sucht laut Startup-Ticker neue Mehrheitseigner. Auch microagi steht vor dem Aufstieg zum Unicorn.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/11/hellofresh-spin-offs-microagi-wefox-black-forest-labs-mimic-kenjo/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-11T06:55:00+00:00"
         }
       ]
     },
@@ -153,34 +174,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Handball-EM: Deutsche Frauen gewinnen klar",
-          "text": "Die deutschen Handballerinnen setzten sich gegen Polen deutlich durch.",
+          "title": "Schalke siegt 3:1 gegen HSV",
+          "text": "Schalke beendet die Sieglos-Serie mit einem 3:1 gegen den HSV.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html"
+              "url": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html"
             }
-          ]
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-11T23:45:02.854000+01:00"
         },
         {
-          "title": "Biathlon: Samuelsson gewinnt knapp",
-          "text": "In Le Grand Bornand besiegte Samuelsson Wright um Haaresbreite.",
+          "title": "Festnahme nach Hinweisen auf Anschlag in Köln",
+          "text": "In Nordrhein-Westfalen hat die Polizei einen Mann in Gewahrsam genommen. Er soll Bezüge zum IS haben, die Hintergründe werden noch geprüft.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/biathlon/samuelsson-besiegt-wright-um-haaresbreite,le-grand-bornand-sprint-maenner-100.html"
+              "url": "https://www1.wdr.de/anschlagsziel-weihnachtsmarkt-koelner-polizei-nimmt-iraker-in-langzeitgewahrsam-100.html"
             }
-          ]
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-11T17:40:00+01:00"
         },
         {
-          "title": "El Niño verschärft Wetterextreme",
-          "text": "Die Auswirkungen des El Niño sind schon jetzt verheerend, sein Höhepunkt steht noch aus.",
+          "title": "Autoexplosion in Kiew",
+          "text": "Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen. Die Justiz geht von Terror aus.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
             }
-          ]
+          ],
+          "channel": "ausland",
+          "published": "2026-12-11T16:31:26.724000+01:00"
         }
       ]
     }
