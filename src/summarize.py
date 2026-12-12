@@ -22,6 +22,9 @@ Regeln:
 - Weltpolitik und Deutschland: nur die zwei bedeutendsten politischen Ereignisse.
 - Startup-Szene: nur Neuigkeiten über deutsche Startups (Finanzierungsrunden, Gründungen,
   Übernahmen, Exits, Insolvenzen, neue Produkte). Keine Ratgeber, Kolumnen oder Stellenanzeigen.
+- Sport & Gesellschaft: Sport, Wissenschaft, Kultur und Gesellschaft. Keine Kriege, Anschläge,
+  Kriminalität oder Politik; diese gehören in Weltpolitik bzw. Deutschland oder entfallen.
+- Jede Meldung erscheint nur in einer Rubrik.
 - Sachlich und neutral, deutsch, je Meldung: Titel (max. 8 Wörter) und 1–2 kurze Sätze.
 - Das gesamte Briefing soll in 2 Minuten lesbar sein (ca. 300–350 Wörter).
 - Gib das Ergebnis ausschließlich über das Werkzeug briefing_speichern zurück."""
