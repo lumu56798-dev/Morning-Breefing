@@ -1,17 +1,51 @@
 {
   "date": "2026-12-12",
-  "lead": "Israel hat einen neuen Regierungschef, die Börsen geben nach, und der Bundestag beschließt die Pflegereform.",
+  "lead": "Klingbeil verzichtet auf eine erneute Kandidatur für den SPD-Vorsitz, und Putin stimmt laut Trump zwei Feuerpausen zu. Der Bundestag beschließt die Pflegereform.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Israel wählt neuen Regierungschef",
-          "text": "Das Parlament hat einen neuen Ministerpräsidenten bestimmt.",
+          "title": "Feuerpausen im Ukraine-Krieg vereinbart",
+          "text": "Putin stimmt laut Trump zwei Feuerpausen zu, auch Selenskyj unterstützt die Pläne. Die Waffen sollen rund um den Jahreswechsel schweigen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/beispiel-1.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-begrenzten-waffenruhen-zu/100277194.html"
+            }
+          ]
+        },
+        {
+          "title": "Autoexplosion und Angriffe in der Ukraine",
+          "text": "In Kiew starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus. Bei Angriffen auf Busse gab es ebenfalls Tote.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+            }
+          ]
+        },
+        {
+          "title": "EU verbannt russische Teams aus Sportwettbewerben",
+          "text": "Ein neues Sanktionspaket sieht den Ausschluss russischer Teams vor. Die EU-Staaten einigten sich in Brüssel darauf.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
+            }
+          ]
+        },
+        {
+          "title": "Glückwünsche zum Regierungswechsel in Israel",
+          "text": "Staatschefs in der EU hoffen mit dem Regierungswechsel auf einen neuen politischen Kurs und Annäherung.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html"
             }
           ]
         }
@@ -21,16 +55,50 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Pflegereform beschlossen",
-          "text": "Das Spargesetz soll die Finanzlücke der Pflegeversicherung schließen.",
+          "title": "SPD-Chef Klingbeil tritt nicht wieder an",
+          "text": "Klingbeil kandidiert auf dem Parteitag im Januar nicht erneut für den Vorsitz. Er zieht damit Konsequenzen aus interner Kritik.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/beispiel-2.html"
+              "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/beispiel-2.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/spd-lars-klingbeil-zieht-sich-von-parteivorsitz-zurueck/100277168.html"
+            }
+          ]
+        },
+        {
+          "title": "Bundestag beschließt Pflegereform",
+          "text": "Die schwarz-rote Reform soll eine Milliardenlücke in der Pflegeversicherung schließen. Sie wurde nach langem Ringen verabschiedet.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/pflegereform-wer-kuenftig-fuer-die-steigenden-kosten-in-der-pflege-aufkommt/100274497.html"
+            }
+          ]
+        },
+        {
+          "title": "Wohngelderhöhung entfällt 2027",
+          "text": "Der Bundestag entschied, dass das Wohngeld 2027 nicht wie üblich alle zwei Jahre erhöht wird.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+            }
+          ]
+        },
+        {
+          "title": "Hinweise auf Anschlagsplan in Köln",
+          "text": "Die Polizei hat einen Mann in Gewahrsam genommen, der Bezüge zum IS haben soll. Die Hintergründe werden noch geprüft.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www1.wdr.de/anschlagsziel-weihnachtsmarkt-koelner-polizei-nimmt-iraker-in-langzeitgewahrsam-100.html"
             }
           ]
         }
@@ -40,12 +108,42 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Dax unter Druck",
-          "text": "Zinssorgen und Zweifel an KI-Investitionen drücken die Kurse.",
+          "title": "Zweifel am KI-Boom verunsichern Anleger",
+          "text": "Der Stopp eines US-Rechenzentrumsprojekts belastet die Stimmung. Die Folgen reichen laut Handelsblatt über Chip-Aktien hinaus.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/beispiel-1.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
+            }
+          ]
+        },
+        {
+          "title": "USA wollen Chip-Exporte nach China beschränken",
+          "text": "Dem Chipausrüster ASML drohen massive Umsatzeinbußen. Auch deutsche Firmen könnten betroffen sein.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/technik/it-internet/asml-usa-bremsen-europas-wertvollsten-konzern-aus/100276715.html"
+            }
+          ]
+        },
+        {
+          "title": "Spritpreisdeckel ersetzt Tankrabatt",
+          "text": "Der Tankrabatt endet, der Spritpreisdeckel kommt. Was sich an der Tankstelle ändert, zeigt die Tagesschau.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
+            }
+          ]
+        },
+        {
+          "title": "Vonovia wickelt Neubautochter Buwog ab",
+          "text": "Deutschlands größter Vermieter gibt sein Neubaugeschäft auf und richtet das Projektgeschäft neu aus.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html"
             }
           ]
         }
@@ -55,12 +153,32 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Schalke gewinnt beim HSV",
-          "text": "Im Freitagsspiel siegt Schalke 3:1.",
+          "title": "Handball-EM: Deutsche Frauen gewinnen klar",
+          "text": "Die deutschen Handballerinnen setzten sich gegen Polen deutlich durch.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/sport/beispiel-3.html"
+              "url": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html"
+            }
+          ]
+        },
+        {
+          "title": "Biathlon: Samuelsson gewinnt knapp",
+          "text": "In Le Grand Bornand besiegte Samuelsson Wright um Haaresbreite.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/biathlon/samuelsson-besiegt-wright-um-haaresbreite,le-grand-bornand-sprint-maenner-100.html"
+            }
+          ]
+        },
+        {
+          "title": "El Niño verschärft Wetterextreme",
+          "text": "Die Auswirkungen des El Niño sind schon jetzt verheerend, sein Höhepunkt steht noch aus.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
             }
           ]
         }
