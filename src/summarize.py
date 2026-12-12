@@ -137,5 +137,9 @@ def summarize(items: list[Item]) -> tuple[dict, dict]:
             return briefing, usage
         except (StopIteration, ValueError, json.JSONDecodeError) as exc:
             last_error = exc
-            print(f"[warn] Versuch fehlgeschlagen: {exc}; stop_reason={msg.stop_reason}")
+            print(f"[warn] Versuch fehlgeschlagen: {exc}; stop_reason={msg.stop_reason}; "
+                  f"usage={msg.usage.input_tokens}/{msg.usage.output_tokens}; "
+                  f"blocks={[b.type for b in msg.content]}")
+            for b in msg.content:
+                print("[debug]", str(getattr(b, "input", getattr(b, "text", "")))[:600])
     raise RuntimeError(f"Zusammenfassung fehlgeschlagen: {last_error}")

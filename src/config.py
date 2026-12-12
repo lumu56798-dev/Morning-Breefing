@@ -4,7 +4,7 @@ TIMEZONE = "Europe/Berlin"
 
 # Sprachmodell: klein und günstig reicht für eine Zusammenfassung völlig.
 MODEL = "claude-haiku-5-5"
-MAX_OUTPUT_TOKENS = 1500
+MAX_OUTPUT_TOKENS = 4000
 
 # Nur Meldungen der letzten X Stunden berücksichtigen ("Vortag").
 LOOKBACK_HOURS = 26
