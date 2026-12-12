@@ -1,13 +1,29 @@
 {
   "date": "2026-12-12",
-  "lead": "Klingbeil verzichtet auf eine erneute Kandidatur für den SPD-Vorsitz, und der Bundestag beschließt die schwarz-rote Pflegereform. Im Ukraine-Krieg kündigt Trump laut eigenen Angaben Feuerpausen an.",
+  "lead": "US-Kongress verhindert Shutdown, Putin und Selenskyj stimmen begrenzten Waffenruhen zu. In Deutschland gibt der Bundestag die Pflegereform frei und Lars Klingbeil verzichtet auf den SPD-Vorsitz.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Trump: Putin stimmt zwei Feuerpausen zu",
-          "text": "Laut Trump hat Putin zwei Feuerpausen im Ukraine-Krieg zugestimmt. Selenskyj unterstützt die Pläne laut Handelsblatt.",
+          "title": "US-Kongress beschließt Haushalt",
+          "text": "Der US-Senat verhinderte einen drohenden Stillstand der Regierungsgeschäfte. Trump hatte zuvor mit Truppenabzug gedroht.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/usa-us-kongress-beschliesst-haushalt-kurz-vor-ablauf-der-frist/100277226.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-12T04:46:39.528000+01:00"
+        },
+        {
+          "title": "Waffenruhen im Ukraine-Krieg vereinbart",
+          "text": "Laut Trump stimmt Putin zwei Feuerpausen zu, Selenskyj unterstützt die Pläne. Die Waffen sollen rund um den Jahreswechsel schweigen.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -20,18 +36,6 @@
           ],
           "channel": "ausland",
           "published": "2026-12-11T22:31:20.106000+01:00"
-        },
-        {
-          "title": "EU verbannt russische Teams aus Sportwettbewerben",
-          "text": "Ein neues Sanktionspaket der EU sieht vor, russische Teams aus Sportwettbewerben auszuschließen. Die EU-Staaten einigten sich in Brüssel.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-11T19:47:14.909000+01:00"
         }
       ]
     },
@@ -39,8 +43,20 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Klingbeil verzichtet auf erneute Kandidatur",
-          "text": "SPD-Chef Lars Klingbeil kandidiert auf dem Parteitag im Januar nicht wieder für den Vorsitz. Er zieht Konsequenzen aus interner Kritik.",
+          "title": "Bundestag beschließt Pflegereform",
+          "text": "Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+            }
+          ],
+          "channel": "inland",
+          "published": "2026-12-11T12:27:09.035000+01:00"
+        },
+        {
+          "title": "Klingbeil kandidiert nicht erneut für SPD-Vorsitz",
+          "text": "Er verzichtet auf den Vorsitz beim Parteitag im Januar. Damit zieht er Konsequenzen aus interner Kritik.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -53,22 +69,6 @@
           ],
           "channel": "inland",
           "published": "2026-12-11T19:45:03.537000+01:00"
-        },
-        {
-          "title": "Bundestag beschließt Pflegereform",
-          "text": "Der Bundestag hat die schwarz-rote Pflegereform beschlossen. Sie soll eine Milliardenlücke in der Pflegeversicherung schließen.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/pflegereform-wer-kuenftig-fuer-die-steigenden-kosten-in-der-pflege-aufkommt/100274497.html"
-            }
-          ],
-          "channel": "inland",
-          "published": "2026-12-11T12:27:09.035000+01:00"
         }
       ]
     },
@@ -76,20 +76,24 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Anleger verunsichert durch KI-Projektstopp",
-          "text": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger weltweit. Die Folgen reichen laut Handelsblatt über Chip-Aktien hinaus.",
+          "title": "Cyberangriffe auf Billigflieger",
+          "text": "Hacker erbeuteten Daten von mehr als 575.000 Kunden von Ryanair, Wizz Air und Jet2. Betroffen ist der Zahlungsdienstleister Apexx.",
           "sources": [
             {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+            },
+            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
+              "url": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-11T16:08:00+00:00"
+          "channel": "wirtschaft",
+          "published": "2026-12-12T05:00:25.869000+01:00"
         },
         {
-          "title": "USA planen Exportverbot für Chiptechnik",
-          "text": "Der US-Kongress will den Export von Halbleitertechnik nach China beschränken. Dem Chipausrüster ASML drohen dadurch massive Umsatzeinbußen.",
+          "title": "Exportverbot bremst ASML",
+          "text": "Der US-Kongress will den Export von Halbleitertechnik nach China beschränken. Dem niederländischen Chipausrüster drohen massive Umsatzeinbußen.",
           "sources": [
             {
               "name": "Handelsblatt",
@@ -100,28 +104,28 @@
           "published": "2026-12-11T16:57:16+00:00"
         },
         {
-          "title": "Spritpreisdeckel ersetzt Tankrabatt",
-          "text": "Der Tankrabatt endet, der Spritpreisdeckel kommt. Die Tagesschau erläutert die Änderungen an der Tankstelle.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
-            }
-          ],
-          "channel": "wirtschaft",
-          "published": "2026-12-11T12:32:04.587000+01:00"
-        },
-        {
-          "title": "Vonovia wickelt Neubautochter Buwog ab",
-          "text": "Deutschlands größter Vermieter beendet das Neubaugeschäft der Tochter Buwog in Deutschland. Der Konzern richtet sein Projektgeschäft neu aus.",
+          "title": "Neue Angst um den KI-Boom",
+          "text": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger. Die Folgen reichen über Chip-Aktien hinaus.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-11T13:06:54+00:00"
+          "published": "2026-12-11T16:08:00+00:00"
+        },
+        {
+          "title": "Moody's senkt Ausblick für Finnland",
+          "text": "Die Ratingagentur sieht die Haushaltslage angespannt und stuft den Ausblick auf negativ.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/bonitaet-moodys-senkt-ausblick-fuer-finnland-auf-negativ/100277212.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-11T23:04:04+00:00"
         }
       ]
     },
@@ -130,7 +134,7 @@
       "items": [
         {
           "title": "Black Forest Labs übernimmt Mimic",
-          "text": "Das Münchner KI-Startup Black Forest Labs übernimmt das Schweizer Robotik-Start-up Mimic. Ein Handelsblatt-Kommentar sieht darin ein Beispiel für Europas Stärke im Tech-Wettbewerb.",
+          "text": "Das Münchner Startup kauft das Schweizer Robotik-Startup Mimic. Der Zukauf soll Europas Tech-Problem adressieren.",
           "sources": [
             {
               "name": "Handelsblatt",
@@ -145,8 +149,8 @@
           "published": "2026-12-11T18:53:00+00:00"
         },
         {
-          "title": "WorkMotion gehört zu Upwork",
-          "text": "Das Berliner HR-Startup WorkMotion ist laut Interview Teil des US-Konzerns Upwork. Der Exit wird mit 130 Millionen beziffert.",
+          "title": "WorkMotion geht an Upwork",
+          "text": "Das Berliner HR-Startup gehört nun zum US-Konzern Upwork. Der Exit wird mit 130 Millionen beziffert.",
           "sources": [
             {
               "name": "deutsche-startups.de",
@@ -158,7 +162,7 @@
         },
         {
           "title": "Wefox sucht neue Mehrheitseigner",
-          "text": "Der Versicherer Wefox sucht laut Startup-Ticker neue Mehrheitseigner. Auch microagi steht vor dem Aufstieg zum Unicorn.",
+          "text": "Der Versicherungs-Startup sucht laut Ticker neue Mehrheitseigner.",
           "sources": [
             {
               "name": "deutsche-startups.de",
@@ -174,8 +178,32 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Schalke siegt 3:1 gegen HSV",
-          "text": "Schalke beendet die Sieglos-Serie mit einem 3:1 gegen den HSV.",
+          "title": "EU verbannt russische Teams aus Wettbewerben",
+          "text": "Ein neues Sanktionspaket sieht vor, dass russische Teams aus Sportwettbewerben ausgeschlossen werden.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-11T19:47:14.909000+01:00"
+        },
+        {
+          "title": "El Niño verschärft Wetterextreme",
+          "text": "Die Auswirkungen des Wetterphänomens sind bereits verheerend, der Höhepunkt steht noch aus.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+            }
+          ],
+          "channel": "wissen",
+          "published": "2026-12-11T20:02:27.105000+01:00"
+        },
+        {
+          "title": "Schalke beendet Sieglos-Serie",
+          "text": "Die Königsblauen gewannen 3:1 gegen den HSV und beendeten ihre Serie ohne Sieg.",
           "sources": [
             {
               "name": "Tagesschau",
@@ -184,30 +212,6 @@
           ],
           "channel": "Startseite",
           "published": "2026-12-11T23:45:02.854000+01:00"
-        },
-        {
-          "title": "Festnahme nach Hinweisen auf Anschlag in Köln",
-          "text": "In Nordrhein-Westfalen hat die Polizei einen Mann in Gewahrsam genommen. Er soll Bezüge zum IS haben, die Hintergründe werden noch geprüft.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www1.wdr.de/anschlagsziel-weihnachtsmarkt-koelner-polizei-nimmt-iraker-in-langzeitgewahrsam-100.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-11T17:40:00+01:00"
-        },
-        {
-          "title": "Autoexplosion in Kiew",
-          "text": "Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen. Die Justiz geht von Terror aus.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-11T16:31:26.724000+01:00"
         }
       ]
     }
