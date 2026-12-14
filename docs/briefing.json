@@ -1,41 +1,37 @@
 {
-  "date": "2026-12-12",
-  "lead": "US-Kongress verhindert Shutdown, Putin und Selenskyj stimmen begrenzten Waffenruhen zu. In Deutschland gibt der Bundestag die Pflegereform frei und Lars Klingbeil verzichtet auf den SPD-Vorsitz.",
+  "date": "2026-12-14",
+  "lead": "Die Explosion in einer serbischen Munitionsfabrik fordert Dutzende Opfer, und die Nato plant einen Raketen-Pool für die Ukraine. In Deutschland sorgt die AfD in Sachsen-Anhalt für Debatten.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "US-Kongress beschließt Haushalt",
-          "text": "Der US-Senat verhinderte einen drohenden Stillstand der Regierungsgeschäfte. Trump hatte zuvor mit Truppenabzug gedroht.",
+          "title": "Explosion in Munitionsfabrik: 13 Tote in Serbien",
+          "text": "Bei Detonationen in einer Munitionsfabrik starben 13 Menschen, rund 1800 wurden verletzt. Serbien hat eine Staatstrauer ausgerufen.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html"
             },
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-us-kongress-beschliesst-haushalt-kurz-vor-ablauf-der-frist/100277226.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-12T04:46:39.528000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-13T14:16:49+00:00"
         },
         {
-          "title": "Waffenruhen im Ukraine-Krieg vereinbart",
-          "text": "Laut Trump stimmt Putin zwei Feuerpausen zu, Selenskyj unterstützt die Pläne. Die Waffen sollen rund um den Jahreswechsel schweigen.",
+          "title": "Nato plant Raketen-Pool für Kiew",
+          "text": "Eine geheime Nato-Initiative soll die Ukraine besser gegen ballistische Raketen Russlands schützen. Das Handelsblatt berichtet über Details.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
-            },
-            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-begrenzten-waffenruhen-zu/100277194.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-11T22:31:20.106000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-14T03:06:36+00:00"
         }
       ]
     },
@@ -43,32 +39,36 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Bundestag beschließt Pflegereform",
-          "text": "Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen.",
+          "title": "Sachsen-Anhalt: Unsicherheit in den Ministerien",
+          "text": "Seit der Regierungsübernahme der AfD herrscht in den Ministerien große Unsicherheit. Die geplanten Umbaupläne sorgen für Reaktionen.",
           "sources": [
             {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-die-afd-uebernimmt-und-die-ministerien-muessen-sich-neu-sortieren/100276525.html"
+            },
+            {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
             }
           ],
-          "channel": "inland",
-          "published": "2026-12-11T12:27:09.035000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-13T06:53:35+00:00"
         },
         {
-          "title": "Klingbeil kandidiert nicht erneut für SPD-Vorsitz",
-          "text": "Er verzichtet auf den Vorsitz beim Parteitag im Januar. Damit zieht er Konsequenzen aus interner Kritik.",
+          "title": "SPD-Vorsitz: Unterstützung für Heil",
+          "text": "Der SPD-Arbeitnehmerflügel unterstützt Hubertus Heil als Co-Parteichef. Auch Burkhard Jung wird als Kandidat genannt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/spd-lars-klingbeil-zieht-sich-von-parteivorsitz-zurueck/100277168.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-wachsender-zuspruch-fuer-burkhard-jung-als-neuen-spdparteichef/100137034.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-11T19:45:03.537000+01:00"
+          "published": "2026-12-14T03:08:56.221000+01:00"
         }
       ]
     },
@@ -76,56 +76,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Cyberangriffe auf Billigflieger",
-          "text": "Hacker erbeuteten Daten von mehr als 575.000 Kunden von Ryanair, Wizz Air und Jet2. Betroffen ist der Zahlungsdienstleister Apexx.",
+          "title": "Merkur Bank in München wird gestützt",
+          "text": "Der Einlagensicherungsfonds muss mit 175 Millionen Euro einspringen. Grund sind Probleme im Immobiliengeschäft.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-13T21:28:33+00:00"
+        },
+        {
+          "title": "Dollar-Rally weckt Sorgen",
+          "text": "Der anhaltende Anstieg des Dollars löst Sorgen unter Marktexperten aus. Die Deutsche Bank zieht Parallelen zur Internetblase.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-13T13:22:03+00:00"
+        },
+        {
+          "title": "Bahn: Neue Verbindungen zum Fahrplanwechsel",
+          "text": "Mit dem Fahrplanwechsel sollen weniger Umstiege und mehr Verbindungen ins Ausland kommen. Zugleich gibt es Baustellen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html"
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html"
             }
           ],
           "channel": "wirtschaft",
-          "published": "2026-12-12T05:00:25.869000+01:00"
+          "published": "2026-12-13T06:06:43.758000+01:00"
         },
         {
-          "title": "Exportverbot bremst ASML",
-          "text": "Der US-Kongress will den Export von Halbleitertechnik nach China beschränken. Dem niederländischen Chipausrüster drohen massive Umsatzeinbußen.",
+          "title": "Müllermilch-Werk wird geschlossen",
+          "text": "Die Theo Müller Gruppe hält an der Schließung des Standorts in Sachsen-Anhalt fest. Ein Investor wird nun gesucht.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/it-internet/asml-usa-bremsen-europas-wertvollsten-konzern-aus/100276715.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-scheitert-mit-rettungsversuch-fuer-muellermilch-werk/100277412.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-11T16:57:16+00:00"
-        },
-        {
-          "title": "Neue Angst um den KI-Boom",
-          "text": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger. Die Folgen reichen über Chip-Aktien hinaus.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-11T16:08:00+00:00"
-        },
-        {
-          "title": "Moody's senkt Ausblick für Finnland",
-          "text": "Die Ratingagentur sieht die Haushaltslage angespannt und stuft den Ausblick auf negativ.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/bonitaet-moodys-senkt-ausblick-fuer-finnland-auf-negativ/100277212.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-11T23:04:04+00:00"
+          "published": "2026-12-13T19:42:10+00:00"
         }
       ]
     },
@@ -133,44 +129,28 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Black Forest Labs übernimmt Mimic",
-          "text": "Das Münchner Startup kauft das Schweizer Robotik-Startup Mimic. Der Zukauf soll Europas Tech-Problem adressieren.",
+          "title": "Xing-Gründer startet Mobilfunkanbieter",
+          "text": "Lars Hinrichs bringt einen Mobilfunktarif mit unbegrenztem Datenvolumen für zehn Euro auf den Markt. Das Unternehmen hat 25 Beschäftigte und setzt auf KI-Agenten.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-zukauf-der-europas-tech-problem-loesen-koennte/100276775.html"
-            },
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/11/hellofresh-spin-offs-microagi-wefox-black-forest-labs-mimic-kenjo/"
+              "url": "https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-11T18:53:00+00:00"
+          "published": "2026-12-13T17:19:48+00:00"
         },
         {
-          "title": "WorkMotion geht an Upwork",
-          "text": "Das Berliner HR-Startup gehört nun zum US-Konzern Upwork. Der Exit wird mit 130 Millionen beziffert.",
+          "title": "Telekom startet KI-Assistenten für Telefonate",
+          "text": "Der KI-Assistent soll Telefonate in 17 Sprachen übersetzen. Das Tool ist ab sofort verfügbar.",
           "sources": [
             {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/11/wir-hatten-ueberhaupt-nicht-vor-zu-verkaufen/"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html"
             }
           ],
-          "channel": "Startups",
-          "published": "2026-12-11T10:55:00+00:00"
-        },
-        {
-          "title": "Wefox sucht neue Mehrheitseigner",
-          "text": "Der Versicherungs-Startup sucht laut Ticker neue Mehrheitseigner.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/11/hellofresh-spin-offs-microagi-wefox-black-forest-labs-mimic-kenjo/"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-11T06:55:00+00:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-14T04:31:27+00:00"
         }
       ]
     },
@@ -178,40 +158,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "EU verbannt russische Teams aus Wettbewerben",
-          "text": "Ein neues Sanktionspaket sieht vor, dass russische Teams aus Sportwettbewerben ausgeschlossen werden.",
+          "title": "Handball-EM: Deutschland besiegt Frankreich",
+          "text": "Im EM-Krimi setzt sich die deutsche Handball-Nationalmannschaft gegen Frankreich durch.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-11T19:47:14.909000+01:00"
-        },
-        {
-          "title": "El Niño verschärft Wetterextreme",
-          "text": "Die Auswirkungen des Wetterphänomens sind bereits verheerend, der Höhepunkt steht noch aus.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
-            }
-          ],
-          "channel": "wissen",
-          "published": "2026-12-11T20:02:27.105000+01:00"
-        },
-        {
-          "title": "Schalke beendet Sieglos-Serie",
-          "text": "Die Königsblauen gewannen 3:1 gegen den HSV und beendeten ihre Serie ohne Sieg.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html"
+              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html"
             }
           ],
           "channel": "Startseite",
-          "published": "2026-12-11T23:45:02.854000+01:00"
+          "published": "2026-12-13T19:42:25.945000+01:00"
+        },
+        {
+          "title": "Hoffenheim besiegt Bayern",
+          "text": "Hlozek nutzt Patzer in der Bayern-Defensive und entscheidet die Partie für Hoffenheim.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html"
+            }
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-14T00:00:18.828000+01:00"
+        },
+        {
+          "title": "Trauer um Schauspieler Lee Majors",
+          "text": "Der US-Schauspieler, bekannt aus „Ein Colt für alle Fälle“ und „Der Sechs Millionen Dollar Mann“, ist gestorben.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html"
+            }
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-13T16:50:26.860000+01:00"
         }
       ]
     }

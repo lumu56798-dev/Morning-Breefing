@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#1b1c1f">
+<meta name="robots" content="noindex">
+<title>Morgen-Briefing</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1013);--card:light-dark(#fff,#181b20);--col:light-dark(#f9fafb,#13161a);--ink:light-dark(#15171a,#eceef1);--mute:light-dark(#6b7280,#9aa1ab);--line:light-dark(#e7e9ed,#262a31);--chip:light-dark(#eef0f3,#23272e);--side:#1b1c1f;--link:light-dark(#2563a8,#8db8e8)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);color:#e8e8ea;padding:28px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px}
+.brand{font:600 22px/1.1 "Source Serif 4",Georgia,serif;padding:0 10px;color:#fff}
+.brand small{display:block;font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#9a9ba1;margin-top:6px}
+nav{display:flex;flex-direction:column;gap:4px}
+nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;text-decoration:none;color:#c9cad0;font-size:14px}
+nav a:hover,nav a:focus-visible{background:#2b2c31;color:#fff;outline:none}
+nav a.first{background:#2b2c31;color:#fff}
+nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav b{margin-left:auto;font-weight:500;color:#8e8f95;font-size:12px}
+.foot{margin-top:auto;background:#26272c;border-radius:14px;padding:14px;font-size:13px;color:#b9bac0}
+.foot a{color:#fff;font-weight:600;text-decoration:none}
+main{padding:22px clamp(14px,3vw,32px) 48px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;margin-bottom:20px}
+.hello small{display:block;color:var(--mute);font-size:13px}
+.hello strong{font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-.01em}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mute)}
+.pill.dark{background:#111;color:#fff;border-color:#111;text-decoration:none;font-weight:600}
+.lead{background:var(--side);color:#f2f2f4;border-radius:18px;padding:20px 22px;margin-bottom:22px;font-size:16px}
+.lead span{display:block;font-size:12px;color:#a3a4aa;font-weight:600;margin-bottom:6px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.col{background:var(--col);border:1px solid var(--line);border-radius:18px;padding:12px;scroll-margin-top:16px}
+.col h2{font-size:15px;font-weight:700;text-align:center;margin:4px 0 12px}
+.col h2 em{font-style:normal;color:var(--mute);font-weight:500}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.card:first-of-type{margin-top:0}
+.card.hi{border-color:transparent}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)}
+.chip{background:var(--chip);border-radius:999px;padding:3px 10px;font-weight:600;color:var(--ink);opacity:.8}
+.card.hi .chip{background:rgba(255,255,255,.55)}
+.card h3{font-size:16.5px;line-height:1.3;margin:10px 0 6px;font-weight:700;letter-spacing:-.005em}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.card.hi p{color:var(--ink);opacity:.78}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.card.hi .src{border-color:rgba(0,0,0,.08)}
+.src a{font-size:12.5px;font-weight:600;color:var(--link);text-decoration:none;padding:4px 0}
+.src a:hover,.src a:focus-visible{text-decoration:underline}
+.mtop{display:none}
+@media (max-width:900px){
+ .app{display:block}aside{display:none}
+ .mtop{display:block;background:var(--side);color:#fff;padding:18px 16px 12px;position:sticky;top:0;z-index:2}
+ .mtop .brand{padding:0;font-size:20px}
+ .mtop nav{flex-direction:row;overflow-x:auto;gap:6px;margin:12px -16px 0;padding:0 16px;scrollbar-width:none}
+ .mtop nav a{flex:none;padding:7px 12px;background:#2b2c31;font-size:13px}
+ .mtop nav svg{display:none}
+ .board{grid-template-columns:minmax(0,1fr)}
+ .col{scroll-margin-top:120px}
+}
+</style>
+</head>
+<body>
+<div class="mtop"><div class="brand">Morgen-Briefing</div><nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>2</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav></div>
+<div class="app">
+<aside>
+<div class="brand">Morgen-Briefing<small>Tagesschau · Handelsblatt · Startup-Presse</small></div>
+<nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>2</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav>
+<div class="foot">Erstellt 14.12.2026, 06:55 Uhr<br><a href="./">Zum Archiv →</a></div>
+</aside>
+<main>
+<div class="top">
+<div class="hello"><small>Guten Morgen. Das war</small><strong>Sonntag, 13. Dezember</strong></div>
+<div class="pills"><span class="pill">13 Meldungen · ca. 2 Min.</span><a class="pill dark" href="./">Archiv</a></div>
+</div>
+<div class="lead"><span>Das Wichtigste in Kürze</span>Die Explosion in einer serbischen Munitionsfabrik fordert Dutzende Opfer, und die Nato plant einen Raketen-Pool für die Ukraine. In Deutschland sorgt die AfD in Sachsen-Anhalt für Debatten.</div>
+<div class="board"><section class="col" id="weltpolitik"><h2>Weltpolitik <em>(2)</em></h2><article class="card hi" style="background:light-dark(#dcf0f7,#163440)"><div class="row"><span class="chip">Wirtschaft</span><span>15:16 Uhr</span></div><h3>Explosion in Munitionsfabrik: 13 Tote in Serbien</h3><p>Bei Detonationen in einer Munitionsfabrik starben 13 Menschen, rund 1800 wurden verletzt. Serbien hat eine Staatstrauer ausgerufen.</p><div class="src"><a href="https://www.handelsblatt.com/politik/international/serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html" target="_blank" rel="noopener">Handelsblatt ↗</a><a href="https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>04:06 Uhr</span></div><h3>Nato plant Raketen-Pool für Kiew</h3><p>Eine geheime Nato-Initiative soll die Ukraine besser gegen ballistische Raketen Russlands schützen. Das Handelsblatt berichtet über Details.</p><div class="src"><a href="https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="deutschland"><h2>Deutschland <em>(2)</em></h2><article class="card hi" style="background:light-dark(#fbe1e1,#3d1f22)"><div class="row"><span class="chip">Wirtschaft</span><span>07:53 Uhr</span></div><h3>Sachsen-Anhalt: Unsicherheit in den Ministerien</h3><p>Seit der Regierungsübernahme der AfD herrscht in den Ministerien große Unsicherheit. Die geplanten Umbaupläne sorgen für Reaktionen.</p><div class="src"><a href="https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-die-afd-uebernimmt-und-die-ministerien-muessen-sich-neu-sortieren/100276525.html" target="_blank" rel="noopener">Handelsblatt ↗</a><a href="https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Inland</span><span>03:08 Uhr</span></div><h3>SPD-Vorsitz: Unterstützung für Heil</h3><p>Der SPD-Arbeitnehmerflügel unterstützt Hubertus Heil als Co-Parteichef. Auch Burkhard Jung wird als Kandidat genannt.</p><div class="src"><a href="https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/deutschland/bundespolitik-wachsender-zuspruch-fuer-burkhard-jung-als-neuen-spdparteichef/100137034.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="wirtschaft-maerkte"><h2>Wirtschaft &amp; Märkte <em>(4)</em></h2><article class="card hi" style="background:light-dark(#fcebd4,#3b2c17)"><div class="row"><span class="chip">Wirtschaft</span><span>22:28 Uhr</span></div><h3>Merkur Bank in München wird gestützt</h3><p>Der Einlagensicherungsfonds muss mit 175 Millionen Euro einspringen. Grund sind Probleme im Immobiliengeschäft.</p><div class="src"><a href="https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>14:22 Uhr</span></div><h3>Dollar-Rally weckt Sorgen</h3><p>Der anhaltende Anstieg des Dollars löst Sorgen unter Marktexperten aus. Die Deutsche Bank zieht Parallelen zur Internetblase.</p><div class="src"><a href="https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>06:06 Uhr</span></div><h3>Bahn: Neue Verbindungen zum Fahrplanwechsel</h3><p>Mit dem Fahrplanwechsel sollen weniger Umstiege und mehr Verbindungen ins Ausland kommen. Zugleich gibt es Baustellen.</p><div class="src"><a href="https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>20:42 Uhr</span></div><h3>Müllermilch-Werk wird geschlossen</h3><p>Die Theo Müller Gruppe hält an der Schließung des Standorts in Sachsen-Anhalt fest. Ein Investor wird nun gesucht.</p><div class="src"><a href="https://www.handelsblatt.com/politik/deutschland/afd-siegmund-scheitert-mit-rettungsversuch-fuer-muellermilch-werk/100277412.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="startup-szene"><h2>Startup-Szene <em>(2)</em></h2><article class="card hi" style="background:light-dark(#e9e3fb,#2a2444)"><div class="row"><span class="chip">Wirtschaft</span><span>18:19 Uhr</span></div><h3>Xing-Gründer startet Mobilfunkanbieter</h3><p>Lars Hinrichs bringt einen Mobilfunktarif mit unbegrenztem Datenvolumen für zehn Euro auf den Markt. Das Unternehmen hat 25 Beschäftigte und setzt auf KI-Agenten.</p><div class="src"><a href="https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>05:31 Uhr</span></div><h3>Telekom startet KI-Assistenten für Telefonate</h3><p>Der KI-Assistent soll Telefonate in 17 Sprachen übersetzen. Das Tool ist ab sofort verfügbar.</p><div class="src"><a href="https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="sport-gesellschaft"><h2>Sport &amp; Gesellschaft <em>(3)</em></h2><article class="card hi" style="background:light-dark(#dff2e4,#1a3324)"><div class="row"><span class="chip">Top-Thema</span><span>19:42 Uhr</span></div><h3>Handball-EM: Deutschland besiegt Frankreich</h3><p>Im EM-Krimi setzt sich die deutsche Handball-Nationalmannschaft gegen Frankreich durch.</p><div class="src"><a href="https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Top-Thema</span><span>00:00 Uhr</span></div><h3>Hoffenheim besiegt Bayern</h3><p>Hlozek nutzt Patzer in der Bayern-Defensive und entscheidet die Partie für Hoffenheim.</p><div class="src"><a href="https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Top-Thema</span><span>16:50 Uhr</span></div><h3>Trauer um Schauspieler Lee Majors</h3><p>Der US-Schauspieler, bekannt aus „Ein Colt für alle Fälle“ und „Der Sechs Millionen Dollar Mann“, ist gestorben.</p><div class="src"><a href="https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article></section></div>
+</main>
+</div>
+</body>
+</html>
