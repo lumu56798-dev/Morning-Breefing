@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#1b1c1f">
+<meta name="robots" content="noindex">
+<title>Morgen-Briefing</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1013);--card:light-dark(#fff,#181b20);--col:light-dark(#f9fafb,#13161a);--ink:light-dark(#15171a,#eceef1);--mute:light-dark(#6b7280,#9aa1ab);--line:light-dark(#e7e9ed,#262a31);--chip:light-dark(#eef0f3,#23272e);--side:#1b1c1f;--link:light-dark(#2563a8,#8db8e8)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);color:#e8e8ea;padding:28px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px}
+.brand{font:600 22px/1.1 "Source Serif 4",Georgia,serif;padding:0 10px;color:#fff}
+.brand small{display:block;font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#9a9ba1;margin-top:6px}
+nav{display:flex;flex-direction:column;gap:4px}
+nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;text-decoration:none;color:#c9cad0;font-size:14px}
+nav a:hover,nav a:focus-visible{background:#2b2c31;color:#fff;outline:none}
+nav a.first{background:#2b2c31;color:#fff}
+nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav b{margin-left:auto;font-weight:500;color:#8e8f95;font-size:12px}
+.foot{margin-top:auto;background:#26272c;border-radius:14px;padding:14px;font-size:13px;color:#b9bac0}
+.foot a{color:#fff;font-weight:600;text-decoration:none}
+main{padding:22px clamp(14px,3vw,32px) 48px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;margin-bottom:20px}
+.hello small{display:block;color:var(--mute);font-size:13px}
+.hello strong{font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-.01em}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mute)}
+.pill.dark{background:#111;color:#fff;border-color:#111;text-decoration:none;font-weight:600}
+.lead{background:var(--side);color:#f2f2f4;border-radius:18px;padding:20px 22px;margin-bottom:22px;font-size:16px}
+.lead span{display:block;font-size:12px;color:#a3a4aa;font-weight:600;margin-bottom:6px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.col{background:var(--col);border:1px solid var(--line);border-radius:18px;padding:12px;scroll-margin-top:16px}
+.col h2{font-size:15px;font-weight:700;text-align:center;margin:4px 0 12px}
+.col h2 em{font-style:normal;color:var(--mute);font-weight:500}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.card:first-of-type{margin-top:0}
+.card.hi{border-color:transparent}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)}
+.chip{background:var(--chip);border-radius:999px;padding:3px 10px;font-weight:600;color:var(--ink);opacity:.8}
+.card.hi .chip{background:rgba(255,255,255,.55)}
+.card h3{font-size:16.5px;line-height:1.3;margin:10px 0 6px;font-weight:700;letter-spacing:-.005em}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.card.hi p{color:var(--ink);opacity:.78}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.card.hi .src{border-color:rgba(0,0,0,.08)}
+.src a{font-size:12.5px;font-weight:600;color:var(--link);text-decoration:none;padding:4px 0}
+.src a:hover,.src a:focus-visible{text-decoration:underline}
+.mtop{display:none}
+@media (max-width:900px){
+ .app{display:block}aside{display:none}
+ .mtop{display:block;background:var(--side);color:#fff;padding:18px 16px 12px;position:sticky;top:0;z-index:2}
+ .mtop .brand{padding:0;font-size:20px}
+ .mtop nav{flex-direction:row;overflow-x:auto;gap:6px;margin:12px -16px 0;padding:0 16px;scrollbar-width:none}
+ .mtop nav a{flex:none;padding:7px 12px;background:#2b2c31;font-size:13px}
+ .mtop nav svg{display:none}
+ .board{grid-template-columns:minmax(0,1fr)}
+ .col{scroll-margin-top:120px}
+}
+</style>
+</head>
+<body>
+<div class="mtop"><div class="brand">Morgen-Briefing</div><nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>3</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav></div>
+<div class="app">
+<aside>
+<div class="brand">Morgen-Briefing<small>Tagesschau · Handelsblatt · Startup-Presse</small></div>
+<nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>3</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav>
+<div class="foot">Erstellt 15.12.2026, 06:48 Uhr<br><a href="./">Zum Archiv →</a></div>
+</aside>
+<main>
+<div class="top">
+<div class="hello"><small>Guten Morgen. Das war</small><strong>Montag, 14. Dezember</strong></div>
+<div class="pills"><span class="pill">14 Meldungen · ca. 2 Min.</span><a class="pill dark" href="./">Archiv</a></div>
+</div>
+<div class="lead"><span>Das Wichtigste in Kürze</span>Auf dem G20-Gipfel in den USA gab es scharfe Kritik an Putin, und die USA schlossen Handelsabkommen mit Indien und Vietnam. Zudem begnadigte Venezuelas Übergangspräsidentin über 1.000 Menschen.</div>
+<div class="board"><section class="col" id="weltpolitik"><h2>Weltpolitik <em>(2)</em></h2><article class="card hi" style="background:light-dark(#dcf0f7,#163440)"><div class="row"><span class="chip">Ausland</span><span>02:42 Uhr</span></div><h3>Merz kritisiert Lawrow und Putin scharf</h3><p>Auf dem G20-Gipfel in den USA hat Bundeskanzler Merz Russland wegen des Ukraine-Kriegs kritisiert. Putin rechtfertigte den Krieg per Video und kritisierte die EU scharf.</p><div class="src"><a href="https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Ausland</span><span>05:05 Uhr</span></div><h3>Venezuela begnadigt über 1.000 Menschen</h3><p>Übergangspräsidentin Rodríguez hat per Dekret mehr als 1.000 Menschen begnadigt, darunter politische Gefangene.</p><div class="src"><a href="https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article></section><section class="col" id="deutschland"><h2>Deutschland <em>(2)</em></h2><article class="card hi" style="background:light-dark(#fbe1e1,#3d1f22)"><div class="row"><span class="chip">Inland</span><span>19:04 Uhr</span></div><h3>Mietrechtskommission einigt sich teilweise</h3><p>Die Mietrechtskommission hat sich auf Maßnahmen gegen zu hohe Mieten geeinigt. Bei einigen Punkten gelang keine Einigung.</p><div class="src"><a href="https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>00:00 Uhr</span></div><h3>Dobrindt legt Eckpunkte gegen Verstaatlichungen vor</h3><p>Bundesinnenminister Dobrindt hat dem Kabinett Eckpunkte für ein Gesetz gegen Vergesellschaftung von Wohnungsbeständen vorgelegt.</p><div class="src"><a href="https://www.handelsblatt.com/politik/deutschland/wohnungsbau-dobrindt-legt-eckpunkte-fuer-gesetz-gegen-verstaatlichungen-vor/100271983.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="wirtschaft-maerkte"><h2>Wirtschaft &amp; Märkte <em>(4)</em></h2><article class="card hi" style="background:light-dark(#fcebd4,#3b2c17)"><div class="row"><span class="chip">Wirtschaft</span><span>02:58 Uhr</span></div><h3>USA schließen Handelsabkommen mit Indien und Vietnam</h3><p>Am Rande des G20-Gipfels hat Trump milliardenschwere Handelsabkommen unterzeichnet.</p><div class="src"><a href="https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>04:00 Uhr</span></div><h3>Banken erwarten Rekord bei Unternehmensanleihen</h3><p>Für 2027 werden in den USA Neuemissionen von bis zu 2,4 Billionen Dollar prognostiziert.</p><div class="src"><a href="https://www.handelsblatt.com/finanzen/maerkte/anleihen/firmenbonds-banken-erwarten-rekord-bei-neuen-unternehmensanleihen/100274055.html" target="_blank" rel="noopener">Handelsblatt ↗</a><a href="https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-die-drei-knackpunkte-des-weltweiten-schuldenrauschs/100277751.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>05:18 Uhr</span></div><h3>Chinas Industrieproduktion verfehlt Erwartungen</h3><p>Die Industrieproduktion wuchs um 4,6 Prozent und verfehlte die Analystenprognose.</p><div class="src"><a href="https://www.handelsblatt.com/politik/konjunktur/asien-chinas-wirtschaft-verliert-zum-jahresende-an-schwung/100277790.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>20:15 Uhr</span></div><h3>EZB zeigt Vogelmotive für Euro-Scheine</h3><p>Die Europäische Zentralbank hat die Motivserie für künftige Euro-Banknoten bekannt gegeben.</p><div class="src"><a href="https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article></section><section class="col" id="startup-szene"><h2>Startup-Szene <em>(3)</em></h2><article class="card hi" style="background:light-dark(#e9e3fb,#2a2444)"><div class="row"><span class="chip">Wirtschaft</span><span>05:00 Uhr</span></div><h3>Trade Republic-Chef zu Altersvorsorgedepot</h3><p>Mitgründer Christian Hecker äußert sich im Interview zum Altersvorsorgedepot und zu neuen Angeboten.</p><div class="src"><a href="https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-chef-das-ist-eine-historische-chance-fuer-deutschland/100273738.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Startups</span><span>23:01 Uhr</span></div><h3>Krimi Games bei DHDL: Deal platzt</h3><p>Das Startup Krimi Games erhielt bei „Die Höhle der Löwen“ ein Angebot von Judith Williams, der Deal platzte danach.</p><div class="src"><a href="https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/" target="_blank" rel="noopener">Gründerszene ↗</a><a href="https://www.deutsche-startups.de/2026/12/14/bratmet-esavea-fellbox-krimi-games-baetter-treten-beim-weihnachts-special-vor-die-loewen/" target="_blank" rel="noopener">deutsche-startups.de ↗</a></div></article><article class="card"><div class="row"><span class="chip">Startups</span><span>08:00 Uhr</span></div><h3>Ontora zieht in Y-Combinator-Batch ein</h3><p>Drei Berliner Gründer von Ontora sind in den Frühjahrsbatch 2026 des US-Accelerators Y Combinator aufgenommen worden.</p><div class="src"><a href="https://www.businessinsider.de/gruenderszene/40-grad-fieber-im-yc-interview-trotzdem-bekam-ontora-den-platz-im-batch-2026/767xeb5/" target="_blank" rel="noopener">Gründerszene ↗</a></div></article></section><section class="col" id="sport-gesellschaft"><h2>Sport &amp; Gesellschaft <em>(3)</em></h2><article class="card hi" style="background:light-dark(#dff2e4,#1a3324)"><div class="row"><span class="chip">Sport</span><span>14:02 Uhr</span></div><h3>Mao Shimada begeistert im Eiskunstlauf</h3><p>Die 18-jährige Japanerin Mao Shimada sorgt in der Eiskunstlauf-Welt für Aufsehen.</p><div class="src"><a href="https://www.sportschau.de/wintersport/eiskunstlauf/mao-shimada-ein-wunderkind-erobert-die-eiskunstlauf-welt,shimada-108.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Sport</span><span>12:11 Uhr</span></div><h3>Giacomel gewinnt Podest in Le Grand Bornand</h3><p>Biathlet Giacomel hat in Le Grand Bornand wieder einen Podestplatz erreicht.</p><div class="src"><a href="https://www.sportschau.de/wintersport/biathlon/tommaso-giacomel-laesst-dunkles-kapitel-hinter-sich-podest-nach-leidenszeit,biathlon-tommaso-giacomel-le-grand-bornand-comeback-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Sport</span><span>08:09 Uhr</span></div><h3>DHB-Frauen kritisieren EM-Spielplan</h3><p>Die Handball-Nationalspielerinnen kritisieren den Spielplan der Handball-EM 2026 scharf.</p><div class="src"><a href="https://www.sportschau.de/handball/frauen-em/absolut-asozial-dhb-frauen-kritisieren-em-spielplan,haba-em-deutschland-spielplan-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article></section></div>
+</main>
+</div>
+</body>
+</html>

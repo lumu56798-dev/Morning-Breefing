@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-14",
-  "lead": "Die Explosion in einer serbischen Munitionsfabrik fordert Dutzende Opfer, und die Nato plant einen Raketen-Pool für die Ukraine. In Deutschland sorgt die AfD in Sachsen-Anhalt für Debatten.",
+  "date": "2026-12-15",
+  "lead": "Auf dem G20-Gipfel in den USA gab es scharfe Kritik an Putin, und die USA schlossen Handelsabkommen mit Indien und Vietnam. Zudem begnadigte Venezuelas Übergangspräsidentin über 1.000 Menschen.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Explosion in Munitionsfabrik: 13 Tote in Serbien",
-          "text": "Bei Detonationen in einer Munitionsfabrik starben 13 Menschen, rund 1800 wurden verletzt. Serbien hat eine Staatstrauer ausgerufen.",
+          "title": "Merz kritisiert Lawrow und Putin scharf",
+          "text": "Auf dem G20-Gipfel in den USA hat Bundeskanzler Merz Russland wegen des Ukraine-Kriegs kritisiert. Putin rechtfertigte den Krieg per Video und kritisierte die EU scharf.",
           "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html"
-            },
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-13T14:16:49+00:00"
-        },
-        {
-          "title": "Nato plant Raketen-Pool für Kiew",
-          "text": "Eine geheime Nato-Initiative soll die Ukraine besser gegen ballistische Raketen Russlands schützen. Das Handelsblatt berichtet über Details.",
-          "sources": [
+              "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
+            },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html"
+              "url": "https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-14T03:06:36+00:00"
+          "channel": "ausland",
+          "published": "2026-12-15T02:42:16.478000+01:00"
+        },
+        {
+          "title": "Venezuela begnadigt über 1.000 Menschen",
+          "text": "Übergangspräsidentin Rodríguez hat per Dekret mehr als 1.000 Menschen begnadigt, darunter politische Gefangene.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-15T05:05:18.711000+01:00"
         }
       ]
     },
@@ -39,36 +39,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Sachsen-Anhalt: Unsicherheit in den Ministerien",
-          "text": "Seit der Regierungsübernahme der AfD herrscht in den Ministerien große Unsicherheit. Die geplanten Umbaupläne sorgen für Reaktionen.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-die-afd-uebernimmt-und-die-ministerien-muessen-sich-neu-sortieren/100276525.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-13T06:53:35+00:00"
-        },
-        {
-          "title": "SPD-Vorsitz: Unterstützung für Heil",
-          "text": "Der SPD-Arbeitnehmerflügel unterstützt Hubertus Heil als Co-Parteichef. Auch Burkhard Jung wird als Kandidat genannt.",
+          "title": "Mietrechtskommission einigt sich teilweise",
+          "text": "Die Mietrechtskommission hat sich auf Maßnahmen gegen zu hohe Mieten geeinigt. Bei einigen Punkten gelang keine Einigung.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-wachsender-zuspruch-fuer-burkhard-jung-als-neuen-spdparteichef/100137034.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-14T03:08:56.221000+01:00"
+          "published": "2026-12-14T19:04:20.721000+01:00"
+        },
+        {
+          "title": "Dobrindt legt Eckpunkte gegen Verstaatlichungen vor",
+          "text": "Bundesinnenminister Dobrindt hat dem Kabinett Eckpunkte für ein Gesetz gegen Vergesellschaftung von Wohnungsbeständen vorgelegt.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-dobrindt-legt-eckpunkte-fuer-gesetz-gegen-verstaatlichungen-vor/100271983.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-14T23:00:00+00:00"
         }
       ]
     },
@@ -76,52 +68,60 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Merkur Bank in München wird gestützt",
-          "text": "Der Einlagensicherungsfonds muss mit 175 Millionen Euro einspringen. Grund sind Probleme im Immobiliengeschäft.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-13T21:28:33+00:00"
-        },
-        {
-          "title": "Dollar-Rally weckt Sorgen",
-          "text": "Der anhaltende Anstieg des Dollars löst Sorgen unter Marktexperten aus. Die Deutsche Bank zieht Parallelen zur Internetblase.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-13T13:22:03+00:00"
-        },
-        {
-          "title": "Bahn: Neue Verbindungen zum Fahrplanwechsel",
-          "text": "Mit dem Fahrplanwechsel sollen weniger Umstiege und mehr Verbindungen ins Ausland kommen. Zugleich gibt es Baustellen.",
+          "title": "USA schließen Handelsabkommen mit Indien und Vietnam",
+          "text": "Am Rande des G20-Gipfels hat Trump milliardenschwere Handelsabkommen unterzeichnet.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html"
+              "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html"
             }
           ],
           "channel": "wirtschaft",
-          "published": "2026-12-13T06:06:43.758000+01:00"
+          "published": "2026-12-15T02:58:05.314000+01:00"
         },
         {
-          "title": "Müllermilch-Werk wird geschlossen",
-          "text": "Die Theo Müller Gruppe hält an der Schließung des Standorts in Sachsen-Anhalt fest. Ein Investor wird nun gesucht.",
+          "title": "Banken erwarten Rekord bei Unternehmensanleihen",
+          "text": "Für 2027 werden in den USA Neuemissionen von bis zu 2,4 Billionen Dollar prognostiziert.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-scheitert-mit-rettungsversuch-fuer-muellermilch-werk/100277412.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/firmenbonds-banken-erwarten-rekord-bei-neuen-unternehmensanleihen/100274055.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-die-drei-knackpunkte-des-weltweiten-schuldenrauschs/100277751.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-13T19:42:10+00:00"
+          "published": "2026-12-15T03:00:00+00:00"
+        },
+        {
+          "title": "Chinas Industrieproduktion verfehlt Erwartungen",
+          "text": "Die Industrieproduktion wuchs um 4,6 Prozent und verfehlte die Analystenprognose.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-wirtschaft-verliert-zum-jahresende-an-schwung/100277790.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-15T04:18:11+00:00"
+        },
+        {
+          "title": "EZB zeigt Vogelmotive für Euro-Scheine",
+          "text": "Die Europäische Zentralbank hat die Motivserie für künftige Euro-Banknoten bekannt gegeben.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html"
+            }
+          ],
+          "channel": "wirtschaft",
+          "published": "2026-12-14T20:15:41.361000+01:00"
         }
       ]
     },
@@ -129,28 +129,44 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Xing-Gründer startet Mobilfunkanbieter",
-          "text": "Lars Hinrichs bringt einen Mobilfunktarif mit unbegrenztem Datenvolumen für zehn Euro auf den Markt. Das Unternehmen hat 25 Beschäftigte und setzt auf KI-Agenten.",
+          "title": "Trade Republic-Chef zu Altersvorsorgedepot",
+          "text": "Mitgründer Christian Hecker äußert sich im Interview zum Altersvorsorgedepot und zu neuen Angeboten.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html"
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-chef-das-ist-eine-historische-chance-fuer-deutschland/100273738.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-13T17:19:48+00:00"
+          "published": "2026-12-15T04:00:28+00:00"
         },
         {
-          "title": "Telekom startet KI-Assistenten für Telefonate",
-          "text": "Der KI-Assistent soll Telefonate in 17 Sprachen übersetzen. Das Tool ist ab sofort verfügbar.",
+          "title": "Krimi Games bei DHDL: Deal platzt",
+          "text": "Das Startup Krimi Games erhielt bei „Die Höhle der Löwen“ ein Angebot von Judith Williams, der Deal platzte danach.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html"
+              "name": "Gründerszene",
+              "url": "https://www.businessinsider.de/gruenderszene/dhdl-dieses-gruenderpaar-macht-millionen-mit-krimispielen-doch-der-deal-mit-judith-williams-platzte/x4zvgfq/"
+            },
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/14/bratmet-esavea-fellbox-krimi-games-baetter-treten-beim-weihnachts-special-vor-die-loewen/"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-14T04:31:27+00:00"
+          "channel": "Startups",
+          "published": "2026-12-14T22:01:00+00:00"
+        },
+        {
+          "title": "Ontora zieht in Y-Combinator-Batch ein",
+          "text": "Drei Berliner Gründer von Ontora sind in den Frühjahrsbatch 2026 des US-Accelerators Y Combinator aufgenommen worden.",
+          "sources": [
+            {
+              "name": "Gründerszene",
+              "url": "https://www.businessinsider.de/gruenderszene/40-grad-fieber-im-yc-interview-trotzdem-bekam-ontora-den-platz-im-batch-2026/767xeb5/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-14T07:00:00+00:00"
         }
       ]
     },
@@ -158,40 +174,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Handball-EM: Deutschland besiegt Frankreich",
-          "text": "Im EM-Krimi setzt sich die deutsche Handball-Nationalmannschaft gegen Frankreich durch.",
+          "title": "Mao Shimada begeistert im Eiskunstlauf",
+          "text": "Die 18-jährige Japanerin Mao Shimada sorgt in der Eiskunstlauf-Welt für Aufsehen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html"
+              "url": "https://www.sportschau.de/wintersport/eiskunstlauf/mao-shimada-ein-wunderkind-erobert-die-eiskunstlauf-welt,shimada-108.html"
             }
           ],
-          "channel": "Startseite",
-          "published": "2026-12-13T19:42:25.945000+01:00"
+          "channel": "Sport",
+          "published": "2026-12-14T14:02:15.130000+01:00"
         },
         {
-          "title": "Hoffenheim besiegt Bayern",
-          "text": "Hlozek nutzt Patzer in der Bayern-Defensive und entscheidet die Partie für Hoffenheim.",
+          "title": "Giacomel gewinnt Podest in Le Grand Bornand",
+          "text": "Biathlet Giacomel hat in Le Grand Bornand wieder einen Podestplatz erreicht.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html"
+              "url": "https://www.sportschau.de/wintersport/biathlon/tommaso-giacomel-laesst-dunkles-kapitel-hinter-sich-podest-nach-leidenszeit,biathlon-tommaso-giacomel-le-grand-bornand-comeback-100.html"
             }
           ],
-          "channel": "Startseite",
-          "published": "2026-12-14T00:00:18.828000+01:00"
+          "channel": "Sport",
+          "published": "2026-12-14T12:11:43.561000+01:00"
         },
         {
-          "title": "Trauer um Schauspieler Lee Majors",
-          "text": "Der US-Schauspieler, bekannt aus „Ein Colt für alle Fälle“ und „Der Sechs Millionen Dollar Mann“, ist gestorben.",
+          "title": "DHB-Frauen kritisieren EM-Spielplan",
+          "text": "Die Handball-Nationalspielerinnen kritisieren den Spielplan der Handball-EM 2026 scharf.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html"
+              "url": "https://www.sportschau.de/handball/frauen-em/absolut-asozial-dhb-frauen-kritisieren-em-spielplan,haba-em-deutschland-spielplan-100.html"
             }
           ],
-          "channel": "Startseite",
-          "published": "2026-12-13T16:50:26.860000+01:00"
+          "channel": "Sport",
+          "published": "2026-12-14T08:09:53.824000+01:00"
         }
       ]
     }
