@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-16",
-  "lead": "Der G20-Gipfel in Miami dominiert den Tag, ebenso der Krieg in der Ukraine: Selenskyj bietet seinen Rücktritt für ein Kriegsende an. Die Regierung vertagt zentrale Reformen bei Einkommensteuer und Arbeitsrecht.",
+  "date": "2026-12-17",
+  "lead": "Die Bundesregierung will den Schutzstatus syrischer Frauen und Familien überprüfen lassen, und die SPD bekommt mit Schwesig und Heil eine Doppelspitze. Im Ausland sorgen Israels Beschuss in Syrien mit getöteten UN-Soldaten und der EU-Gipfel zur Ukraine für Schlagzeilen.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Selenskyj bietet Rücktritt für Kriegsende an",
-          "text": "Der ukrainische Präsident würde sein Amt aufgeben, falls Russland den Angriffskrieg beendet. Zugleich gibt es Berichte über Gefangenenaustausch-Gespräche in Belarus.",
+          "title": "UN-Soldaten bei israelischem Beschuss getötet",
+          "text": "Im Süden Syriens wurden UN-Soldaten bei israelischem Beschuss getötet. Syrien spricht von einem „Bruch des Völkerrechts“.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html"
+              "url": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken-vier-weitere-schiffe-in-brand/100136895.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-16T02:32:05.386000+01:00"
+          "published": "2026-12-17T00:08:28.159000+01:00"
         },
         {
-          "title": "G20-Gipfel in Miami mit Ergebnissen",
-          "text": "Der Gipfel war von Trump geprägt; Energie und KI standen im Abschluss im Mittelpunkt. Die G20-Erklärung enthält erstmals kein Wort zum Klimawandel.",
+          "title": "EU-Gipfel will Ukraine-Beitrittsprozess voranbringen",
+          "text": "Die EU einigte sich beim Gipfel, die Beitrittsverhandlungen mit der Ukraine noch in diesem Jahr weiter voranzubringen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-15T22:41:20.723000+01:00"
+          "published": "2026-12-17T05:41:32.294000+01:00"
         }
       ]
     },
@@ -47,32 +43,36 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Reformen bei Steuer und Arbeitsrecht vertagt",
-          "text": "Die Regierung konnte sich bei der Einkommensteuer und beim Arbeitsrecht nicht einigen. Die Entscheidung wurde verschoben.",
+          "title": "Regierung will Schutzstatus syrischer Familien prüfen",
+          "text": "Die Bundesregierung will den Schutzstatus syrischer Frauen und Familien künftig überprüfen lassen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html"
+              "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-15T19:06:51.855000+01:00"
+          "published": "2026-12-17T05:05:54.374000+01:00"
         },
         {
-          "title": "Neue Gesundheitsreform mit 76 Vorschlägen",
-          "text": "Eine Expertenkommission schlägt 76 Punkte vor, darunter den Abbau von 27.000 Stellen. Günstiger wird das System laut Kommission nicht.",
+          "title": "Schwesig und Heil als SPD-Doppelspitze",
+          "text": "Präsidium und Vorstand haben Manuela Schwesig und Hubertus Heil einstimmig für die künftige Doppelspitze nominiert.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/gkv-kommission-fuer-eigenanteil-bis-400-euro-und-wegfall-von-27.000-stellen/100274180.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/spd-der-parteisoldat-strebt-an-die-macht-heil-soll-co-chef-werden/100269930.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/meinung/morning-briefing-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd/100278439.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-16T05:22:26+00:00"
+          "channel": "inland",
+          "published": "2026-12-16T22:37:14.381000+01:00"
         }
       ]
     },
@@ -80,52 +80,56 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Wall Street schließt im Minus",
-          "text": "Sorgen um die KI-Branche belasteten die US-Börsen. Der Dow Jones gab seinen gesamten Jahresgewinn ab.",
+          "title": "EU und Indien besiegeln Freihandelsabkommen",
+          "text": "Das Abkommen soll europäischen Exporteuren jährlich bis zu vier Milliarden Euro an Zöllen sparen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html"
+              "url": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-15T20:23:42+00:00"
+          "published": "2026-12-16T17:53:35+00:00"
         },
         {
-          "title": "Volkswagen-Tarifrunde ohne Ergebnis",
-          "text": "Die Gespräche wurden nach drei Stunden ergebnislos beendet. Warnstreiks rücken offenbar näher.",
+          "title": "Google zahlt Milliarde wegen KI in US-Schulen",
+          "text": "Nach Einschreiten der US-Regierung zahlt Google eine Milliarde Dollar und vollzieht eine Kehrtwende bei KI-Funktionen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-tarifrunde-nach-drei-stunden-gespraech-ergebnislos-beendet/100278110.html"
+              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-15T18:37:02+00:00"
+          "published": "2026-12-16T22:01:28+00:00"
         },
         {
-          "title": "Frankfurter Büroprojekt „Canyon“ insolvent",
-          "text": "Das Immobilienprojekt meldet Insolvenz an, zwei Jahre nach einer Restrukturierung. Der Bau hatte nie begonnen.",
+          "title": "Ermittlungen der New Yorker Staatsanwaltschaft zu Nvidia",
+          "text": "Die New Yorker Generalstaatsanwältin hat Informationen zu den Aktivitäten von Nvidia-Chef Jensen Huang angefordert.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-frankfurter-bueroprojekt-canyon-meldet-insolvenz-an/100278107.html"
+              "url": "https://www.handelsblatt.com/politik/international/jensen-huang-new-yorker-staatsanwaltschaft-ermittelt-zu-nvidia/100278433.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-15T20:05:46+00:00"
+          "published": "2026-12-16T21:46:18+00:00"
         },
         {
-          "title": "Deutschland kauft Raketenartillerie von Elbit",
-          "text": "Die Bundeswehr schließt einen Rüstungsdeal über 6,4 Milliarden Euro mit Israel. Der israelische Konzern Elbit soll beim Aufbau helfen.",
+          "title": "Dax unter Druck, Sorgen um Banken",
+          "text": "Der Dax rutschte unter die 200-Tage-Linie. Verluste bei US-Bankaktien wecken Sorgen vor einem Konjunkturabschwung.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/aktien-was-bedeutet-der-baerenmarkt-im-us-bankensektor-fuer-die-wirtschaft/100278012.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-15T14:32:23+00:00"
+          "published": "2026-12-17T05:23:17+00:00"
         }
       ]
     },
@@ -133,40 +137,44 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Solakon wächst ohne Investoren auf 100 Mio. Umsatz",
-          "text": "Das Startup aus Schwäbisch Hall ist in vier Jahren auf über 100 Millionen Euro Umsatz gewachsen. Es zählt mehr als 370.000 Kunden.",
+          "title": "Krimi Games: Deal nach DHDL geplatzt",
+          "text": "Nach der Sendung „Die Höhle der Löwen“ platzte der Deal mit Judith Williams, obwohl die Gründer zugesagt hatten.",
           "sources": [
             {
+              "name": "Gründerszene",
+              "url": "https://www.businessinsider.de/gruenderszene/dhdl-63-millionen-euro-umsatz-mit-krimispielen-warum-der-deal-scheitert/x4zvgfq/"
+            },
+            {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/15/ohne-investoren-auf-100-millionen-umsatz/"
+              "url": "https://www.deutsche-startups.de/2026/12/16/krimi-games-wie-viel-zaehlt-ein-schwaches-jahr/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-15T10:55:00+00:00"
+          "published": "2026-12-16T11:51:00+00:00"
         },
         {
-          "title": "Fünf neue Startups vorgestellt",
-          "text": "Elevatry, findar, Pakera, Minerva Carbon und ORGAZEE sind neu gegründet. Sie werden in einem Überblick vorgestellt.",
+          "title": "Helsing meldet 109 Mio Euro Umsatz",
+          "text": "Der Rüstungs-Startup Helsing verzeichnete 109 Millionen Euro Umsatz bei 349 Millionen Euro Verlust.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/15/5-neue-startups-elevatry-findar-pakera-minerva-carbon-orgazee/"
+              "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-15T12:55:00+00:00"
+          "published": "2026-12-16T06:55:00+00:00"
         },
         {
-          "title": "Lukas Podolski startet Venture Studio",
-          "text": "Mit Kagami Studios gründet Podolski ein Venture Studio. Das Business-Angel-Netzwerk Inovexus startet zudem in Deutschland.",
+          "title": "Aus Additive Drives wird ADX Dynamics",
+          "text": "Das Unternehmen Additive Drives firmiert nun als ADX Dynamics.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/15/dash0-venture-capital-lukas-podolski-kagami-studios-inovexus/"
+              "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-15T06:55:00+00:00"
+          "published": "2026-12-16T06:55:00+00:00"
         }
       ]
     },
@@ -174,44 +182,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Deutschland im Halbfinale der Handball-EM",
-          "text": "Die deutsche Mannschaft gewann klar gegen Kroatien und steht im Halbfinale. Alle deutschen Spiele laufen bei ARD/ZDF.",
+          "title": "Bayern-Gala gegen Barcelona",
+          "text": "Der FC Bayern feierte einen Sieg gegen Barcelona.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html"
+              "url": "https://www.br.de/nachrichten/sport/champions-league-fc-bayern-frauen-fc-barcelona,VdzJmbp"
             }
           ],
           "channel": "Startseite",
-          "published": "2026-12-15T23:23:56.754000+01:00"
+          "published": "2026-12-17T00:17:20.177000+01:00"
         },
         {
-          "title": "IOC: Schweiz führt bei Winterspielen 2038",
-          "text": "Bei der IOC-Sitzung liegt die Schweiz für die Olympischen Winterspiele 2038 vorn. Die Entscheidung ist noch nicht gefallen.",
+          "title": "Deutschland holt Gruppensieg bei Handball-Turnier",
+          "text": "Lott überragte beim Sieg gegen die Niederlande; Deutschland sicherte sich den Gruppensieg.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/olympia/olympische-winterspiele-2038-schweiz-auf-der-pole-position,winterspiele-schweiz-2038-100.html"
+              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html"
             }
           ],
-          "channel": "Sport",
-          "published": "2026-12-15T17:59:15.687000+01:00"
+          "channel": "Startseite",
+          "published": "2026-12-16T21:04:30.148000+01:00"
         },
         {
-          "title": "Russische Teams von EU-Wettkämpfen ausgeschlossen",
-          "text": "Ein neues EU-Sanktionspaket verbannt russische Mannschaften von Sportwettkämpfen. Die Maßnahme ist Teil der Sanktionen.",
+          "title": "WM 2030 bleibt bei 48 Teams",
+          "text": "Alle sechs Gastgeber sind dabei; eine Ausweitung auf 64 Teams gibt es nicht.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/investigativ/eu-verbannt-russische-teams-von-sportwettkaempfen,eu-sanktionen-russland-sport-100.html"
+              "url": "https://www.sportschau.de/fussball/alle-sechs-gastgeber-dabei-keine-ausweitung-auf-64-teams,fifa-startplaetze-wm-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-15T20:25:30.024000+01:00"
+          "published": "2026-12-16T23:20:39.899000+01:00"
         }
       ]
     }
