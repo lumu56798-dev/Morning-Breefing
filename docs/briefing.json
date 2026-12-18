@@ -1,41 +1,45 @@
 {
-  "date": "2026-12-17",
-  "lead": "Die Bundesregierung will den Schutzstatus syrischer Frauen und Familien überprüfen lassen, und die SPD bekommt mit Schwesig und Heil eine Doppelspitze. Im Ausland sorgen Israels Beschuss in Syrien mit getöteten UN-Soldaten und der EU-Gipfel zur Ukraine für Schlagzeilen.",
+  "date": "2026-12-18",
+  "lead": "Das US-Parlament hat Trumps Epstein-Veto überstimmt, das Gesetz tritt in Kraft. Die EZB hebt den Leitzins zum dritten Mal an.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "UN-Soldaten bei israelischem Beschuss getötet",
-          "text": "Im Süden Syriens wurden UN-Soldaten bei israelischem Beschuss getötet. Syrien spricht von einem „Bruch des Völkerrechts“.",
+          "title": "Kongress kippt Trumps Epstein-Veto",
+          "text": "Beide US-Kongresskammern haben Trumps Veto überstimmt. Das Epstein-Gesetz tritt in Kraft, die Dokumente werden veröffentlicht.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/usa-beide-kongresskammern-ueberstimmen-trumps-epstein-veto/100278493.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken-vier-weitere-schiffe-in-brand/100136895.html"
+              "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-verheerende-niederlage-im-kongress-trumps-macht-schwindet/100278764.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-17T00:08:28.159000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-17T20:01:09+00:00"
         },
         {
-          "title": "EU-Gipfel will Ukraine-Beitrittsprozess voranbringen",
-          "text": "Die EU einigte sich beim Gipfel, die Beitrittsverhandlungen mit der Ukraine noch in diesem Jahr weiter voranzubringen.",
+          "title": "Nvidia-Affäre: Lutnick weist Vorwürfe zurück",
+          "text": "US-Handelsminister Lutnick bestreitet im Senat Vorwürfe zum Schmuggel von Nvidia-Chips nach China. Er beschuldigt Finanzminister Bessent.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/nvidia-affaere-us-handelsminister-lutnick-weist-vorwuerfe-zurueck/100274230.html"
             },
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-17T05:41:32.294000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-17T21:01:44+00:00"
         }
       ]
     },
@@ -43,36 +47,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Regierung will Schutzstatus syrischer Familien prüfen",
-          "text": "Die Bundesregierung will den Schutzstatus syrischer Frauen und Familien künftig überprüfen lassen.",
+          "title": "Bundesrat berät über AfD-Prüfverfahren",
+          "text": "Auf Initiative von zehn Bundesländern prüft der Bundesrat die Chancen eines AfD-Verbotsverfahrens.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-17T05:05:54.374000+01:00"
+          "published": "2026-12-18T03:03:27.648000+01:00"
         },
         {
-          "title": "Schwesig und Heil als SPD-Doppelspitze",
-          "text": "Präsidium und Vorstand haben Manuela Schwesig und Hubertus Heil einstimmig für die künftige Doppelspitze nominiert.",
+          "title": "Wehrübungen für Reservisten verpflichtend",
+          "text": "Die Bundeswehr-Reserve soll bis 2033 um mindestens 200.000 Menschen wachsen. Wehrübungen werden verpflichtend.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/spd-der-parteisoldat-strebt-an-die-macht-heil-soll-co-chef-werden/100269930.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/morning-briefing-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd/100278439.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-16T22:37:14.381000+01:00"
+          "published": "2026-12-18T01:07:46.894000+01:00"
         }
       ]
     },
@@ -80,56 +76,60 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "EU und Indien besiegeln Freihandelsabkommen",
-          "text": "Das Abkommen soll europäischen Exporteuren jährlich bis zu vier Milliarden Euro an Zöllen sparen.",
+          "title": "EZB erhöht Leitzins erneut",
+          "text": "Die Europäische Zentralbank hebt den Leitzins zum dritten Mal an und erwartet mehr Inflation. Der Dax legt daraufhin kräftig zu.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-16T17:53:35+00:00"
-        },
-        {
-          "title": "Google zahlt Milliarde wegen KI in US-Schulen",
-          "text": "Nach Einschreiten der US-Regierung zahlt Google eine Milliarde Dollar und vollzieht eine Kehrtwende bei KI-Funktionen.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-16T22:01:28+00:00"
-        },
-        {
-          "title": "Ermittlungen der New Yorker Staatsanwaltschaft zu Nvidia",
-          "text": "Die New Yorker Generalstaatsanwältin hat Informationen zu den Aktivitäten von Nvidia-Chef Jensen Huang angefordert.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/jensen-huang-new-yorker-staatsanwaltschaft-ermittelt-zu-nvidia/100278433.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-16T21:46:18+00:00"
-        },
-        {
-          "title": "Dax unter Druck, Sorgen um Banken",
-          "text": "Der Dax rutschte unter die 200-Tage-Linie. Verluste bei US-Bankaktien wecken Sorgen vor einem Konjunkturabschwung.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/aktien-was-bedeutet-der-baerenmarkt-im-us-bankensektor-fuer-die-wirtschaft/100278012.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
+            }
+          ],
+          "channel": "wirtschaft",
+          "published": "2026-12-17T15:40:59.091000+01:00"
+        },
+        {
+          "title": "Bank of Japan hebt Leitzins an",
+          "text": "Die japanische Notenbank erhöht den Leitzins auf 1,5 Prozent, den höchsten Stand seit 1995. Der Yen zieht an.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/notenbanken-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/maerkte-asien-asiens-boersen-im-plus-yen-zieht-nach-boj-zinserhoehung-an/100278829.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-17T05:23:17+00:00"
+          "published": "2026-12-18T03:12:08+00:00"
+        },
+        {
+          "title": "Audi investiert 800 Millionen in South Carolina",
+          "text": "Audi baut ein neues Gelände-SUV in den USA und schafft rund 800 neue Arbeitsplätze.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-audi-will-neues-gelaende-suv-fuer-die-usa-in-south-carolina-bauen/100278696.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-17T14:56:39+00:00"
+        },
+        {
+          "title": "Nike-Umsatz bricht in China ein",
+          "text": "Das China-Geschäft von Nike schrumpfte im Quartal um 32 Prozent. Die Jahresprognose bleibt bestehen.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sportartikelhersteller-nike-umsatz-bricht-staerker-ein-als-erwartet-aktie-gibt-nach/100278782.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-17T22:21:22+00:00"
         }
       ]
     },
@@ -137,44 +137,40 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Krimi Games: Deal nach DHDL geplatzt",
-          "text": "Nach der Sendung „Die Höhle der Löwen“ platzte der Deal mit Judith Williams, obwohl die Gründer zugesagt hatten.",
+          "title": "Unicorn Forto schlittert in die Insolvenz",
+          "text": "Das Logistik-Startup Forto ist insolvent. Der Ticker meldet zudem 30 Millionen Euro für einen neuen Fonds von Human Impact Capital.",
           "sources": [
             {
-              "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/dhdl-63-millionen-euro-umsatz-mit-krimispielen-warum-der-deal-scheitert/x4zvgfq/"
-            },
-            {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/16/krimi-games-wie-viel-zaehlt-ein-schwaches-jahr/"
+              "url": "https://www.deutsche-startups.de/2026/12/17/vaeridion-aviation-human-impact-capital-sennder-bjoern-jopen-the-quality-group/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-16T11:51:00+00:00"
+          "published": "2026-12-17T06:55:00+00:00"
         },
         {
-          "title": "Helsing meldet 109 Mio Euro Umsatz",
-          "text": "Der Rüstungs-Startup Helsing verzeichnete 109 Millionen Euro Umsatz bei 349 Millionen Euro Verlust.",
+          "title": "Vaeridion nach Flugtaxi-Debakel",
+          "text": "Das Startup Vaeridion meldet sich nach einem Flugtaxi-Debakel zurück, Details nennt der Ticker knapp.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/"
+              "url": "https://www.deutsche-startups.de/2026/12/17/vaeridion-aviation-human-impact-capital-sennder-bjoern-jopen-the-quality-group/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-16T06:55:00+00:00"
+          "published": "2026-12-17T06:55:00+00:00"
         },
         {
-          "title": "Aus Additive Drives wird ADX Dynamics",
-          "text": "Das Unternehmen Additive Drives firmiert nun als ADX Dynamics.",
+          "title": "Kölns KI-Szene wächst über DeepL hinaus",
+          "text": "In Köln entstehen neue KI-Startups mit spezialisierten Anwendungen, etwa für Anwaltskanzleien.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/16/deutz-defensetech-helsing-tu-muenchen-spin-offs-adx-dynamics-yoummday/"
+              "url": "https://www.deutsche-startups.de/2026/12/17/koelns-ki-szene-ist-laengst-mehr-als-deepl/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-16T06:55:00+00:00"
+          "published": "2026-12-17T12:55:00+00:00"
         }
       ]
     },
@@ -182,40 +178,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Bayern-Gala gegen Barcelona",
-          "text": "Der FC Bayern feierte einen Sieg gegen Barcelona.",
+          "title": "Keine Entschädigung für Katar-Gastarbeiterfamilien",
+          "text": "Der DFB räumt Lücken ein: Gastarbeiterfamilien aus der WM-Vorbereitung in Katar erhalten keine Entschädigung.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.br.de/nachrichten/sport/champions-league-fc-bayern-frauen-fc-barcelona,VdzJmbp"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-17T00:17:20.177000+01:00"
-        },
-        {
-          "title": "Deutschland holt Gruppensieg bei Handball-Turnier",
-          "text": "Lott überragte beim Sieg gegen die Niederlande; Deutschland sicherte sich den Gruppensieg.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-16T21:04:30.148000+01:00"
-        },
-        {
-          "title": "WM 2030 bleibt bei 48 Teams",
-          "text": "Alle sechs Gastgeber sind dabei; eine Ausweitung auf 64 Teams gibt es nicht.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/alle-sechs-gastgeber-dabei-keine-ausweitung-auf-64-teams,fifa-startplaetze-wm-100.html"
+              "url": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-16T23:20:39.899000+01:00"
+          "published": "2026-12-17T16:26:16.056000+01:00"
+        },
+        {
+          "title": "Netflix sichert WM-Rechte in den USA",
+          "text": "Der Streamingdienst erhält die US-Übertragungsrechte für die Fußball-WM 2030 und 2034.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/it-medien/turniere-2030-und-2034-netflix-sichert-sich-us-uebertragungsrechte-fuer-fussball-wm/100278799.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-18T02:42:17+00:00"
+        },
+        {
+          "title": "Freiburg im Achtelfinale",
+          "text": "Der SC Freiburg gewinnt in Litauen 3:0 und steht im Achtelfinale.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.swr.de/sport/fussball/conference-league-sc-freiburg-bei-kauno-zalgiris-6-spieltag-100.html"
+            }
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-17T23:01:25+01:00"
         }
       ]
     }
