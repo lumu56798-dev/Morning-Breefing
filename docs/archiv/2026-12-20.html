@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#1b1c1f">
+<meta name="robots" content="noindex">
+<title>Morgen-Briefing</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1013);--card:light-dark(#fff,#181b20);--col:light-dark(#f9fafb,#13161a);--ink:light-dark(#15171a,#eceef1);--mute:light-dark(#6b7280,#9aa1ab);--line:light-dark(#e7e9ed,#262a31);--chip:light-dark(#eef0f3,#23272e);--side:#1b1c1f;--link:light-dark(#2563a8,#8db8e8)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);color:#e8e8ea;padding:28px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px}
+.brand{font:600 22px/1.1 "Source Serif 4",Georgia,serif;padding:0 10px;color:#fff}
+.brand small{display:block;font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#9a9ba1;margin-top:6px}
+nav{display:flex;flex-direction:column;gap:4px}
+nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;text-decoration:none;color:#c9cad0;font-size:14px}
+nav a:hover,nav a:focus-visible{background:#2b2c31;color:#fff;outline:none}
+nav a.first{background:#2b2c31;color:#fff}
+nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav b{margin-left:auto;font-weight:500;color:#8e8f95;font-size:12px}
+.foot{margin-top:auto;background:#26272c;border-radius:14px;padding:14px;font-size:13px;color:#b9bac0}
+.foot a{color:#fff;font-weight:600;text-decoration:none}
+main{padding:22px clamp(14px,3vw,32px) 48px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;margin-bottom:20px}
+.hello small{display:block;color:var(--mute);font-size:13px}
+.hello strong{font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-.01em}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mute)}
+.pill.dark{background:#111;color:#fff;border-color:#111;text-decoration:none;font-weight:600}
+.lead{background:var(--side);color:#f2f2f4;border-radius:18px;padding:20px 22px;margin-bottom:22px;font-size:16px}
+.lead span{display:block;font-size:12px;color:#a3a4aa;font-weight:600;margin-bottom:6px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.col{background:var(--col);border:1px solid var(--line);border-radius:18px;padding:12px;scroll-margin-top:16px}
+.col h2{font-size:15px;font-weight:700;text-align:center;margin:4px 0 12px}
+.col h2 em{font-style:normal;color:var(--mute);font-weight:500}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.card:first-of-type{margin-top:0}
+.card.hi{border-color:transparent}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)}
+.chip{background:var(--chip);border-radius:999px;padding:3px 10px;font-weight:600;color:var(--ink);opacity:.8}
+.card.hi .chip{background:rgba(255,255,255,.55)}
+.card h3{font-size:16.5px;line-height:1.3;margin:10px 0 6px;font-weight:700;letter-spacing:-.005em}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.card.hi p{color:var(--ink);opacity:.78}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.card.hi .src{border-color:rgba(0,0,0,.08)}
+.src a{font-size:12.5px;font-weight:600;color:var(--link);text-decoration:none;padding:4px 0}
+.src a:hover,.src a:focus-visible{text-decoration:underline}
+.mtop{display:none}
+@media (max-width:900px){
+ .app{display:block}aside{display:none}
+ .mtop{display:block;background:var(--side);color:#fff;padding:18px 16px 12px;position:sticky;top:0;z-index:2}
+ .mtop .brand{padding:0;font-size:20px}
+ .mtop nav{flex-direction:row;overflow-x:auto;gap:6px;margin:12px -16px 0;padding:0 16px;scrollbar-width:none}
+ .mtop nav a{flex:none;padding:7px 12px;background:#2b2c31;font-size:13px}
+ .mtop nav svg{display:none}
+ .board{grid-template-columns:minmax(0,1fr)}
+ .col{scroll-margin-top:120px}
+}
+</style>
+</head>
+<body>
+<div class="mtop"><div class="brand">Morgen-Briefing</div><nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>3</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav></div>
+<div class="app">
+<aside>
+<div class="brand">Morgen-Briefing<small>Tagesschau · Handelsblatt · Startup-Presse</small></div>
+<nav><a href="#weltpolitik" class=first><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Weltpolitik<b>2</b></a><a href="#deutschland"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>Deutschland<b>2</b></a><a href="#wirtschaft-maerkte"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Wirtschaft &amp; Märkte<b>4</b></a><a href="#startup-szene"><svg viewBox="0 0 24 24"><path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9zM10 18l2 3 2-3"/></svg>Startup-Szene<b>3</b></a><a href="#sport-gesellschaft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sport &amp; Gesellschaft<b>3</b></a></nav>
+<div class="foot">Erstellt 20.12.2026, 06:42 Uhr<br><a href="./">Zum Archiv →</a></div>
+</aside>
+<main>
+<div class="top">
+<div class="hello"><small>Guten Morgen. Das war</small><strong>Samstag, 19. Dezember</strong></div>
+<div class="pills"><span class="pill">14 Meldungen · ca. 2 Min.</span><a class="pill dark" href="./">Archiv</a></div>
+</div>
+<div class="lead"><span>Das Wichtigste in Kürze</span>Im Breitscheidplatz-Gedenken zehn Jahre nach dem Anschlag wurde ein islamistischer Gefährder in Berlin festgenommen. Der Streit um ein mögliches AfD-Verbotsverfahren geht weiter.</div>
+<div class="board"><section class="col" id="weltpolitik"><h2>Weltpolitik <em>(2)</em></h2><article class="card hi" style="background:light-dark(#dcf0f7,#163440)"><div class="row"><span class="chip">Ausland</span><span>02:08 Uhr</span></div><h3>Explosionen in Serbien: Verdacht fällt auf Russland</h3><p>Die New York Times berichtet unter Berufung auf anonyme Quellen über einen Verdacht gegen Russland. Die Quellen werden nicht namentlich genannt.</p><div class="src"><a href="https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Ausland</span><span>03:36 Uhr</span></div><h3>Proteste in Israel gegen die Regierung</h3><p>In Tel Aviv blockierten Demonstranten eine Straße, es kam erneut zu Zusammenstößen mit der Polizei. Netanjahu rief seine Anhänger zum Protest gegen die neue Regierung auf.</p><div class="src"><a href="https://www.tagesschau.de/ausland/asien/israel-proteste-208.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/international/israel-netanjahu-bei-protest-sie-werden-uns-nicht-zum-schweigen-bringen/100279151.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="deutschland"><h2>Deutschland <em>(2)</em></h2><article class="card hi" style="background:light-dark(#fbe1e1,#3d1f22)"><div class="row"><span class="chip">Inland</span><span>05:53 Uhr</span></div><h3>Gefährder in Berlin festgenommen</h3><p>Zehn Jahre nach dem Anschlag am Breitscheidplatz herrscht erhöhte Alarmbereitschaft. Die Polizei nahm einen islamistischen Gefährder fest, der trotz Auflagen Weihnachtsmärkte besucht haben soll.</p><div class="src"><a href="https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/deutschland/sicherheit-ermittler-nehmen-gefaehrder-aus-sorge-vor-anschlag-fest/100279158.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Inland</span><span>05:40 Uhr</span></div><h3>Streit über AfD-Verbotsprüfung</h3><p>Bundesinnenminister Dobrindt hat Vorbehalte gegen die Prüfung eines AfD-Verbots, Özdemir drängt auf Kooperation von Bund und Ländern. Kritik an Dobrindt wächst.</p><div class="src"><a href="https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html" target="_blank" rel="noopener">Tagesschau ↗</a><a href="https://www.handelsblatt.com/politik/deutschland/afd-verbot-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten/100279152.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="wirtschaft-maerkte"><h2>Wirtschaft &amp; Märkte <em>(4)</em></h2><article class="card hi" style="background:light-dark(#fcebd4,#3b2c17)"><div class="row"><span class="chip">Wirtschaft</span><span>11:16 Uhr</span></div><h3>Red Cat übernimmt Mehrheit an Steyr Motors</h3><p>Der US-Drohnenkonzern hat sich die Mehrheit am österreichischen Motorenhersteller gesichert. Die Übernahme im Wert von rund 200 Millionen Euro ist noch nicht abgeschlossen.</p><div class="src"><a href="https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>11:50 Uhr</span></div><h3>Diehl interessiert an TK-Elevator-Europageschäft</h3><p>Laut Medienberichten gehört Diehl zu den Bietern für die Europasparte von TK Elevator. Kone muss die Sparte aus kartellrechtlichen Gründen abgeben.</p><div class="src"><a href="https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>11:52 Uhr</span></div><h3>Steueränderungen ab 2027</h3><p>Der Bundesrat hat Steuergesetzen zugestimmt, die ab Januar gelten. Es gibt Verschärfungen, aber auch Steuervorteile.</p><div class="src"><a href="https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-neuen-steuerregeln-sollten-sie-jetzt-kennen/100267240.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article><article class="card"><div class="row"><span class="chip">Wirtschaft</span><span>17:23 Uhr</span></div><h3>Verschlüsselung durch KI in Gefahr</h3><p>Technische KI-Durchbrüche könnten Kryptografie gefährden, die Onlinebanking und Software-Updates schützt. Die Zeit wird knapp.</p><div class="src"><a href="https://www.handelsblatt.com/technik/ki/ki-verschluesselung-in-gefahr-droht-dem-internet-der-enigma-moment/100277709.html" target="_blank" rel="noopener">Handelsblatt ↗</a></div></article></section><section class="col" id="startup-szene"><h2>Startup-Szene <em>(3)</em></h2><article class="card hi" style="background:light-dark(#e9e3fb,#2a2444)"><div class="row"><span class="chip">Startups</span><span>10:00 Uhr</span></div><h3>Forto schlittert in die Insolvenz</h3><p>Das Logistik-Startup Forto ist insolvent. Die Meldung stammt aus dem Wochenrückblick.</p><div class="src"><a href="https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/" target="_blank" rel="noopener">deutsche-startups.de ↗</a></div></article><article class="card"><div class="row"><span class="chip">Startups</span><span>10:00 Uhr</span></div><h3>Auterion steigt zum Unicorn auf</h3><p>Das Startup Auterion hat den Unicorn-Status erreicht, also eine Bewertung von mindestens einer Milliarde Dollar.</p><div class="src"><a href="https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/" target="_blank" rel="noopener">deutsche-startups.de ↗</a></div></article><article class="card"><div class="row"><span class="chip">Startups</span><span>10:00 Uhr</span></div><h3>Beo Energy sammelt 44 Millionen Euro ein</h3><p>Das Unternehmen Beo Energy hat eine Finanzierungsrunde über 44 Millionen Euro abgeschlossen.</p><div class="src"><a href="https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/" target="_blank" rel="noopener">deutsche-startups.de ↗</a></div></article></section><section class="col" id="sport-gesellschaft"><h2>Sport &amp; Gesellschaft <em>(3)</em></h2><article class="card hi" style="background:light-dark(#dff2e4,#1a3324)"><div class="row"><span class="chip">Top-Thema</span><span>21:14 Uhr</span></div><h3>Dortmund verliert in Leipzig die Tabellenführung</h3><p>Dortmund unterlag in Leipzig und verlor die Spitze der Bundesliga-Tabelle.</p><div class="src"><a href="https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Top-Thema</span><span>17:28 Uhr</span></div><h3>Bayer Leverkusen gewinnt 4:1 gegen Frankfurt</h3><p>Leverkusen setzte seine Siegesserie mit einem 4:1 gegen Eintracht Frankfurt fort.</p><div class="src"><a href="https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article><article class="card"><div class="row"><span class="chip">Sport</span><span>17:42 Uhr</span></div><h3>Roth sorgt für Lichtblick in Engelberg</h3><p>Beim Skispringen in Engelberg überzeugte Roth, während Geiger und Wellinger enttäuschten.</p><div class="src"><a href="https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html" target="_blank" rel="noopener">Tagesschau ↗</a></div></article></section></div>
+</main>
+</div>
+</body>
+</html>

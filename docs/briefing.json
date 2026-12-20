@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-19",
-  "lead": "Der Bundesrat fordert eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens, doch Innenminister Dobrindt soll sie nicht einberufen wollen. Der Mord-Prozess um Luigi Mangione endet mit mehr als 35 Jahren Haft.",
+  "date": "2026-12-20",
+  "lead": "Im Breitscheidplatz-Gedenken zehn Jahre nach dem Anschlag wurde ein islamistischer Gefährder in Berlin festgenommen. Der Streit um ein mögliches AfD-Verbotsverfahren geht weiter.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Mangione zu über 35 Jahren Haft verurteilt",
-          "text": "Ein US-Gericht in New York hat Luigi Mangione zu mehr als 35 Jahren Haft verurteilt. Er hatte den Chef einer US-Krankenversicherung erschossen.",
+          "title": "Explosionen in Serbien: Verdacht fällt auf Russland",
+          "text": "Die New York Times berichtet unter Berufung auf anonyme Quellen über einen Verdacht gegen Russland. Die Quellen werden nicht namentlich genannt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-19T02:06:33.319000+01:00"
+          "published": "2026-12-20T02:08:18.383000+01:00"
         },
         {
-          "title": "Iran-Konflikt: Ruf nach diplomatischer Lösung",
-          "text": "Europäer und Regionalmächte beraten über den Iran-Konflikt und rufen zu Deeskalation und Dialog auf. Außenminister Wadephul betont die Notwendigkeit einer diplomatischen Lösung.",
+          "title": "Proteste in Israel gegen die Regierung",
+          "text": "In Tel Aviv blockierten Demonstranten eine Straße, es kam erneut zu Zusammenstößen mit der Polizei. Netanjahu rief seine Anhänger zum Protest gegen die neue Regierung auf.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/israel-netanjahu-bei-protest-sie-werden-uns-nicht-zum-schweigen-bringen/100279151.html"
             }
           ],
-          "channel": "inland",
-          "published": "2026-12-18T17:10:53.520000+01:00"
+          "channel": "ausland",
+          "published": "2026-12-20T03:36:21.143000+01:00"
         }
       ]
     },
@@ -39,36 +39,36 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Bundesrat fordert Prüfung eines AfD-Verbots",
-          "text": "Zwölf der 16 Bundesländer stimmten für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Laut Handelsblatt blockiert Bundesinnenminister Dobrindt das Vorhaben offenbar.",
+          "title": "Gefährder in Berlin festgenommen",
+          "text": "Zehn Jahre nach dem Anschlag am Breitscheidplatz herrscht erhöhte Alarmbereitschaft. Die Polizei nahm einen islamistischen Gefährder fest, der trotz Auflagen Weihnachtsmärkte besucht haben soll.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+              "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/sicherheit-ermittler-nehmen-gefaehrder-aus-sorge-vor-anschlag-fest/100279158.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-18T18:54:31.128000+01:00"
+          "published": "2026-12-20T05:53:55.294000+01:00"
         },
         {
-          "title": "Zehn Jahre nach Anschlag am Breitscheidplatz",
-          "text": "Heute jährt sich der islamistische Anschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. Betroffene blicken zwischen Trauer und Wut zurück.",
+          "title": "Streit über AfD-Verbotsprüfung",
+          "text": "Bundesinnenminister Dobrindt hat Vorbehalte gegen die Prüfung eines AfD-Verbots, Özdemir drängt auf Kooperation von Bund und Ländern. Kritik an Dobrindt wächst.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbot-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten/100279152.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-19T05:00:25.412000+01:00"
+          "published": "2026-12-20T05:40:12.929000+01:00"
         }
       ]
     },
@@ -76,52 +76,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "USA sanktionieren Firmen wegen Nvidia-Chips",
-          "text": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Sie will so die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
+          "title": "Red Cat übernimmt Mehrheit an Steyr Motors",
+          "text": "Der US-Drohnenkonzern hat sich die Mehrheit am österreichischen Motorenhersteller gesichert. Die Übernahme im Wert von rund 200 Millionen Euro ist noch nicht abgeschlossen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-18T19:56:18+00:00"
+          "published": "2026-12-19T10:16:31+00:00"
         },
         {
-          "title": "Stahl-Arbeitgeber legen erstes Angebot vor",
-          "text": "Die Arbeitgeber der nordwestdeutschen Stahlindustrie bieten ein zweistufiges Entgeltplus von 3,3 Prozent. Das Angebot knüpfen sie an Bedingungen, etwa bei der Arbeitszeit.",
+          "title": "Diehl interessiert an TK-Elevator-Europageschäft",
+          "text": "Laut Medienberichten gehört Diehl zu den Bietern für die Europasparte von TK Elevator. Kone muss die Sparte aus kartellrechtlichen Gründen abgeben.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/industrie-stahl-arbeitgeber-ueberraschen-in-erster-verhandlung-mit-angebot/100278603.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-18T15:40:23+00:00"
+          "published": "2026-12-19T10:50:10+00:00"
         },
         {
-          "title": "Koalition plant Entlastung für Pharmaindustrie",
-          "text": "Pharmaunternehmen sollen den Kassen ab 2027 höhere Rabatte gewähren. Nach Kritik plant die Koalition Entlastungen von bis zu 700 Millionen Euro.",
+          "title": "Steueränderungen ab 2027",
+          "text": "Der Bundesrat hat Steuergesetzen zugestimmt, die ab Januar gelten. Es gibt Verschärfungen, aber auch Steuervorteile.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/bund-700-millionen-euro-koalition-plant-entlastung-fuer-pharmaindustrie/100278907.html"
+              "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-neuen-steuerregeln-sollten-sie-jetzt-kennen/100267240.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-18T15:28:11+00:00"
+          "published": "2026-12-19T10:52:15+00:00"
         },
         {
-          "title": "US-Börsen schließen im Plus",
-          "text": "Nach der stärksten zweitägigen Kurserholung seit April 2025 haben die US-Börsen im Plus geschlossen. Die Micron-Aktie verlor.",
+          "title": "Verschlüsselung durch KI in Gefahr",
+          "text": "Technische KI-Durchbrüche könnten Kryptografie gefährden, die Onlinebanking und Software-Updates schützt. Die Zeit wird knapp.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-micron-aktie-verliert/100278991.html"
+              "url": "https://www.handelsblatt.com/technik/ki/ki-verschluesselung-in-gefahr-droht-dem-internet-der-enigma-moment/100277709.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-18T17:24:35+00:00"
+          "published": "2026-12-19T16:23:09+00:00"
         }
       ]
     },
@@ -129,40 +129,40 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Sideeye: Gründerinnen gewinnen Promi-Kundschaft",
-          "text": "Die deutschen Gründerinnen von Sideeye, einem Sonnenbrillen-Startup, haben Kendall Jenner und weitere Stars als Kundinnen gewonnen. Bezahlt wurde dafür nicht.",
+          "title": "Forto schlittert in die Insolvenz",
+          "text": "Das Logistik-Startup Forto ist insolvent. Die Meldung stammt aus dem Wochenrückblick.",
           "sources": [
             {
-              "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/kylie-jenner-traegt-ihre-brillen-bezahlt-haben-sie-sie-nie/5cckc2c/"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-18T11:10:59+00:00"
+          "published": "2026-12-19T09:00:00+00:00"
         },
         {
-          "title": "Göttert zieht Bilanz zu Zehn-Millionen-Fonds",
-          "text": "Darius Göttert hatte im November 2025 einen Young Founders Fund mit 100 geplanten Investments angekündigt. Nun äußert er sich zum Verlauf des Fonds.",
+          "title": "Auterion steigt zum Unicorn auf",
+          "text": "Das Startup Auterion hat den Unicorn-Status erreicht, also eine Bewertung von mindestens einer Milliarde Dollar.",
           "sources": [
             {
-              "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/was-aus-dem-zehn-millionen-fonds-von-darius-goettert-wurde/2q8h964/"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-18T11:23:00+00:00"
+          "published": "2026-12-19T09:00:00+00:00"
         },
         {
-          "title": "Dienstrad-Gründerin verkauft Unternehmen",
-          "text": "Christina Puello hat Deutsche Dienstrad an Finanzinvestoren verkauft. Handelsblatt zeichnet sie als Dealmakerin des Jahres aus.",
+          "title": "Beo Energy sammelt 44 Millionen Euro ein",
+          "text": "Das Unternehmen Beo Energy hat eine Finanzierungsrunde über 44 Millionen Euro abgeschlossen.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/fahrrad-diese-unternehmerin-schloss-den-deal-des-jahres/100278535.html"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-18T15:15:00+00:00"
+          "channel": "Startups",
+          "published": "2026-12-19T09:00:00+00:00"
         }
       ]
     },
@@ -170,44 +170,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "DHB-Frauen stehen im EM-Finale",
-          "text": "Die deutschen Handballerinnen gewannen gegen Norwegen und treffen im EM-Finale auf Frankreich. Auch die Männer ziehen laut Tagesschau ins EM-Finale gegen Ungarn ein.",
+          "title": "Dortmund verliert in Leipzig die Tabellenführung",
+          "text": "Dortmund unterlag in Leipzig und verlor die Spitze der Bundesliga-Tabelle.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html"
-            }
-          ],
-          "channel": "Sport",
-          "published": "2026-12-18T23:38:36.383000+01:00"
-        },
-        {
-          "title": "Bayern gewinnen verdient gegen Bremen",
-          "text": "Der FC Bayern hat Werder Bremen geschlagen und findet in die Spur zurück.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html"
+              "url": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
             }
           ],
           "channel": "Startseite",
-          "published": "2026-12-18T22:22:47.341000+01:00"
+          "published": "2026-12-19T21:14:27.353000+01:00"
         },
         {
-          "title": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
-          "text": "Vor Lampedusa sind bei einem Bootsunglück mindestens 16 Menschen ums Leben gekommen. Die Mittelmeerroute gilt als die tödlichste nach Europa.",
+          "title": "Bayer Leverkusen gewinnt 4:1 gegen Frankfurt",
+          "text": "Leverkusen setzte seine Siegesserie mit einem 4:1 gegen Eintracht Frankfurt fort.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
+              "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-18T17:36:19.511000+01:00"
+          "channel": "Startseite",
+          "published": "2026-12-19T17:28:22.668000+01:00"
+        },
+        {
+          "title": "Roth sorgt für Lichtblick in Engelberg",
+          "text": "Beim Skispringen in Engelberg überzeugte Roth, während Geiger und Wellinger enttäuschten.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-19T17:42:10.122000+01:00"
         }
       ]
     }
