@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-21",
-  "lead": "US-Geheimdienste sollen laut Berichten Russland hinter der Explosion in einer Sprengstofffabrik in Serbien sehen. In Deutschland wächst die Besorgnis, und die Energiepreise sind seit Oktober deutlich gefallen.",
+  "date": "2026-12-22",
+  "lead": "US-Kongress verschärft Chip-Exportkontrollen gegen China, was auch europäische Firmen trifft. Im Streit um ein AfD-Verbotsverfahren weist Kanzler Merz die Bund-Länder-Arbeitsgruppe zurück.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Explosion in Serbien: Russland im Verdacht",
-          "text": "Laut New York Times vermuten US-Geheimdienste russische Agenten hinter der Explosion in der Sprengstofffabrik bei Belgrad. Serbische Ermittler äußern sich nicht.",
+          "title": "Schärfere Chip-Exportkontrollen gegen China",
+          "text": "Der US-Kongress verschärft die Exportkontrollen für Chips und Chipmaschinen nach China. EU und China protestieren, auch europäische Firmen sind betroffen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
+              "url": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-20T18:01:32.792000+01:00"
+          "published": "2026-12-22T02:36:04.598000+01:00"
         },
         {
-          "title": "US-Senat billigt strengere Exportregeln für KI-Chips",
-          "text": "Der Senat will Lieferungen besonders leistungsfähiger Nvidia-Chips nach China künftig erschweren. Auslöser sind Sicherheitsbedenken.",
+          "title": "Pollard als UN-Interims-Generalsekretärin nominiert",
+          "text": "Der UN-Sicherheitsrat nominiert Catherine Pollard für zwei Monate ab Januar. Die Suche nach einer Guterres-Nachfolge zieht sich bereits seit Monaten hin.",
           "sources": [
             {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+            },
+            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html"
+              "url": "https://www.handelsblatt.com/politik/international/catherine-pollard-un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin/100279575.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-21T01:14:25+00:00"
+          "channel": "ausland",
+          "published": "2026-12-21T22:55:27.654000+01:00"
         }
       ]
     },
@@ -43,28 +43,36 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Röwekamp fordert gemeinsames Lagezentrum",
-          "text": "Vor dem Hintergrund der Explosion in Serbien fordert Röwekamp eine bessere Vernetzung der Sicherheitsbehörden.",
+          "title": "Merz lehnt Arbeitsgruppe zu AfD-Verbot ab",
+          "text": "Der Bundesrat wollte eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Kanzler Merz blockt diesen Vorschlag ab.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-ex-bundesverfassungsrichter-sehen-afd-vorpruefung-kritisch/100279524.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-21T05:09:14.893000+01:00"
+          "published": "2026-12-21T17:53:50.528000+01:00"
         },
         {
-          "title": "Aktivrente: Mehr Rentner arbeiten als geplant",
-          "text": "Der Steuerbonus für arbeitende Rentner kommt gut an. Die Zahl der Teilnehmer liegt deutlich über den Planungen von Schwarz-Rot.",
+          "title": "Pflegeheim-Kosten deutlich gestiegen",
+          "text": "Vollstationäre Betreuung kostet Heimbewohner erheblich mehr als vor zwei Jahren. Das ergab eine Analyse des IW.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert/100279238.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-20T13:42:21+00:00"
+          "channel": "inland",
+          "published": "2026-12-21T18:26:02.409000+01:00"
         }
       ]
     },
@@ -72,52 +80,93 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Energiepreise fallen seit Oktober deutlich",
-          "text": "Öl und Gas sind seit Oktober um rund ein Drittel günstiger. Das könnte deutsche Unternehmen im Winter entlasten.",
+          "title": "Commerzbank-Vorstand kündigt Rückzug an",
+          "text": "Vorstandschefin Orlopp und drei weitere Vorstände kündigen ihren Rückzug an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/energie/energie-preisverfall-bei-oel-und-gas-kommt-deutschland-durch-den-winter/100278393.html"
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-21T02:59:28+00:00"
+          "published": "2026-12-21T22:20:42+00:00"
         },
         {
-          "title": "Tesla sucht Tausende Mitarbeiter für Grünheide",
-          "text": "Für den Bau autonomer Taxis wächst das Werk in Brandenburg deutlich. Der Werksleiter nennt zahlreiche neue Stellen.",
+          "title": "E-Autos in Europa gefragt",
+          "text": "Hohe Spritpreise lassen den E-Auto-Marktanteil in Europa wachsen. BYD und Tesla legen stark zu, der Marktführer verliert leicht.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
+              "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/industrie-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279641.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-20T08:13:31+00:00"
+          "published": "2026-12-22T05:43:26+00:00"
         },
         {
-          "title": "Emiratis planen großes Rechenzentrum in Deutschland",
-          "text": "Ein Unternehmen aus den Emiraten will laut Handelsblatt in Berlin ein großes Rechenzentrum bauen. Ein deutscher Konzern könnte unterstützen.",
+          "title": "IG Metall plant Warnstreiks bei VW",
+          "text": "Im verhärteten Tarifkonflikt bei Volkswagen will die IG Metall den Druck im neuen Jahr mit Warnstreiks erhöhen.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-emiratis-wollen-milliarden-rechenzentrum-in-berlin-bauen/100278672.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-21T03:02:32+00:00"
+          "channel": "wirtschaft",
+          "published": "2026-12-21T16:29:36.274000+01:00"
         },
         {
-          "title": "Asiens Börsen folgen Wall Street ins Plus",
-          "text": "Nach der Wall-Street-Erholung steigen die Kurse in Asien. US-Inflationsdaten könnten die Zinssorgen neu anfachen.",
+          "title": "EZB rät zu mehr Bargeld",
+          "text": "Cyberangriffe auf Banken nehmen zu. Die EZB-Bankenaufsicht rät Kunden, mehr Bargeld für den Notfall vorzuhalten.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
+            }
+          ],
+          "channel": "wirtschaft",
+          "published": "2026-12-21T15:53:47.269000+01:00"
+        }
+      ]
+    },
+    {
+      "name": "Startup-Szene",
+      "items": [
+        {
+          "title": "Quantum Systems wird Decacorn",
+          "text": "Der Münchener Rüstungsffirma Quantum Systems steigt mit erweiterter Finanzierungsrunde auf elf Milliarden Dollar Bewertung. Insidern zufolge ist ein bekannter Investor dabei.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-quantum-systems-ist-jetzt-elf-milliarden-dollar-wert/100279291.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-21T04:07:12+00:00"
+          "published": "2026-12-21T17:00:00+00:00"
+        },
+        {
+          "title": "Gigs knackt 100-Millionen-ARR-Marke",
+          "text": "Das Startup Gigs erreicht laut Startup-Ticker die Marke von 100 Mio. ARR. Zudem scheitern mehrere Logistik-Startups wie Forto und InstaFreight.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-21T06:55:00+00:00"
+        },
+        {
+          "title": "Fünf neue Startups vorgestellt",
+          "text": "Deutsche-Startups.de stellt die Neugründungen Flottenfuchs, Gratify, nordnung.ai, Adjuvanto und Zymbiox vor.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-21T12:55:00+00:00"
         }
       ]
     },
@@ -125,48 +174,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Zverev und Hockey-Männer sind Sportler des Jahres",
-          "text": "In Baden-Baden wurden die Sportler des Jahres 2026 gekürt. Ausgezeichnet wurden unter anderem Zverev und die deutschen Hockey-Männer.",
+          "title": "Erste EM-Medaille seit 1994",
+          "text": "Die deutsche Mannschaft gewinnt eine EM-Medaille in Silber, die erste seit 1994.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.swr.de/sport/mehr-sport/sportler-des-jahres-2026-zverev-aicher-hockeyteam-100.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-20T22:05:00+01:00"
-        },
-        {
-          "title": "Handball-EM: Deutschland verliert Finale gegen Frankreich",
-          "text": "Die Handballerinnen verpassen den ersten EM-Titel und gewinnen Silber. Ungarn holt Bronze nach einem 79-Tore-Krimi gegen Norwegen.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/deutschland,spielbericht-frankreich-deutschland-106.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-20T22:14:40.457000+01:00"
-        },
-        {
-          "title": "Braathen gewinnt Riesenslalom in Alta Badia",
-          "text": "Lucas Pinheiro Braathen triumphiert im Regen. Auch im Bob-Weltcup setzte sich Ammour gegen Friedrich durch.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-rast-zum-naechsten-sieg,ski-alpin-riesenslalom-alta-badia-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/bob/ammour-besiegt-angeschlagenen-friedrich-auch-im-vierer,bob-vierer-cortina-100.html"
+              "url": "https://www.sportschau.de/handball/frauen-em/ein-triumph-in-silber-und-ein-geschenk-fuer-die-fans,analyse-handball-em-deutschland-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-20T17:23:50.395000+01:00"
+          "published": "2026-12-21T11:22:18.775000+01:00"
+        },
+        {
+          "title": "Darts-WM: Pietreczko früh ausgeschieden",
+          "text": "Ricardo Pietreczko scheidet bei der Darts-WM so früh wie noch nie aus.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/darts/ricardo-pikachu-pietreczko-scheidet-so-frueh-aus-wie-noch-nie,pikachu-darts-wm-aus-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-21T19:11:10.743000+01:00"
+        },
+        {
+          "title": "Vierschanzentournee mit neuen Hoffnungen",
+          "text": "Die deutschen Skispringer hoffen bei der Vierschanzentournee auf neue Anzüge und zwei Ponys.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,skispringen-deutsches-team-vor-vierschanzentournee-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-21T12:23:04.708000+01:00"
         }
       ]
     }
