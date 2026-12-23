@@ -1,41 +1,49 @@
 {
-  "date": "2026-12-22",
-  "lead": "US-Kongress verschärft Chip-Exportkontrollen gegen China, was auch europäische Firmen trifft. Im Streit um ein AfD-Verbotsverfahren weist Kanzler Merz die Bund-Länder-Arbeitsgruppe zurück.",
+  "date": "2026-12-23",
+  "lead": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Israels neuer Premier Eisenkot hat in den USA erstmals Trump getroffen; beide wollen einen Krieg gegen den Iran vorerst nicht weiter anfachen.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Schärfere Chip-Exportkontrollen gegen China",
-          "text": "Der US-Kongress verschärft die Exportkontrollen für Chips und Chipmaschinen nach China. EU und China protestieren, auch europäische Firmen sind betroffen.",
+          "title": "Israels Premier Eisenkot besucht Trump",
+          "text": "Eisenkot traf Trump auf dessen Anwesen in Florida. Beide wollen den Iran-Konflikt vorerst ruhen lassen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html"
+              "url": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-22T02:36:04.598000+01:00"
+          "published": "2026-12-23T02:22:53.630000+01:00"
         },
         {
-          "title": "Pollard als UN-Interims-Generalsekretärin nominiert",
-          "text": "Der UN-Sicherheitsrat nominiert Catherine Pollard für zwei Monate ab Januar. Die Suche nach einer Guterres-Nachfolge zieht sich bereits seit Monaten hin.",
+          "title": "Russland greift Kiew mit Raketen an",
+          "text": "Russland hat die ukrainische Hauptstadt Kiew mit ballistischen Raketen getroffen. Wadephul bezweifelt Moskaus Verhandlungsbereitschaft.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/catherine-pollard-un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin/100279575.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-wadephul-haelt-moskaus-verhandlungsbereitschaft-fuer-vorgetaeuscht/27982126.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-21T22:55:27.654000+01:00"
+          "published": "2026-12-23T01:44:05.031000+01:00"
         }
       ]
     },
@@ -43,36 +51,32 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Merz lehnt Arbeitsgruppe zu AfD-Verbot ab",
-          "text": "Der Bundesrat wollte eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Kanzler Merz blockt diesen Vorschlag ab.",
+          "title": "Unverständnis über Merz' Absage zu AfD-Verbot",
+          "text": "Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab und erntet Kritik. Die SPD stellt sich hinter den Beschluss des Bundesrats.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-ex-bundesverfassungsrichter-sehen-afd-vorpruefung-kritisch/100279524.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-spd-stellt-sich-bei-arbeitsgruppe-zu-afd-verbot-hinter-laender/100279771.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-21T17:53:50.528000+01:00"
+          "published": "2026-12-22T18:55:17.216000+01:00"
         },
         {
-          "title": "Pflegeheim-Kosten deutlich gestiegen",
-          "text": "Vollstationäre Betreuung kostet Heimbewohner erheblich mehr als vor zwei Jahren. Das ergab eine Analyse des IW.",
+          "title": "Telefonische Krankschreibung ungewiss",
+          "text": "Unklar ist, ob die telefonische Krankschreibung zum 1. Januar wie geplant wegfällt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-21T18:26:02.409000+01:00"
+          "published": "2026-12-22T12:14:52.606000+01:00"
         }
       ]
     },
@@ -80,52 +84,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Commerzbank-Vorstand kündigt Rückzug an",
-          "text": "Vorstandschefin Orlopp und drei weitere Vorstände kündigen ihren Rückzug an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug.",
+          "title": "SAP will KI-Spezialisten Pigment übernehmen",
+          "text": "Der Softwarekonzern plant die Übernahme des französischen Unternehmens. Es dürfte der größte Zukauf seit Jahren werden.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+              "url": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-21T22:20:42+00:00"
+          "published": "2026-12-22T12:43:44+00:00"
         },
         {
-          "title": "E-Autos in Europa gefragt",
-          "text": "Hohe Spritpreise lassen den E-Auto-Marktanteil in Europa wachsen. BYD und Tesla legen stark zu, der Marktführer verliert leicht.",
+          "title": "Baywa-Gläubiger stimmen Sanierung zu",
+          "text": "Fast alle Gläubiger unterstützen das Rettungspaket. Sie verzichten dafür auf rund 1,5 Milliarden Euro.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/industrie-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279641.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-22T05:43:26+00:00"
+          "published": "2026-12-22T16:36:50+00:00"
         },
         {
-          "title": "IG Metall plant Warnstreiks bei VW",
-          "text": "Im verhärteten Tarifkonflikt bei Volkswagen will die IG Metall den Druck im neuen Jahr mit Warnstreiks erhöhen.",
+          "title": "Omterra bereitet Abspaltung der Industriesparte vor",
+          "text": "Die frühere Siemens Energy treibt den Verkauf der Dampfturbinen-Sparte voran. Konzernchef Bruch will eine Zerschlagung vermeiden.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-seiner-industriesparte-vermeiden/100273440.html"
             }
           ],
-          "channel": "wirtschaft",
-          "published": "2026-12-21T16:29:36.274000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-23T03:00:00+00:00"
         },
         {
-          "title": "EZB rät zu mehr Bargeld",
-          "text": "Cyberangriffe auf Banken nehmen zu. Die EZB-Bankenaufsicht rät Kunden, mehr Bargeld für den Notfall vorzuhalten.",
+          "title": "Asiatische Börsen geben nach",
+          "text": "US-Sanktionspläne für Chipexporte nach China setzen Tech-Werte unter Druck.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-geben-nach-us-sanktionsplaene-setzen-tech-werte-unter-druck/100279883.html"
             }
           ],
-          "channel": "wirtschaft",
-          "published": "2026-12-21T15:53:47.269000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-23T04:35:49+00:00"
         }
       ]
     },
@@ -133,40 +137,44 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Quantum Systems wird Decacorn",
-          "text": "Der Münchener Rüstungsffirma Quantum Systems steigt mit erweiterter Finanzierungsrunde auf elf Milliarden Dollar Bewertung. Insidern zufolge ist ein bekannter Investor dabei.",
+          "title": "Deutsche Robotik-Einhörner planen für 2027",
+          "text": "Agile Robots, Neura Robotics und Robco wollen mehr Auslieferungen, Kunden und das US-Geschäft ausbauen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-quantum-systems-ist-jetzt-elf-milliarden-dollar-wert/100279291.html"
+              "url": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-roboter-vorsprung-da-tempo-fehlt/100279713.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-21T17:00:00+00:00"
+          "published": "2026-12-22T15:29:22+00:00"
         },
         {
-          "title": "Gigs knackt 100-Millionen-ARR-Marke",
-          "text": "Das Startup Gigs erreicht laut Startup-Ticker die Marke von 100 Mio. ARR. Zudem scheitern mehrere Logistik-Startups wie Forto und InstaFreight.",
+          "title": "Peec AI knackt 25 Millionen ARR",
+          "text": "Das KI-Startup meldet einen wiederkehrenden Jahresumsatz von 25 Millionen. Factorial greift zugleich Personio aus Spanien an.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/21/merlin-logistik-forto-instafreight-assemblean-gigs-masterplan-enmacc/"
+              "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-21T06:55:00+00:00"
+          "published": "2026-12-22T06:55:00+00:00"
         },
         {
           "title": "Fünf neue Startups vorgestellt",
-          "text": "Deutsche-Startups.de stellt die Neugründungen Flottenfuchs, Gratify, nordnung.ai, Adjuvanto und Zymbiox vor.",
+          "text": "Ollsoft, Sobbatical, Worklayer, Reguly und arflo sind neu am Markt.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/21/5-neue-startups-flottenfuchs-gratify-nordnung-ai-adjuvanto-zymbiox/"
+              "url": "https://www.deutsche-startups.de/2026/12/22/5-neue-startups-ollsoft-sobbatical-worklayer-reguly-arflo/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-21T12:55:00+00:00"
+          "published": "2026-12-22T12:55:00+00:00"
         }
       ]
     },
@@ -174,40 +182,48 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Erste EM-Medaille seit 1994",
-          "text": "Die deutsche Mannschaft gewinnt eine EM-Medaille in Silber, die erste seit 1994.",
+          "title": "Clint Eastwood gestorben",
+          "text": "Der Schauspieler und Oscar-Preisträger starb im Alter von 96 Jahren. Er war auch Bürgermeister von Carmel in Kalifornien.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/handball/frauen-em/ein-triumph-in-silber-und-ein-geschenk-fuer-die-fans,analyse-handball-em-deutschland-100.html"
+              "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/schauspieler-und-politiker-clint-eastwood-ist-tot/100279855.html"
             }
           ],
-          "channel": "Sport",
-          "published": "2026-12-21T11:22:18.775000+01:00"
+          "channel": "Startseite",
+          "published": "2026-12-23T05:06:05.437000+01:00"
         },
         {
-          "title": "Darts-WM: Pietreczko früh ausgeschieden",
-          "text": "Ricardo Pietreczko scheidet bei der Darts-WM so früh wie noch nie aus.",
+          "title": "SpaceX fängt erstmals beide Raketenstufen auf",
+          "text": "Beim Starship-Test gelang das Auffangen beider Stufen. Der Erfolg gilt als Schritt zu wiederverwendbaren Raketen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/ricardo-pikachu-pietreczko-scheidet-so-frueh-aus-wie-noch-nie,pikachu-darts-wm-aus-100.html"
+              "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html"
             }
           ],
-          "channel": "Sport",
-          "published": "2026-12-21T19:11:10.743000+01:00"
+          "channel": "wissen",
+          "published": "2026-12-22T21:55:45.244000+01:00"
         },
         {
-          "title": "Vierschanzentournee mit neuen Hoffnungen",
-          "text": "Die deutschen Skispringer hoffen bei der Vierschanzentournee auf neue Anzüge und zwei Ponys.",
+          "title": "Darts-WM: Bunting dominiert",
+          "text": "Bei der Darts-WM scheiden wenige Favoriten aus. Bunting setzt sich deutlich durch.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,skispringen-deutsches-team-vor-vierschanzentournee-100.html"
+              "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-21T12:23:04.708000+01:00"
+          "published": "2026-12-22T19:11:12.429000+01:00"
         }
       ]
     }
