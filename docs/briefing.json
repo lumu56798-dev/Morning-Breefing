@@ -1,49 +1,41 @@
 {
-  "date": "2026-12-23",
-  "lead": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Israels neuer Premier Eisenkot hat in den USA erstmals Trump getroffen; beide wollen einen Krieg gegen den Iran vorerst nicht weiter anfachen.",
+  "date": "2026-12-24",
+  "lead": "UN-Vollversammlung bestätigt Pollard als erste Frau an der Spitze der Vereinten Nationen als Übergangslösung. USA und China verlängern ihre Zollpause bis 10. Juli 2027.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Israels Premier Eisenkot besucht Trump",
-          "text": "Eisenkot traf Trump auf dessen Anwesen in Florida. Beide wollen den Iran-Konflikt vorerst ruhen lassen.",
+          "title": "Pollard als UN-Interims-Generalsekretärin bestätigt",
+          "text": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin bestätigt. Sie ist die erste Frau in diesem Amt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html"
+              "url": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-23T02:22:53.630000+01:00"
+          "published": "2026-12-24T05:05:52.617000+01:00"
         },
         {
-          "title": "Russland greift Kiew mit Raketen an",
-          "text": "Russland hat die ukrainische Hauptstadt Kiew mit ballistischen Raketen getroffen. Wadephul bezweifelt Moskaus Verhandlungsbereitschaft.",
+          "title": "Mehrtägige Waffenruhe im Ukraine-Krieg",
+          "text": "Eine erste von drei Waffenruhen ist in Kraft, Kiew und Moskau warnen sich gegenseitig. Zuvor gab es massive russische Angriffe auf ukrainische Städte.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-wadephul-haelt-moskaus-verhandlungsbereitschaft-fuer-vorgetaeuscht/27982126.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-23T01:44:05.031000+01:00"
+          "published": "2026-12-23T23:45:50.470000+01:00"
         }
       ]
     },
@@ -51,32 +43,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Unverständnis über Merz' Absage zu AfD-Verbot",
-          "text": "Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab und erntet Kritik. Die SPD stellt sich hinter den Beschluss des Bundesrats.",
+          "title": "Steinmeier wirbt für Dankbarkeit",
+          "text": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-spd-stellt-sich-bei-arbeitsgruppe-zu-afd-verbot-hinter-laender/100279771.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-22T18:55:17.216000+01:00"
+          "published": "2026-12-24T00:01:20.865000+01:00"
         },
         {
-          "title": "Telefonische Krankschreibung ungewiss",
-          "text": "Unklar ist, ob die telefonische Krankschreibung zum 1. Januar wie geplant wegfällt.",
+          "title": "Skandale bei den Volksbanken",
+          "text": "Zehn Volks- und Raiffeisenbanken mussten binnen drei Jahren mit 2,5 Milliarden Euro aufgefangen werden.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/volksbanken-die-krise-der-bodenstaendigen/100279286.html"
             }
           ],
-          "channel": "inland",
-          "published": "2026-12-22T12:14:52.606000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-23T18:33:19+00:00"
         }
       ]
     },
@@ -84,52 +72,56 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "SAP will KI-Spezialisten Pigment übernehmen",
-          "text": "Der Softwarekonzern plant die Übernahme des französischen Unternehmens. Es dürfte der größte Zukauf seit Jahren werden.",
+          "title": "USA und China verlängern Zollpause",
+          "text": "Die Handelspause im Zollstreit wird bis zum 10. Juli 2027 verlängert. Zusätzliche Zölle bleiben vorerst ausgesetzt.",
           "sources": [
             {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+            },
+            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html"
+              "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280069.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-22T12:43:44+00:00"
+          "channel": "ausland",
+          "published": "2026-12-24T06:26:01.695000+01:00"
         },
         {
-          "title": "Baywa-Gläubiger stimmen Sanierung zu",
-          "text": "Fast alle Gläubiger unterstützen das Rettungspaket. Sie verzichten dafür auf rund 1,5 Milliarden Euro.",
+          "title": "Russlands Ölförderung auf Rekordtief",
+          "text": "Die Förderung fiel auf den niedrigsten Stand seit 17 Jahren.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-22T16:36:50+00:00"
+          "channel": "wirtschaft",
+          "published": "2026-12-23T15:40:32.306000+01:00"
         },
         {
-          "title": "Omterra bereitet Abspaltung der Industriesparte vor",
-          "text": "Die frühere Siemens Energy treibt den Verkauf der Dampfturbinen-Sparte voran. Konzernchef Bruch will eine Zerschlagung vermeiden.",
+          "title": "Arnault-Familie will Dior-Anteile aufstocken",
+          "text": "Die Familie Arnault will 426 Euro je Aktie für die restlichen Christian-Dior-Anteile bieten.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-seiner-industriesparte-vermeiden/100273440.html"
+              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/luxuskonzern-familie-arnault-will-426-euro-je-aktie-fuer-restliche-christian-dior-anteile-bieten/100280059.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-23T03:00:00+00:00"
+          "published": "2026-12-23T21:07:55+00:00"
         },
         {
-          "title": "Asiatische Börsen geben nach",
-          "text": "US-Sanktionspläne für Chipexporte nach China setzen Tech-Werte unter Druck.",
+          "title": "SK Hynix investiert zehn Milliarden Dollar",
+          "text": "Der Chip-Hersteller plant für 2027 Milliardeninvestitionen in KI und Halbleiter.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-geben-nach-us-sanktionsplaene-setzen-tech-werte-unter-druck/100279883.html"
+              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-23T04:35:49+00:00"
+          "published": "2026-12-24T02:18:23+00:00"
         }
       ]
     },
@@ -137,44 +129,44 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Deutsche Robotik-Einhörner planen für 2027",
-          "text": "Agile Robots, Neura Robotics und Robco wollen mehr Auslieferungen, Kunden und das US-Geschäft ausbauen.",
+          "title": "Quantum Systems steigt zum Decacorn auf",
+          "text": "Der Drohnenpionier aus München erreicht eine Bewertung als Decacorn. Mitgründer Florian Seibel gibt den Co-Chefposten ab.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-roboter-vorsprung-da-tempo-fehlt/100279713.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-22T15:29:22+00:00"
-        },
-        {
-          "title": "Peec AI knackt 25 Millionen ARR",
-          "text": "Das KI-Startup meldet einen wiederkehrenden Jahresumsatz von 25 Millionen. Factorial greift zugleich Personio aus Spanien an.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/"
+              "url": "https://www.handelsblatt.com/unternehmen/start-ups/ruestung-mitgruender-von-quantum-systems-raeumt-position-als-co-chef/100280023.html"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-22T06:55:00+00:00"
+          "published": "2026-12-23T06:55:00+00:00"
         },
         {
-          "title": "Fünf neue Startups vorgestellt",
-          "text": "Ollsoft, Sobbatical, Worklayer, Reguly und arflo sind neu am Markt.",
+          "title": "EquityPitcher Ventures schließt dritten Fonds",
+          "text": "Der Fonds hat ein Volumen von 60 Millionen Euro.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/22/5-neue-startups-ollsoft-sobbatical-worklayer-reguly-arflo/"
+              "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-22T12:55:00+00:00"
+          "published": "2026-12-23T06:55:00+00:00"
+        },
+        {
+          "title": "Fünf neue Kölner Startups im Blick",
+          "text": "Die Kölner Szene bleibt dynamisch, darunter The Orange Growth, happy hours und PrivatJet.one.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/23/5-nagelneue-koelner-startups-auf-die-sich-ein-blick-lohnt/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-23T12:55:00+00:00"
         }
       ]
     },
@@ -182,48 +174,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Clint Eastwood gestorben",
-          "text": "Der Schauspieler und Oscar-Preisträger starb im Alter von 96 Jahren. Er war auch Bürgermeister von Carmel in Kalifornien.",
+          "title": "Las Vegas bekommt NBA-Team",
+          "text": "Die Stadt erhält ein NBA-Franchise für 10,5 Milliarden US-Dollar.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/schauspieler-und-politiker-clint-eastwood-ist-tot/100279855.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-23T05:06:05.437000+01:00"
-        },
-        {
-          "title": "SpaceX fängt erstmals beide Raketenstufen auf",
-          "text": "Beim Starship-Test gelang das Auffangen beider Stufen. Der Erfolg gilt als Schritt zu wiederverwendbaren Raketen.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html"
-            }
-          ],
-          "channel": "wissen",
-          "published": "2026-12-22T21:55:45.244000+01:00"
-        },
-        {
-          "title": "Darts-WM: Bunting dominiert",
-          "text": "Bei der Darts-WM scheiden wenige Favoriten aus. Bunting setzt sich deutlich durch.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html"
+              "url": "https://www.sportschau.de/basketball/nba/las-vegas-bekommt-nba-team,las-vegas-bekommt-nba-team-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-22T19:11:12.429000+01:00"
+          "published": "2026-12-23T08:02:35.259000+01:00"
+        },
+        {
+          "title": "Supermond zu Weihnachten",
+          "text": "Der Vollmond in der Nacht zum 24. Dezember ist der größte des Jahres.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html"
+            }
+          ],
+          "channel": "wissen",
+          "published": "2026-12-23T09:08:42.651000+01:00"
+        },
+        {
+          "title": "Niko Springer gewinnt Darts-WM",
+          "text": "Springer landet bei der Darts-WM einen souveränen Sieg.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/darts/niko-springer-landet-spektakulaeren-sieg,spielbericht-darts-wm-niko-springer-ryuta-arihara-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-23T15:10:07.953000+01:00"
         }
       ]
     }
