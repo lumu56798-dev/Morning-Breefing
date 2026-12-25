@@ -1,70 +1,37 @@
 {
-  "date": "2026-12-24",
-  "lead": "UN-Vollversammlung bestätigt Pollard als erste Frau an der Spitze der Vereinten Nationen als Übergangslösung. USA und China verlängern ihre Zollpause bis 10. Juli 2027.",
+  "date": "2026-12-25",
+  "lead": "Papst Leo XIV. ruft in der Christmette zum Frieden auf, während die Waffenruhe in der Ukraine weitgehend hält. In den USA behindert Wetterchaos den Reiseverkehr.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Pollard als UN-Interims-Generalsekretärin bestätigt",
-          "text": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin bestätigt. Sie ist die erste Frau in diesem Amt.",
+          "title": "Papst ruft in Christmette zu Frieden auf",
+          "text": "Papst Leo XIV. hat im Petersdom die Christmette gefeiert und zu Frieden in der Welt aufgerufen. Die Ansprache stand im Zeichen der Weihnachtsfeiern weltweit.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html"
+              "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-24T05:05:52.617000+01:00"
+          "published": "2026-12-25T02:00:15.914000+01:00"
         },
         {
-          "title": "Mehrtägige Waffenruhe im Ukraine-Krieg",
-          "text": "Eine erste von drei Waffenruhen ist in Kraft, Kiew und Moskau warnen sich gegenseitig. Zuvor gab es massive russische Angriffe auf ukrainische Städte.",
+          "title": "Waffenruhe in der Ukraine weitgehend intakt",
+          "text": "Die Waffenruhe hält laut Berichten größtenteils, an der Front gibt es vereinzelt Kampfhandlungen. Putin erklärt, keinen Vorschlag für eine längere Waffenruhe erhalten zu haben.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+              "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-23T23:45:50.470000+01:00"
-        }
-      ]
-    },
-    {
-      "name": "Deutschland",
-      "items": [
-        {
-          "title": "Steinmeier wirbt für Dankbarkeit",
-          "text": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
-            }
-          ],
-          "channel": "inland",
-          "published": "2026-12-24T00:01:20.865000+01:00"
-        },
-        {
-          "title": "Skandale bei den Volksbanken",
-          "text": "Zehn Volks- und Raiffeisenbanken mussten binnen drei Jahren mit 2,5 Milliarden Euro aufgefangen werden.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/volksbanken-die-krise-der-bodenstaendigen/100279286.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-23T18:33:19+00:00"
+          "published": "2026-12-25T05:05:58.908000+01:00"
         }
       ]
     },
@@ -72,56 +39,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "USA und China verlängern Zollpause",
-          "text": "Die Handelspause im Zollstreit wird bis zum 10. Juli 2027 verlängert. Zusätzliche Zölle bleiben vorerst ausgesetzt.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/zollstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280069.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-24T06:26:01.695000+01:00"
-        },
-        {
-          "title": "Russlands Ölförderung auf Rekordtief",
-          "text": "Die Förderung fiel auf den niedrigsten Stand seit 17 Jahren.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html"
-            }
-          ],
-          "channel": "wirtschaft",
-          "published": "2026-12-23T15:40:32.306000+01:00"
-        },
-        {
-          "title": "Arnault-Familie will Dior-Anteile aufstocken",
-          "text": "Die Familie Arnault will 426 Euro je Aktie für die restlichen Christian-Dior-Anteile bieten.",
+          "title": "Wall Street schließt an Heiligabend im Plus",
+          "text": "Der Dow Jones schloss erstmals über 50.000 Punkten. Im Fokus stand die Verlängerung der Handelsvereinbarung zwischen den USA und China.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/luxuskonzern-familie-arnault-will-426-euro-je-aktie-fuer-restliche-christian-dior-anteile-bieten/100280059.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-23T21:07:55+00:00"
+          "published": "2026-12-24T15:37:41+00:00"
         },
         {
-          "title": "SK Hynix investiert zehn Milliarden Dollar",
-          "text": "Der Chip-Hersteller plant für 2027 Milliardeninvestitionen in KI und Halbleiter.",
+          "title": "Trump will Gesetz zu KI-Chips unterzeichnen",
+          "text": "Der US-Kongress billigte den Entwurf einstimmig, China droht laut Reuters mit Exportbeschränkungen für Seltene Erden.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html"
+              "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-24T02:18:23+00:00"
+          "published": "2026-12-24T23:19:16+00:00"
+        },
+        {
+          "title": "Gauloises: Fünfte Offerte für Imperial-Marke",
+          "text": "Der Verwaltungsrat von Imperial Brands tendiert zur Offerte von Altria und Japan Tobacco. Die Bieter haben bis zum 15. Januar Zeit für ein verbindliches Angebot.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-24T23:48:56+00:00"
+        },
+        {
+          "title": "Ford zieht sich aus Köln zurück",
+          "text": "NRW spricht laut Handelsblatt mit Rüstungskonzernen über eine Ansiedlung auf dem Ford-Gelände. Die IG Metall bleibt zurückhaltend.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/autobauer-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ford-gelaende/100280135.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-24T10:25:21+00:00"
         }
       ]
     },
@@ -129,44 +92,20 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Quantum Systems steigt zum Decacorn auf",
-          "text": "Der Drohnenpionier aus München erreicht eine Bewertung als Decacorn. Mitgründer Florian Seibel gibt den Co-Chefposten ab.",
+          "title": "Zwölf deutsche Startups 2026 zu Unicorns geworden",
+          "text": "Laut Gründerszene haben zwölf Startups die Bewertung von einer Milliarde US-Dollar erreicht. Der Startup-Ticker von deutsche-startups.de nennt Decacorns und den Milliardenclub.",
           "sources": [
             {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/"
+              "name": "Gründerszene",
+              "url": "https://www.businessinsider.de/gruenderszene/12-deutsche-startups-sind-2026-unicorns-geworden-die-liste/57x3e5j/"
             },
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/start-ups/ruestung-mitgruender-von-quantum-systems-raeumt-position-als-co-chef/100280023.html"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-23T06:55:00+00:00"
-        },
-        {
-          "title": "EquityPitcher Ventures schließt dritten Fonds",
-          "text": "Der Fonds hat ein Volumen von 60 Millionen Euro.",
-          "sources": [
-            {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures/"
+              "url": "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-23T06:55:00+00:00"
-        },
-        {
-          "title": "Fünf neue Kölner Startups im Blick",
-          "text": "Die Kölner Szene bleibt dynamisch, darunter The Orange Growth, happy hours und PrivatJet.one.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/23/5-nagelneue-koelner-startups-auf-die-sich-ein-blick-lohnt/"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-23T12:55:00+00:00"
+          "published": "2026-12-24T13:34:18+00:00"
         }
       ]
     },
@@ -174,40 +113,44 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Las Vegas bekommt NBA-Team",
-          "text": "Die Stadt erhält ein NBA-Franchise für 10,5 Milliarden US-Dollar.",
+          "title": "Bethlehem feiert nach Jahren wieder Weihnachten",
+          "text": "Nach mehreren Jahren Krieg wird in Bethlehem wieder Weihnachten gefeiert, die Pfadfinder trommeln erneut. Die Touristen bleiben jedoch aus, Hotels stehen leer.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/basketball/nba/las-vegas-bekommt-nba-team,las-vegas-bekommt-nba-team-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/westjordanland-bethlehem-wartet-seit-vier-weihnachten-auf-seine-touristen/100278085.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-24T15:01:08.897000+01:00"
+        },
+        {
+          "title": "Meta-Brillen in den Niederlanden verboten",
+          "text": "Ein Gericht untersagt die Kamerabrillen wegen Datenschutzbedenken. Die Brillen bedrohten die Privatsphäre, so das Gericht.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-24T15:16:26.264000+01:00"
+        },
+        {
+          "title": "Spielplan der Darts-WM veröffentlicht",
+          "text": "Die Zeiten und Ergebnisse der Darts-WM sind online abrufbar.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-23T08:02:35.259000+01:00"
-        },
-        {
-          "title": "Supermond zu Weihnachten",
-          "text": "Der Vollmond in der Nacht zum 24. Dezember ist der größte des Jahres.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html"
-            }
-          ],
-          "channel": "wissen",
-          "published": "2026-12-23T09:08:42.651000+01:00"
-        },
-        {
-          "title": "Niko Springer gewinnt Darts-WM",
-          "text": "Springer landet bei der Darts-WM einen souveränen Sieg.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/niko-springer-landet-spektakulaeren-sieg,spielbericht-darts-wm-niko-springer-ryuta-arihara-100.html"
-            }
-          ],
-          "channel": "Sport",
-          "published": "2026-12-23T15:10:07.953000+01:00"
+          "published": "2026-12-24T08:20:35.101000+01:00"
         }
       ]
     }
