@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-26",
-  "lead": "Finnland meldet eine russische Luftraumverletzung nach einem Raketenabschuss, und die Weihnachts-Waffenruhe in der Ukraine ist beendet. In Deutschland rückt die Forschungssicherheit in den Fokus.",
+  "date": "2026-12-27",
+  "lead": "Nach dem Rücktritt von Vucic wählt Serbien einen neuen Präsidenten, während Israel und Libanon erneut Angriffe melden. Die Lage im Nahen Osten und die Spannungen rund um Kuba bleiben angespannt.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Finnland meldet russische Luftraumverletzung",
-          "text": "Ein russisches Flugzeug drang über der Ostsee in den finnischen Luftraum ein. Helsinki spricht von einem Vorfall nach einem Raketenabschuss.",
+          "title": "Serbien wählt neuen Präsidenten",
+          "text": "Nach dem Rücktritt von Vucic ist Radomir Saicic, Kandidat der Studentischen Liste, klarer Favorit. Die Wahl steht bevor.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html"
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-26T03:51:00.866000+01:00"
+          "published": "2026-12-27T05:03:54.010000+01:00"
         },
         {
-          "title": "Weihnachts-Waffenruhe in der Ukraine beendet",
-          "text": "Die Waffenruhe zwischen Russland und der Ukraine ist ausgelaufen, es gab zahlreiche Verstöße. Ein US-Militär hatte zuvor erklärt, sie halte.",
+          "title": "Israel und Libanon: Neue Luftangriffe",
+          "text": "Israel griff erstmals wieder nahe Beirut an, laut Armee galt der Angriff dem Stabschef der Hisbollah. Im Irak ist die Lage wegen einer Drohung gegen die US-Botschaft angespannt.",
           "sources": [
             {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+            },
+            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html"
+              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-25T08:51:54+00:00"
+          "channel": "ausland",
+          "published": "2026-12-27T05:47:51.938000+01:00"
         }
       ]
     },
@@ -39,28 +39,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Sicherheitsrisiko durch chinesische Gastforscher",
-          "text": "Die Bundesregierung fürchtet den Abfluss sicherheitsrelevanter Erkenntnisse nach China. Künftig könnten Forschungsgelder an Sicherheitsauflagen geknüpft werden.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/wissenschaftsspionage-bund-sieht-sicherheitsrisiko-bei-chinesischen-gastforschern/100280252.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-26T02:00:00+00:00"
-        },
-        {
-          "title": "Kirchen rufen zu Mitgefühl auf",
-          "text": "Die Kirchen appellieren zu Weihnachten an mehr Zusammenhalt und weniger Ausgrenzung.",
+          "title": "Syrerin nach München zurückgeschickt",
+          "text": "Die Bundespolizei hat eine Syrerin mit ihrer Tochter nach Syrien zurückgeschickt. Die beiden waren wochenlang am Münchner Flughafen festgesessen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-25T17:02:39+01:00"
+          "published": "2026-12-26T16:45:43.626000+01:00"
+        },
+        {
+          "title": "Industrieproduktion sinkt weiter",
+          "text": "Die Produktion in der deutschen Industrie ist zum fünften Mal in Folge gesunken. Immer mehr Betriebe schließen.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-26T09:25:52+00:00"
         }
       ]
     },
@@ -68,52 +68,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Chile schließt Kupfermine nach Umweltschäden",
-          "text": "Eine Kupfermine eines britischen Konzerns verursacht giftige Flüssigkeiten im Fluss. Chile hat die Anlage geschlossen.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-26T03:51:34.353000+01:00"
-        },
-        {
-          "title": "Kupferpreis nach Rekordhoch unter Druck",
-          "text": "Der KI-Hype hatte den Kupferpreis auf neue Höhen getrieben, Ende des Jahres ließ die Euphorie nach. Ein Ausblick sieht darin möglicherweise einen Einstieg.",
+          "title": "Hacker erbeuten Firmengelder bei Coinbase",
+          "text": "Bei der Kryptobörse Coinbase wurden Firmengelder gestohlen. Kundengelder seien nicht betroffen, das Unternehmen will das Geld zurückholen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-25T15:00:24+00:00"
+          "published": "2026-12-27T00:32:21+00:00"
         },
         {
-          "title": "Wenig Produktivitätsgewinn durch KI-Ausgaben",
-          "text": "Unternehmen investieren viel in Künstliche Intelligenz, der erwartete Produktivitätsschub bleibt oft aus. Siemens, BMW und MSG wollen gegensteuern.",
+          "title": "Chinas Autoindustrie greift Europa an",
+          "text": "Eine Studie erwartet für 2027 rund 30 Prozent mehr Verkäufe chinesischer Plug-in-Hybride und E-Autos. Neue EU-Handelsbarrieren bremsen dies offenbar kaum.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/management/deutschland-warum-ki-effekte-in-unternehmen-oft-verpuffen/100273703.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-25T08:50:58+00:00"
+          "published": "2026-12-26T12:08:12+00:00"
         },
         {
-          "title": "Weniger Netto durch Sozialbeiträge 2027",
-          "text": "Die Steuerreform ist verschoben, steigende Sozialbeiträge lassen einige Steuerzahler im neuen Jahr netto weniger haben.",
+          "title": "Silberpreis nach starkem Rückgang",
+          "text": "Der Silberpreis ist 2026 um mehr als 40 Prozent gefallen, stärker als Gold. Ob eine Erholung folgt, ist offen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-25T07:03:13+00:00"
+          "published": "2026-12-26T14:00:00+00:00"
+        },
+        {
+          "title": "Japans Börse bleibt gefragt",
+          "text": "Strategen setzen auch 2027 auf Japan, trotz verflogener KI-Euphorie. Drei Risiken könnten das Bild trüben.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-26T15:00:00+00:00"
         }
       ]
     },
@@ -121,16 +121,16 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Zwölf Startups 2026 zu Unicorns geworden",
-          "text": "Zwölf junge Unternehmen erreichten im vergangenen Jahr eine Bewertung von mindestens einer Milliarde US-Dollar. Die Liste umfasst Unternehmen aus dem Gründerumfeld.",
+          "title": "Hacker-Angriff auf Hackerkongress",
+          "text": "Unbekannte wollten offenbar Teilnehmer des bevorstehenden Hackerkongresses abschrecken. Die Veranstalter verhinderten den Versand von Zehntausenden Nachrichten.",
           "sources": [
             {
-              "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/unicorn-geworden-diese-12-deutsche-startups-haben-es-2026-geschafft/57x3e5j/"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html"
             }
           ],
-          "channel": "Startups",
-          "published": "2026-12-25T08:44:39+00:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-26T16:06:03+00:00"
         }
       ]
     },
@@ -138,32 +138,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Premier League mit sieben Spielen am Boxing Day",
-          "text": "Zum Weihnachtsprogramm stehen sieben Partien an. Dazu informiert Tagesschau über Sportübertragungen zwischen den Jahren.",
+          "title": "Ebola-Todeszahl steigt über 7.000",
+          "text": "In der DR Kongo sind mehr als 7.000 Menschen an Ebola gestorben. Die Zahl steigt weiter.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html"
-            },
+              "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-26T13:10:16.580000+01:00"
+        },
+        {
+          "title": "Erstes Vater-Sohn-Duell in der NBA",
+          "text": "In der NBA kommt es zu einem einmaligen Moment: Die Familie James tritt erstmals als Vater-Sohn-Duell an.",
+          "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html"
+              "url": "https://www.sportschau.de/basketball/nba/einmaliger-moment-fuer-familie-james-und-die-nba,lebron-bronny-james-duell-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-25T09:52:44.260000+01:00"
+          "published": "2026-12-26T17:44:13.837000+01:00"
         },
         {
-          "title": "Post-Covid: Beschwerden lassen oft nach",
-          "text": "Eine Auswertung von 94 Studien zeigt, dass Erschöpfung, Atemnot und Schlafprobleme häufig in den ersten sechs Monaten zurückgehen. Nicht bei allen.",
+          "title": "25 Jahre Euro-Bargeld",
+          "text": "Der Euro-Bargeld feiert 25 Jahre. Die Daten zeigen laut Handelsblatt eine stabile Akzeptanz, bald bekommt die Währung ein neues Gesicht.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/medizin/post-covid-94-studien-zeigen-wann-die-beschwerden-nachlassen/100279696.html"
+              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/euro-gekommen-um-zu-bleiben-25-jahre-euro-bargeld/100280306.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-25T08:17:53+00:00"
+          "published": "2026-12-26T10:56:58+00:00"
         }
       ]
     }
