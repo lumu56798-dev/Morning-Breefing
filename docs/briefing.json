@@ -1,37 +1,41 @@
 {
-  "date": "2026-12-27",
-  "lead": "Nach dem Rücktritt von Vucic wählt Serbien einen neuen Präsidenten, während Israel und Libanon erneut Angriffe melden. Die Lage im Nahen Osten und die Spannungen rund um Kuba bleiben angespannt.",
+  "date": "2026-12-28",
+  "lead": "Im Serbien-Wahl gilt Saičić als klarer Favorit, während die USA und Kuba mit Militärdruck die Schlagzeilen bestimmen. In der Wirtschaft hellt sich die Stimmung bei Unternehmen auf.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Serbien wählt neuen Präsidenten",
-          "text": "Nach dem Rücktritt von Vucic ist Radomir Saicic, Kandidat der Studentischen Liste, klarer Favorit. Die Wahl steht bevor.",
+          "title": "Serbien: Saičić gewinnt Präsidentenwahl",
+          "text": "Laut Prognosen liegt der Studentenbewegungs-Kandidat klar vorn. Der Machtwechsel gilt allerdings als noch nicht abgeschlossen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-27T05:03:54.010000+01:00"
-        },
-        {
-          "title": "Israel und Libanon: Neue Luftangriffe",
-          "text": "Israel griff erstmals wieder nahe Beirut an, laut Armee galt der Angriff dem Stabschef der Hisbollah. Im Irak ist die Lage wegen einer Drohung gegen die US-Botschaft angespannt.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html"
+              "url": "https://www.handelsblatt.com/politik/international/serbien-machtwechsel-in-serbien-moeglich-saicic-laut-prognosen-klar-vorn/100280402.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-27T05:47:51.938000+01:00"
+          "published": "2026-12-28T03:05:24.864000+01:00"
+        },
+        {
+          "title": "USA und Kuba: Militärische Eskalation möglich",
+          "text": "Die USA verstärken ihre Militärpräsenz, Berichten zufolge auch gegen Kubas Drohnenflotte. Demokraten und einzelne Republikaner warnen vor einer Eskalation.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-27T21:12:12.802000+01:00"
         }
       ]
     },
@@ -39,28 +43,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Syrerin nach München zurückgeschickt",
-          "text": "Die Bundespolizei hat eine Syrerin mit ihrer Tochter nach Syrien zurückgeschickt. Die beiden waren wochenlang am Münchner Flughafen festgesessen.",
+          "title": "Kraftstoffpreise: Tankrabatt läuft aus",
+          "text": "Tankrabatt und 12-Uhr-Regel enden zum Jahreswechsel. Der Spritpreisdeckel greift erst ab dem 6. Januar.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-26T16:45:43.626000+01:00"
+          "published": "2026-12-27T15:45:22.868000+01:00"
         },
         {
-          "title": "Industrieproduktion sinkt weiter",
-          "text": "Die Produktion in der deutschen Industrie ist zum fünften Mal in Folge gesunken. Immer mehr Betriebe schließen.",
+          "title": "Wohnimmobilienmarkt verliert an Schwung",
+          "text": "Experten erwarten für 2027 weitere Entwicklungen bei Miete, Bauzins und Kaufpreisen. Der Markt verliert aktuell an Dynamik.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
+              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-26T09:25:52+00:00"
+          "published": "2026-12-27T07:00:00+00:00"
         }
       ]
     },
@@ -68,52 +72,56 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Hacker erbeuten Firmengelder bei Coinbase",
-          "text": "Bei der Kryptobörse Coinbase wurden Firmengelder gestohlen. Kundengelder seien nicht betroffen, das Unternehmen will das Geld zurückholen.",
+          "title": "Unternehmen blicken optimistischer ins neue Jahr",
+          "text": "Laut IW-Umfrage rechnen mehr Branchen mit höherer Produktion, kaum mit mehr Jobs. Die Stimmung in der Wirtschaft bessert sich.",
           "sources": [
             {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
+            },
+            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html"
+              "url": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-27T00:32:21+00:00"
+          "channel": "wirtschaft",
+          "published": "2026-12-28T03:17:21.914000+01:00"
         },
         {
-          "title": "Chinas Autoindustrie greift Europa an",
-          "text": "Eine Studie erwartet für 2027 rund 30 Prozent mehr Verkäufe chinesischer Plug-in-Hybride und E-Autos. Neue EU-Handelsbarrieren bremsen dies offenbar kaum.",
+          "title": "Deutsche Investoren kaufen US-Wertpapiere",
+          "text": "Trotz Sorgen vor KI-Boom-Ende und Staatsverschuldung stützen Anleger den Dollar. Sie kaufen im großen Stil US-Titel.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html"
+              "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-26T12:08:12+00:00"
+          "published": "2026-12-27T15:16:22+00:00"
         },
         {
-          "title": "Silberpreis nach starkem Rückgang",
-          "text": "Der Silberpreis ist 2026 um mehr als 40 Prozent gefallen, stärker als Gold. Ob eine Erholung folgt, ist offen.",
+          "title": "Börsenausblick: KI-Boom muss liefern",
+          "text": "Investoren erwarten im neuen Jahr harte Gewinne und Cashflows statt Versprechen. Experten nennen Risiken und Chancen für den S&P 500.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-26T14:00:00+00:00"
+          "published": "2026-12-27T17:13:10+00:00"
         },
         {
-          "title": "Japans Börse bleibt gefragt",
-          "text": "Strategen setzen auch 2027 auf Japan, trotz verflogener KI-Euphorie. Drei Risiken könnten das Bild trüben.",
+          "title": "Chipstreit: Trump zögert bei Chipgesetz",
+          "text": "Trump will das Gesetz weder unterzeichnen noch stoppen. Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China belasten.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html"
+              "url": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-26T15:00:00+00:00"
+          "published": "2026-12-28T02:09:43+00:00"
         }
       ]
     },
@@ -121,16 +129,40 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Hacker-Angriff auf Hackerkongress",
-          "text": "Unbekannte wollten offenbar Teilnehmer des bevorstehenden Hackerkongresses abschrecken. Die Veranstalter verhinderten den Versand von Zehntausenden Nachrichten.",
+          "title": "Mistral von Sicherheitsvorfall betroffen",
+          "text": "Gestohlene Zugangsdaten wurden gesperrt, betroffene Testumgebungen abgeschaltet. Kunden seien informiert worden.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html"
+              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-26T16:06:03+00:00"
+          "published": "2026-12-28T01:39:28+00:00"
+        },
+        {
+          "title": "Quantenfirmen ringen um Wettbewerbsfähigkeit",
+          "text": "Deutsche Quantenfirmen erhalten so viel Geld wie nie, bleiben im internationalen Wettbewerb aber unter Druck.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/start-ups/quantentechnologie-deutschlands-quantenfirmen-ringen-um-wettbewerbsfaehigkeit/100273860.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-28T03:08:07+00:00"
+        },
+        {
+          "title": "Fintechs drängen ins Business Banking",
+          "text": "Qonto, Kontist und Revolut setzen auf Konten und Zahlungsverkehr für Gewerbekunden.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-27T16:17:40+00:00"
         }
       ]
     },
@@ -138,40 +170,48 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Ebola-Todeszahl steigt über 7.000",
-          "text": "In der DR Kongo sind mehr als 7.000 Menschen an Ebola gestorben. Die Zahl steigt weiter.",
+          "title": "Darts-WM: Schindler mit Neundarter",
+          "text": "Schindler gelingt bei der Darts-WM ein historischer Neundarter. Greaves ist als erste Frau im Achtelfinale.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
-            }
-          ],
-          "channel": "ausland",
-          "published": "2026-12-26T13:10:16.580000+01:00"
-        },
-        {
-          "title": "Erstes Vater-Sohn-Duell in der NBA",
-          "text": "In der NBA kommt es zu einem einmaligen Moment: Die Familie James tritt erstmals als Vater-Sohn-Duell an.",
-          "sources": [
+              "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html"
+            },
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/basketball/nba/einmaliger-moment-fuer-familie-james-und-die-nba,lebron-bronny-james-duell-100.html"
+              "url": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-26T17:44:13.837000+01:00"
+          "published": "2026-12-27T22:19:25.424000+01:00"
         },
         {
-          "title": "25 Jahre Euro-Bargeld",
-          "text": "Der Euro-Bargeld feiert 25 Jahre. Die Daten zeigen laut Handelsblatt eine stabile Akzeptanz, bald bekommt die Währung ein neues Gesicht.",
+          "title": "Vierschanzentournee: Skispringerinnen schreiben Geschichte",
+          "text": "Erstmals starten Skispringerinnen bei der Vierschanzentournee.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/euro-gekommen-um-zu-bleiben-25-jahre-euro-bargeld/100280306.html"
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/skispringen/endlich-vierschanzentournee-skispringerinnen-schreiben-geschichte,vierschanzentournee-vorschau-frauen-100.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/skispringen/es-macht-megaspass-stimmung-soll-skispringer-tragen,vierschanzentournee-deutsche-maenner-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-26T10:56:58+00:00"
+          "channel": "Sport",
+          "published": "2026-12-27T16:58:05.427000+01:00"
+        },
+        {
+          "title": "Palace remis, Arsenal patzt im Derby",
+          "text": "Trotz Havertz-Tor kommt Palace im Stadtderby nicht über ein Remis hinaus.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/fussball/premier-league/trotz-havertz-tor-arsenal-patzt-im-stadtderby,spielbericht-crystal-palace-arsenal-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-27T22:17:39.880000+01:00"
         }
       ]
     }
