@@ -1,41 +1,49 @@
 {
-  "date": "2026-12-28",
-  "lead": "Im Serbien-Wahl gilt Saičić als klarer Favorit, während die USA und Kuba mit Militärdruck die Schlagzeilen bestimmen. In der Wirtschaft hellt sich die Stimmung bei Unternehmen auf.",
+  "date": "2026-12-29",
+  "lead": "Die USA haben Ziele in Kuba angegriffen, was international Reaktionen und Deeskalationsforderungen auslöst. Zudem hat Putin ein Eindringen eines russischen Marschflugkörpers in den finnischen Luftraum bedauert.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Serbien: Saičić gewinnt Präsidentenwahl",
-          "text": "Laut Prognosen liegt der Studentenbewegungs-Kandidat klar vorn. Der Machtwechsel gilt allerdings als noch nicht abgeschlossen.",
+          "title": "USA greifen Ziele in Kuba an",
+          "text": "Trump begründet den Militärschlag mit einer angeblichen direkten Drohnenbedrohung und spricht von einem \"vollen Erfolg\". Kubas Präsident schließt Gespräche unter Zwang aus.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/serbien-machtwechsel-in-serbien-moeglich-saicic-laut-prognosen-klar-vorn/100280402.html"
+              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-28T03:05:24.864000+01:00"
+          "published": "2026-12-28T17:41:17.612000+01:00"
         },
         {
-          "title": "USA und Kuba: Militärische Eskalation möglich",
-          "text": "Die USA verstärken ihre Militärpräsenz, Berichten zufolge auch gegen Kubas Drohnenflotte. Demokraten und einzelne Republikaner warnen vor einer Eskalation.",
+          "title": "Putin bedauert Marschflugkörper über Finnland",
+          "text": "Putin spricht von einer technischen Störung und versichert dem finnischen Präsidenten, es habe sich um ein Versehen gehandelt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-27T21:12:12.802000+01:00"
+          "published": "2026-12-28T19:57:36.286000+01:00"
         }
       ]
     },
@@ -43,28 +51,32 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Kraftstoffpreise: Tankrabatt läuft aus",
-          "text": "Tankrabatt und 12-Uhr-Regel enden zum Jahreswechsel. Der Spritpreisdeckel greift erst ab dem 6. Januar.",
+          "title": "Bundesregierung ruft zur Deeskalation auf",
+          "text": "Die Bundesregierung bezweifelt die Einhaltung des Völkerrechts und erlässt eine Reisewarnung für Kuba.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
-            }
-          ],
-          "channel": "inland",
-          "published": "2026-12-27T15:45:22.868000+01:00"
-        },
-        {
-          "title": "Wohnimmobilienmarkt verliert an Schwung",
-          "text": "Experten erwarten für 2027 weitere Entwicklungen bei Miete, Bauzins und Kaufpreisen. Der Markt verliert aktuell an Dynamik.",
-          "sources": [
+              "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+            },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html"
+              "url": "https://www.handelsblatt.com/politik/international/usa-bundesregierung-erlaesst-nach-us-angriff-reisewarnung-fuer-kuba/29669594.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-27T07:00:00+00:00"
+          "channel": "ausland",
+          "published": "2026-12-28T17:06:19.244000+01:00"
+        },
+        {
+          "title": "Explosion in Leverkusen: Mindestens zwei Tote",
+          "text": "Nach einer Explosion ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Einsatzkräfte hoffen weiter auf Überlebende.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www1.wdr.de/nrw/rheinland/leverkusen/alkenrath-leverkusen-explosion-haus-einsturz-100.html"
+            }
+          ],
+          "channel": "Startseite",
+          "published": "2026-12-29T06:35:00+01:00"
         }
       ]
     },
@@ -72,56 +84,56 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Unternehmen blicken optimistischer ins neue Jahr",
-          "text": "Laut IW-Umfrage rechnen mehr Branchen mit höherer Produktion, kaum mit mehr Jobs. Die Stimmung in der Wirtschaft bessert sich.",
+          "title": "Kaefer: Finanzinvestor Apollo steigt aus",
+          "text": "Die Familie Koch übernimmt die Mehrheit beim Industriedienstleister Kaefer, Apollo hält künftig 25 Prozent.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-finanzinvestor-steigt-beim-deutschen-hidden-champion-kaefer-aus/100280593.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-28T13:26:44+00:00"
+        },
+        {
+          "title": "US-Börsen schließen im Minus",
+          "text": "Der Angriff auf Kuba und das Chipgesetz drückten Dow, S&P 500 und Nasdaq ins Minus.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-28T16:20:18+00:00"
+        },
+        {
+          "title": "Hackerangriffe auf Finanzfirmen",
+          "text": "Mehrere Banken und Finanzdienstleister sind Opfer von Cyberangriffen geworden. Einige Störungen dauern nach den Feiertagen an.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-28T16:35:58+00:00"
+        },
+        {
+          "title": "Bitcoin nach zwei verlustreichen Jahren",
+          "text": "Der Bitcoin verbucht erstmals zwei verlustreiche Jahre in Folge. Experten diskutieren Erholung oder Crash.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-bitcoin-steckt-in-einer-existenziellen-krise/100280566.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html"
-            }
-          ],
-          "channel": "wirtschaft",
-          "published": "2026-12-28T03:17:21.914000+01:00"
-        },
-        {
-          "title": "Deutsche Investoren kaufen US-Wertpapiere",
-          "text": "Trotz Sorgen vor KI-Boom-Ende und Staatsverschuldung stützen Anleger den Dollar. Sie kaufen im großen Stil US-Titel.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-experten-blicken-skeptisch-auf-die-entwicklung-der-kryptowaehrung/100274413.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-27T15:16:22+00:00"
-        },
-        {
-          "title": "Börsenausblick: KI-Boom muss liefern",
-          "text": "Investoren erwarten im neuen Jahr harte Gewinne und Cashflows statt Versprechen. Experten nennen Risiken und Chancen für den S&P 500.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-27T17:13:10+00:00"
-        },
-        {
-          "title": "Chipstreit: Trump zögert bei Chipgesetz",
-          "text": "Trump will das Gesetz weder unterzeichnen noch stoppen. Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China belasten.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T02:09:43+00:00"
+          "published": "2026-12-28T17:22:46+00:00"
         }
       ]
     },
@@ -129,40 +141,28 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Mistral von Sicherheitsvorfall betroffen",
-          "text": "Gestohlene Zugangsdaten wurden gesperrt, betroffene Testumgebungen abgeschaltet. Kunden seien informiert worden.",
+          "title": "Fünf neue Startups vorgestellt",
+          "text": "Arbinomos, collatio, Solid Labs, Skalvar Technologies und kivenio sind neue Gründungen aus Deutschland.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio/"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T01:39:28+00:00"
+          "channel": "Startups",
+          "published": "2026-12-28T12:55:00+00:00"
         },
         {
-          "title": "Quantenfirmen ringen um Wettbewerbsfähigkeit",
-          "text": "Deutsche Quantenfirmen erhalten so viel Geld wie nie, bleiben im internationalen Wettbewerb aber unter Druck.",
+          "title": "SportsTech-Startups im Fokus",
+          "text": "Neue Startups digitalisieren Fußball, Padel, Bouldern und Laufevents.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/start-ups/quantentechnologie-deutschlands-quantenfirmen-ringen-um-wettbewerbsfaehigkeit/100273860.html"
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten/"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T03:08:07+00:00"
-        },
-        {
-          "title": "Fintechs drängen ins Business Banking",
-          "text": "Qonto, Kontist und Revolut setzen auf Konten und Zahlungsverkehr für Gewerbekunden.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-27T16:17:40+00:00"
+          "channel": "Startups",
+          "published": "2026-12-28T10:55:00+00:00"
         }
       ]
     },
@@ -170,48 +170,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Darts-WM: Schindler mit Neundarter",
-          "text": "Schindler gelingt bei der Darts-WM ein historischer Neundarter. Greaves ist als erste Frau im Achtelfinale.",
+          "title": "Odermatt gewinnt Abfahrt in Bormio",
+          "text": "Der Schweizer triumphiert auf der Stelvio.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html"
+              "url": "https://www.sportschau.de/wintersport/ski-alpin/marco-odermatt-sieg-bormio-abfahrt-simon-jocher-ueberzeugt,ski-alpin-abfahrt-bormio-weltcup-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-27T22:19:25.424000+01:00"
+          "published": "2026-12-28T14:06:20.442000+01:00"
         },
         {
-          "title": "Vierschanzentournee: Skispringerinnen schreiben Geschichte",
-          "text": "Erstmals starten Skispringerinnen bei der Vierschanzentournee.",
+          "title": "Bayern gewinnen BBL-Spitzenspiel",
+          "text": "Die Bayern besiegen Ludwigsburg und zeigen sich wieder in starker Form.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/endlich-vierschanzentournee-skispringerinnen-schreiben-geschichte,vierschanzentournee-vorschau-frauen-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/es-macht-megaspass-stimmung-soll-skispringer-tragen,vierschanzentournee-deutsche-maenner-100.html"
+              "url": "https://www.sportschau.de/basketball/bundesliga/doch-keine-krise-bayern-gewinnen-bbl-spitzenspiel,spielbericht-bbl-bayern-ludwigsburg-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-27T16:58:05.427000+01:00"
+          "published": "2026-12-28T22:25:58.580000+01:00"
         },
         {
-          "title": "Palace remis, Arsenal patzt im Derby",
-          "text": "Trotz Havertz-Tor kommt Palace im Stadtderby nicht über ein Remis hinaus.",
+          "title": "Karl Geiger bester Deutscher in Oberstdorf",
+          "text": "Geiger ist in der Qualifikation zur Vierschanzentournee der beste Deutsche.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/premier-league/trotz-havertz-tor-arsenal-patzt-im-stadtderby,spielbericht-crystal-palace-arsenal-100.html"
+              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-weltcup-qualifikation,vierschanzentournee-maenner-oberstdorf-qualifikation-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-27T22:17:39.880000+01:00"
+          "published": "2026-12-28T19:01:18.823000+01:00"
         }
       ]
     }
