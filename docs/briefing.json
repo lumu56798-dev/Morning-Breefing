@@ -1,49 +1,45 @@
 {
-  "date": "2026-12-29",
-  "lead": "Die USA haben Ziele in Kuba angegriffen, was international Reaktionen und Deeskalationsforderungen auslöst. Zudem hat Putin ein Eindringen eines russischen Marschflugkörpers in den finnischen Luftraum bedauert.",
+  "date": "2026-12-30",
+  "lead": "Die USA und Kuba stehen nach dem US-Angriff im Mittelpunkt: Trump bestätigt Gespräche mit Havanna, der UN-Sicherheitsrat debattiert scharf. Die Koalition startet mit ungelösten Baustellen ins neue Jahr.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "USA greifen Ziele in Kuba an",
-          "text": "Trump begründet den Militärschlag mit einer angeblichen direkten Drohnenbedrohung und spricht von einem \"vollen Erfolg\". Kubas Präsident schließt Gespräche unter Zwang aus.",
+          "title": "Trump bestätigt Gespräche mit Havanna",
+          "text": "Nach dem US-Angriff auf Kuba bestätigt Trump Gespräche mit der kubanischen Regierung. Kritik kommt auch von Verbündeten.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+              "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
             },
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
+              "url": "https://www.handelsblatt.com/politik/international/usa-kostenpflichtige-trump-posts-verletzen-laut-us-gericht-die-verfassung/29669594.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-28T17:41:17.612000+01:00"
+          "channel": "Startseite",
+          "published": "2026-12-30T05:02:24.506000+01:00"
         },
         {
-          "title": "Putin bedauert Marschflugkörper über Finnland",
-          "text": "Putin spricht von einer technischen Störung und versichert dem finnischen Präsidenten, es habe sich um ein Versehen gehandelt.",
+          "title": "UN-Sicherheitsrat debattiert Angriff auf Kuba",
+          "text": "Im UN-Sicherheitsrat gab es Mahnungen und Kritik am militärischen Vorgehen der US-Regierung. Russland und China verurteilten den Angriff.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html"
+              "url": "https://www.handelsblatt.com/politik/international/usa-kostenpflichtige-trump-posts-verletzen-laut-us-gericht-die-verfassung/29669594.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-28T19:57:36.286000+01:00"
+          "published": "2026-12-30T03:49:12.151000+01:00"
         }
       ]
     },
@@ -51,32 +47,32 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Bundesregierung ruft zur Deeskalation auf",
-          "text": "Die Bundesregierung bezweifelt die Einhaltung des Völkerrechts und erlässt eine Reisewarnung für Kuba.",
+          "title": "Merz startet mit Koalitionsproblemen ins Jahr",
+          "text": "Kanzler Merz muss nach den Feiertagen mehrere Baustellen der Koalition bearbeiten. Ein Cyberangriff traf auch das Umweltministerium.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/koalition-diese-fuenf-probleme-nimmt-kanzler-merz-mit-ins-neue-jahr/100273802.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-bundesregierung-erlaesst-nach-us-angriff-reisewarnung-fuer-kuba/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html"
             }
           ],
-          "channel": "ausland",
-          "published": "2026-12-28T17:06:19.244000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-30T02:57:27+00:00"
         },
         {
-          "title": "Explosion in Leverkusen: Mindestens zwei Tote",
-          "text": "Nach einer Explosion ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Einsatzkräfte hoffen weiter auf Überlebende.",
+          "title": "Cyberangriff auf Bundesregierung",
+          "text": "Angreifer nutzten eine Sicherheitslücke bei einem Newsletter-Dienstleister aus. Personenbezogene Daten sind betroffen.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www1.wdr.de/nrw/rheinland/leverkusen/alkenrath-leverkusen-explosion-haus-einsturz-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html"
             }
           ],
-          "channel": "Startseite",
-          "published": "2026-12-29T06:35:00+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-29T17:56:19+00:00"
         }
       ]
     },
@@ -84,56 +80,56 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Kaefer: Finanzinvestor Apollo steigt aus",
-          "text": "Die Familie Koch übernimmt die Mehrheit beim Industriedienstleister Kaefer, Apollo hält künftig 25 Prozent.",
+          "title": "Tankrabatt fällt weg",
+          "text": "Tankstellen erwarten nach Silvester einen Preissprung. Der Tankstellenverband rät zum Volltanken.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-finanzinvestor-steigt-beim-deutschen-hidden-champion-kaefer-aus/100280593.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T13:26:44+00:00"
+          "channel": "wirtschaft",
+          "published": "2026-12-30T05:10:26.892000+01:00"
         },
         {
-          "title": "US-Börsen schließen im Minus",
-          "text": "Der Angriff auf Kuba und das Chipgesetz drückten Dow, S&P 500 und Nasdaq ins Minus.",
+          "title": "Warnung vor Kursverlusten an Börsen",
+          "text": "EZB und Fed warnen vor Neubewertungen an Aktien- und Anleihemärkten im neuen Jahr. Auch die Renditen von Staatsanleihen stehen im Fokus.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T16:20:18+00:00"
-        },
-        {
-          "title": "Hackerangriffe auf Finanzfirmen",
-          "text": "Mehrere Banken und Finanzdienstleister sind Opfer von Cyberangriffen geworden. Einige Störungen dauern nach den Feiertagen an.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-28T16:35:58+00:00"
-        },
-        {
-          "title": "Bitcoin nach zwei verlustreichen Jahren",
-          "text": "Der Bitcoin verbucht erstmals zwei verlustreiche Jahre in Folge. Experten diskutieren Erholung oder Crash.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-bitcoin-steckt-in-einer-existenziellen-krise/100280566.html"
+              "url": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-experten-blicken-skeptisch-auf-die-entwicklung-der-kryptowaehrung/100274413.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/geldanlage-steigen-die-renditen-von-staatsanleihen-2027-weiter/100274492.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-28T17:22:46+00:00"
+          "published": "2026-12-29T07:50:44+00:00"
+        },
+        {
+          "title": "China fördert E-Autos mit Kaufprämien",
+          "text": "Angesichts schwacher Nachfrage weitet Peking die Förderung für Elektroautos aus. Zuschüsse für reine Verbrenner entfallen.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/asien-china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln/100280957.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-30T02:14:42+00:00"
+        },
+        {
+          "title": "US-Gericht stoppt Perpetuals",
+          "text": "Ein US-Gericht hat die von der CFTC erlaubten Perpetuals blockiert. Klagen klassischer Börsen waren erfolgreich.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-29T20:51:23+00:00"
         }
       ]
     },
@@ -141,28 +137,40 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Fünf neue Startups vorgestellt",
-          "text": "Arbinomos, collatio, Solid Labs, Skalvar Technologies und kivenio sind neue Gründungen aus Deutschland.",
+          "title": "Zwölf deutsche Unicorns im Jahr 2026",
+          "text": "Zwölf Startups aus Deutschland haben 2026 die Marke von einer Milliarde Dollar Bewertung geknackt. Das waren deutlich mehr als im Vorjahr.",
           "sources": [
             {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio/"
+              "name": "Gründerszene",
+              "url": "https://www.businessinsider.de/gruenderszene/die-unicorns-von-morgen-auf-diese-9-deutschen-startups-setzen-top-investoren-fuer-2027/65nfz38/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-28T12:55:00+00:00"
+          "published": "2026-12-29T09:00:00+00:00"
         },
         {
-          "title": "SportsTech-Startups im Fokus",
-          "text": "Neue Startups digitalisieren Fußball, Padel, Bouldern und Laufevents.",
+          "title": "Elf Kölner Startups mit Finanzierungsrunden",
+          "text": "Mehrere Kölner Startups, darunter Jupus, eternal.ag und foodforecast, sammelten 2026 Millionen von Investoren ein.",
           "sources": [
             {
               "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten/"
+              "url": "https://www.deutsche-startups.de/2026/12/29/11-koelner-startups-die-zuletzt-bei-vcs-punkten-konnten/"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-28T10:55:00+00:00"
+          "published": "2026-12-29T10:55:00+00:00"
+        },
+        {
+          "title": "Fünf neue Startups vorgestellt",
+          "text": "Die Plattform deutsche-startups.de stellt KlarBeats, ohrheld, Compi, GetTeddy und AriaFlow vor.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-29T12:55:00+00:00"
         }
       ]
     },
@@ -170,40 +178,48 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Odermatt gewinnt Abfahrt in Bormio",
-          "text": "Der Schweizer triumphiert auf der Stelvio.",
+          "title": "Lindvik gewinnt Auftakt der Vierschanzentournee",
+          "text": "Der Norweger Lindvik gewann den Auftakt in Oberstdorf. Die DSV-Adler zeigten eine historisch schwache Leistung.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/ski-alpin/marco-odermatt-sieg-bormio-abfahrt-simon-jocher-ueberzeugt,ski-alpin-abfahrt-bormio-weltcup-100.html"
+              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/skispringen/so-lief-der-start-in-die-vierschanzentournee,vierschanzentournee-reportage-oberstdorf-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-28T14:06:20.442000+01:00"
+          "published": "2026-12-29T19:42:05.715000+01:00"
         },
         {
-          "title": "Bayern gewinnen BBL-Spitzenspiel",
-          "text": "Die Bayern besiegen Ludwigsburg und zeigen sich wieder in starker Form.",
+          "title": "Darts-WM: Gurney wirft van Veen raus",
+          "text": "Gurney gewann nach Comeback gegen Vorjahresfinalist van Veen. Van Gerwen scheiterte bereits in Runde drei.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/basketball/bundesliga/doch-keine-krise-bayern-gewinnen-bbl-spitzenspiel,spielbericht-bbl-bayern-ludwigsburg-100.html"
+              "url": "https://www.sportschau.de/darts/comeback-sieg-gurney-schmeisst-vorjahresfinalist-van-veen-raus,wm-london-12-28-100.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-28T22:25:58.580000+01:00"
+          "published": "2026-12-29T08:01:57.914000+01:00"
         },
         {
-          "title": "Karl Geiger bester Deutscher in Oberstdorf",
-          "text": "Geiger ist in der Qualifikation zur Vierschanzentournee der beste Deutsche.",
+          "title": "NABU verleiht Dinosaurier des Jahres",
+          "text": "Der NABU vergab seinen Negativpreis für rückschrittlichen Umweltschutz an die Bundesregierung.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-weltcup-qualifikation,vierschanzentournee-maenner-oberstdorf-qualifikation-100.html"
+              "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
             }
           ],
-          "channel": "Sport",
-          "published": "2026-12-28T19:01:18.823000+01:00"
+          "channel": "wissen",
+          "published": "2026-12-30T00:05:20.763000+01:00"
         }
       ]
     }
