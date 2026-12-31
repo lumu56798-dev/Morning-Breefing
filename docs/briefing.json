@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-30",
-  "lead": "Die USA und Kuba stehen nach dem US-Angriff im Mittelpunkt: Trump bestätigt Gespräche mit Havanna, der UN-Sicherheitsrat debattiert scharf. Die Koalition startet mit ungelösten Baustellen ins neue Jahr.",
+  "date": "2026-12-31",
+  "lead": "Die Bundesregierung sieht im US-Angriff auf Kuba einen Verstoß gegen das Völkerrecht, und Russland wird mit einem mutmaßlichen Anschlagsplan in Verbindung gebracht. Zum Jahreswechsel gilt in der Ukraine eine neue Feuerpause.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Trump bestätigt Gespräche mit Havanna",
-          "text": "Nach dem US-Angriff auf Kuba bestätigt Trump Gespräche mit der kubanischen Regierung. Kritik kommt auch von Verbündeten.",
+          "title": "Bundesregierung kritisiert US-Angriff auf Kuba",
+          "text": "Berlin sieht im US-Angriff auf Kuba keine völkerrechtliche Grundlage. Auch Russland und China verurteilten den Angriff bei der UN.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
+              "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-kostenpflichtige-trump-posts-verletzen-laut-us-gericht-die-verfassung/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-werden-nicht-vor-dem-imperium-in-die-knie-gehen/29669594.html"
             }
           ],
-          "channel": "Startseite",
-          "published": "2026-12-30T05:02:24.506000+01:00"
+          "channel": "inland",
+          "published": "2026-12-30T16:38:25.401000+01:00"
         },
         {
-          "title": "UN-Sicherheitsrat debattiert Angriff auf Kuba",
-          "text": "Im UN-Sicherheitsrat gab es Mahnungen und Kritik am militärischen Vorgehen der US-Regierung. Russland und China verurteilten den Angriff.",
+          "title": "Neue Waffenruhe in der Ukraine in Kraft",
+          "text": "Zum Jahreswechsel sollen für 48 Stunden die Waffen schweigen. Kurz zuvor gab es heftige Angriffe.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-kostenpflichtige-trump-posts-verletzen-laut-us-gericht-die-verfassung/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-30T03:49:12.151000+01:00"
+          "published": "2026-12-30T22:17:57.039000+01:00"
         }
       ]
     },
@@ -47,32 +43,32 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Merz startet mit Koalitionsproblemen ins Jahr",
-          "text": "Kanzler Merz muss nach den Feiertagen mehrere Baustellen der Koalition bearbeiten. Ein Cyberangriff traf auch das Umweltministerium.",
+          "title": "Bundesanwaltschaft ermittelt wegen Brandanschlagsplans",
+          "text": "Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben. Die Ermittler prüfen einen Auftrag aus Russland.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/koalition-diese-fuenf-probleme-nimmt-kanzler-merz-mit-ins-neue-jahr/100273802.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
             },
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-30T02:57:27+00:00"
+          "channel": "inland",
+          "published": "2026-12-30T15:04:02.940000+01:00"
         },
         {
-          "title": "Cyberangriff auf Bundesregierung",
-          "text": "Angreifer nutzten eine Sicherheitslücke bei einem Newsletter-Dienstleister aus. Personenbezogene Daten sind betroffen.",
+          "title": "Merz ruft zu Zuversicht auf",
+          "text": "In seiner Neujahrsansprache mahnt der Kanzler Selbstbewusstsein und Zusammenhalt an. Spaltung dürfe das Land nicht prägen.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html"
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
             }
           ],
-          "channel": "Top-Themen",
-          "published": "2026-12-29T17:56:19+00:00"
+          "channel": "inland",
+          "published": "2026-12-31T00:00:35.675000+01:00"
         }
       ]
     },
@@ -80,56 +76,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Tankrabatt fällt weg",
-          "text": "Tankstellen erwarten nach Silvester einen Preissprung. Der Tankstellenverband rät zum Volltanken.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
-            }
-          ],
-          "channel": "wirtschaft",
-          "published": "2026-12-30T05:10:26.892000+01:00"
-        },
-        {
-          "title": "Warnung vor Kursverlusten an Börsen",
-          "text": "EZB und Fed warnen vor Neubewertungen an Aktien- und Anleihemärkten im neuen Jahr. Auch die Renditen von Staatsanleihen stehen im Fokus.",
+          "title": "US-Börsen schließen im Minus",
+          "text": "Dow, S&P 500 und Nasdaq verlieren kurz vor Jahresende. Die Fed stellt weitere Zinserhöhungen in Aussicht.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/geldanlage-steigen-die-renditen-von-staatsanleihen-2027-weiter/100274492.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-29T07:50:44+00:00"
+          "published": "2026-12-30T21:10:33+00:00"
         },
         {
-          "title": "China fördert E-Autos mit Kaufprämien",
-          "text": "Angesichts schwacher Nachfrage weitet Peking die Förderung für Elektroautos aus. Zuschüsse für reine Verbrenner entfallen.",
+          "title": "Hunderttausende Solaranlagen verlieren Förderung",
+          "text": "Ende 2026 fallen teure Anlagen nach 20 Jahren aus dem EEG. Für den Bundeshaushalt bedeutet das eine Entlastung.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/asien-china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln/100280957.html"
+              "url": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-30T02:14:42+00:00"
+          "published": "2026-12-30T12:55:47+00:00"
         },
         {
-          "title": "US-Gericht stoppt Perpetuals",
-          "text": "Ein US-Gericht hat die von der CFTC erlaubten Perpetuals blockiert. Klagen klassischer Börsen waren erfolgreich.",
+          "title": "Kering-Aktie fällt nach Aussagen des Chefs",
+          "text": "Ein Video einer Mitarbeiterversammlung bringt Kering-Chef Luca de Meo unter Druck. Die Aktie gab nach.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html"
+              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-29T20:51:23+00:00"
+          "published": "2026-12-30T15:53:59+00:00"
+        },
+        {
+          "title": "Mehr Zukäufe bei Versicherern erwartet",
+          "text": "Branchenexperten rechnen nach einem verhaltenen Jahr 2026 mit mehr Deals. Banken spielen dabei eine wichtige Rolle.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-branchenexperten-erwarten-2027-mehr-zukaeufe-bei-versicherern/100276826.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-30T16:43:33+00:00"
         }
       ]
     },
@@ -137,8 +129,32 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Zwölf deutsche Unicorns im Jahr 2026",
-          "text": "Zwölf Startups aus Deutschland haben 2026 die Marke von einer Milliarde Dollar Bewertung geknackt. Das waren deutlich mehr als im Vorjahr.",
+          "title": "Fünf neue deutsche Startups vorgestellt",
+          "text": "Screenless, Starforge, Elsterbot, Sheforms und Feeds stellen sich vor. Die Neugründungen werden als spannend beschrieben.",
+          "sources": [
+            {
+              "name": "deutsche-startups.de",
+              "url": "https://www.deutsche-startups.de/2026/12/30/5-neue-startups-screenless-starforge-elsterbot-sheforms-feeds/"
+            }
+          ],
+          "channel": "Startups",
+          "published": "2026-12-30T12:55:00+00:00"
+        },
+        {
+          "title": "Neura-Gründer als Jungunternehmer des Jahres",
+          "text": "David Reger hat Neura Robotics aufgebaut, das mit Milliarden Euro bewertet ist. Er setzt auf physische KI.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/technik/ki/robotik-so-schaffte-neura-gruender-david-reger-den-aufstieg/100275613.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-30T12:54:00+00:00"
+        },
+        {
+          "title": "Zwölf deutsche Einhörner im Jahr 2026",
+          "text": "Zwölf Startups aus dem Ökosystem knackten die Marke von einer Milliarde Dollar. Im Vorjahr waren es fünf.",
           "sources": [
             {
               "name": "Gründerszene",
@@ -146,31 +162,7 @@
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-29T09:00:00+00:00"
-        },
-        {
-          "title": "Elf Kölner Startups mit Finanzierungsrunden",
-          "text": "Mehrere Kölner Startups, darunter Jupus, eternal.ag und foodforecast, sammelten 2026 Millionen von Investoren ein.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/29/11-koelner-startups-die-zuletzt-bei-vcs-punkten-konnten/"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-29T10:55:00+00:00"
-        },
-        {
-          "title": "Fünf neue Startups vorgestellt",
-          "text": "Die Plattform deutsche-startups.de stellt KlarBeats, ohrheld, Compi, GetTeddy und AriaFlow vor.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24/"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-29T12:55:00+00:00"
+          "published": "2026-12-30T10:00:00+00:00"
         }
       ]
     },
@@ -178,48 +170,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Lindvik gewinnt Auftakt der Vierschanzentournee",
-          "text": "Der Norweger Lindvik gewann den Auftakt in Oberstdorf. Die DSV-Adler zeigten eine historisch schwache Leistung.",
+          "title": "Wirtz trifft: Liverpool dreht Spiel gegen Fulham",
+          "text": "Liverpool gewinnt nach 0:2-Rückstand 5:2. Ein brutales Foul ermöglichte das Comeback.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/so-lief-der-start-in-die-vierschanzentournee,vierschanzentournee-reportage-oberstdorf-100.html"
+              "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-29T19:42:05.715000+01:00"
+          "published": "2026-12-30T23:35:07.642000+01:00"
         },
         {
-          "title": "Darts-WM: Gurney wirft van Veen raus",
-          "text": "Gurney gewann nach Comeback gegen Vorjahresfinalist van Veen. Van Gerwen scheiterte bereits in Runde drei.",
+          "title": "Norwegen gewinnt Biathlon-Weltcup auf Schalke",
+          "text": "In der Arena Schalke siegt die norwegische Mannschaft. Der Wettbewerb fand im Rahmen des Biathlon-Events statt.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/comeback-sieg-gurney-schmeisst-vorjahresfinalist-van-veen-raus,wm-london-12-28-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html"
+              "url": "https://www.sportschau.de/wintersport/biathlon/norwegen-schnappt-sich-sieg-in-der-arena,world-team-challenge-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-29T08:01:57.914000+01:00"
+          "published": "2026-12-30T19:50:00+01:00"
         },
         {
-          "title": "NABU verleiht Dinosaurier des Jahres",
-          "text": "Der NABU vergab seinen Negativpreis für rückschrittlichen Umweltschutz an die Bundesregierung.",
+          "title": "Schauspielerin Gudrun Ritter gestorben",
+          "text": "Die Berliner Theater- und Filmschauspielerin ist im Alter von 90 Jahren gestorben.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
+              "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html"
             }
           ],
-          "channel": "wissen",
-          "published": "2026-12-30T00:05:20.763000+01:00"
+          "channel": "Startseite",
+          "published": "2026-12-30T19:32:46.492000+01:00"
         }
       ]
     }
