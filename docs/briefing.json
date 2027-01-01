@@ -1,41 +1,33 @@
 {
-  "date": "2026-12-31",
-  "lead": "Die Bundesregierung sieht im US-Angriff auf Kuba einen Verstoß gegen das Völkerrecht, und Russland wird mit einem mutmaßlichen Anschlagsplan in Verbindung gebracht. Zum Jahreswechsel gilt in der Ukraine eine neue Feuerpause.",
+  "date": "2027-01-01",
+  "lead": "Deutschland hat das Jahr 2027 begrüßt, Bundeskanzler Merz hat in seiner Neujahrsansprache zu Zuversicht aufgerufen. Im Nahen Osten und bei den Zöllen der USA spitzt sich die Lage zu.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Bundesregierung kritisiert US-Angriff auf Kuba",
-          "text": "Berlin sieht im US-Angriff auf Kuba keine völkerrechtliche Grundlage. Auch Russland und China verurteilten den Angriff bei der UN.",
+          "title": "Iran-Konflikt: USA beraten über weitere Schritte",
+          "text": "US-Sicherheitsberater besprechen laut Handelsblatt weitere Schritte gegen Iran, die Ölpreise steigen deutlich. Irans Außenminister warnt die USA.",
           "sources": [
             {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
-            },
-            {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-werden-nicht-vor-dem-imperium-in-die-knie-gehen/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html"
             }
           ],
-          "channel": "inland",
-          "published": "2026-12-30T16:38:25.401000+01:00"
+          "channel": "Top-Themen",
+          "published": "2026-12-31T14:24:33+00:00"
         },
         {
-          "title": "Neue Waffenruhe in der Ukraine in Kraft",
-          "text": "Zum Jahreswechsel sollen für 48 Stunden die Waffen schweigen. Kurz zuvor gab es heftige Angriffe.",
+          "title": "Größter Gefangenenaustausch im Ukraine-Krieg",
+          "text": "Ukraine und Russland haben den bislang größten Austausch von Soldaten aus der Gefangenschaft abgeschlossen.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html"
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-30T22:17:57.039000+01:00"
+          "published": "2026-12-31T12:11:31.253000+01:00"
         }
       ]
     },
@@ -43,32 +35,32 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Bundesanwaltschaft ermittelt wegen Brandanschlagsplans",
-          "text": "Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben. Die Ermittler prüfen einen Auftrag aus Russland.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html"
-            }
-          ],
-          "channel": "inland",
-          "published": "2026-12-30T15:04:02.940000+01:00"
-        },
-        {
-          "title": "Merz ruft zu Zuversicht auf",
-          "text": "In seiner Neujahrsansprache mahnt der Kanzler Selbstbewusstsein und Zusammenhalt an. Spaltung dürfe das Land nicht prägen.",
+          "title": "Neujahrsansprache von Kanzler Merz",
+          "text": "Merz ruft zu Zuversicht und Zusammenhalt auf und hält an den Reformen bei Rente, Gesundheit und Soziales fest.",
           "sources": [
             {
               "name": "Tagesschau",
               "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html"
             }
           ],
           "channel": "inland",
-          "published": "2026-12-31T00:00:35.675000+01:00"
+          "published": "2026-12-31T18:07:55.796000+01:00"
+        },
+        {
+          "title": "Cyberangriff auf Brandenburger Landtag",
+          "text": "Ein mutmaßlicher Cyberangriff betrifft den Landtag. Auch das Berliner Abgeordnetenhaus könnte betroffen sein.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
+            }
+          ],
+          "channel": "Top-Themen",
+          "published": "2026-12-31T18:11:13+00:00"
         }
       ]
     },
@@ -76,52 +68,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "US-Börsen schließen im Minus",
-          "text": "Dow, S&P 500 und Nasdaq verlieren kurz vor Jahresende. Die Fed stellt weitere Zinserhöhungen in Aussicht.",
+          "title": "Trump erhöht Zölle auf kanadische Autos",
+          "text": "Die Zölle auf Autos aus Kanada steigen auf 35 Prozent, auch wichtige Autoteile sollen betroffen sein.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html"
+              "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-30T21:10:33+00:00"
+          "published": "2026-12-31T21:56:29+00:00"
         },
         {
-          "title": "Hunderttausende Solaranlagen verlieren Förderung",
-          "text": "Ende 2026 fallen teure Anlagen nach 20 Jahren aus dem EEG. Für den Bundeshaushalt bedeutet das eine Entlastung.",
+          "title": "Zölle auf Kupfer lassen Preise steigen",
+          "text": "Ab Januar 2027 fallen 15 Prozent Zoll an, später 30 Prozent. Die Rohstoffpreise reagierten deutlich.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html"
+              "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-30T12:55:47+00:00"
+          "published": "2026-12-31T07:19:53+00:00"
         },
         {
-          "title": "Kering-Aktie fällt nach Aussagen des Chefs",
-          "text": "Ein Video einer Mitarbeiterversammlung bringt Kering-Chef Luca de Meo unter Druck. Die Aktie gab nach.",
+          "title": "Wall Street schließt 2026 mit Verlusten",
+          "text": "Dow, S&P 500 und Nasdaq verlieren zum Jahresende, während die Ölpreise steigen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-kering-aktie-faellt-nach-abfaelligen-aeusserungen-des-konzernchefs/100281062.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-30T15:53:59+00:00"
+          "published": "2026-12-31T21:33:23+00:00"
         },
         {
-          "title": "Mehr Zukäufe bei Versicherern erwartet",
-          "text": "Branchenexperten rechnen nach einem verhaltenen Jahr 2026 mit mehr Deals. Banken spielen dabei eine wichtige Rolle.",
+          "title": "Einhell holt Batterieproduktion nach Europa",
+          "text": "Der bayerische Werkzeughersteller baut ein neues Batteriewerk in Ungarn auf.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-branchenexperten-erwarten-2027-mehr-zukaeufe-bei-versicherern/100276826.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/technologie-einhell-holt-die-produktion-aus-china-zurueck-nach-europa/100276496.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-30T16:43:33+00:00"
+          "published": "2026-12-31T11:59:19+00:00"
         }
       ]
     },
@@ -129,40 +121,20 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Fünf neue deutsche Startups vorgestellt",
-          "text": "Screenless, Starforge, Elsterbot, Sheforms und Feeds stellen sich vor. Die Neugründungen werden als spannend beschrieben.",
-          "sources": [
-            {
-              "name": "deutsche-startups.de",
-              "url": "https://www.deutsche-startups.de/2026/12/30/5-neue-startups-screenless-starforge-elsterbot-sheforms-feeds/"
-            }
-          ],
-          "channel": "Startups",
-          "published": "2026-12-30T12:55:00+00:00"
-        },
-        {
-          "title": "Neura-Gründer als Jungunternehmer des Jahres",
-          "text": "David Reger hat Neura Robotics aufgebaut, das mit Milliarden Euro bewertet ist. Er setzt auf physische KI.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/technik/ki/robotik-so-schaffte-neura-gruender-david-reger-den-aufstieg/100275613.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-30T12:54:00+00:00"
-        },
-        {
-          "title": "Zwölf deutsche Einhörner im Jahr 2026",
-          "text": "Zwölf Startups aus dem Ökosystem knackten die Marke von einer Milliarde Dollar. Im Vorjahr waren es fünf.",
+          "title": "Entourage World übernimmt The Icon League",
+          "text": "Die Münchner Sportplattform Entourage World übernimmt die Icon League zum 31. Dezember 2026. Toni Kroos steigt aus.",
           "sources": [
             {
               "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/die-unicorns-von-morgen-auf-diese-9-deutschen-startups-setzen-top-investoren-fuer-2027/65nfz38/"
+              "url": "https://www.businessinsider.de/gruenderszene/toni-kroos-icon-league-wechselt-den-besitzer-das-aendert-sich/18p80t9/"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/fussball/ende-des-hypes-icon-league-vor-dem-aus,icon-league-vor-dem-aus-100.html"
             }
           ],
           "channel": "Startups",
-          "published": "2026-12-30T10:00:00+00:00"
+          "published": "2026-12-31T11:29:30+00:00"
         }
       ]
     },
@@ -170,40 +142,48 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Wirtz trifft: Liverpool dreht Spiel gegen Fulham",
-          "text": "Liverpool gewinnt nach 0:2-Rückstand 5:2. Ein brutales Foul ermöglichte das Comeback.",
+          "title": "Scharfenberg gewinnt Podest bei Vierschanzentournee",
+          "text": "Scharfenberg springt in Garmisch aufs Podest und schreibt Tournee-Geschichte. Die Springer um Geiger blieben in der Qualifikation zurück.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html"
-            }
-          ],
-          "channel": "Sport",
-          "published": "2026-12-30T23:35:07.642000+01:00"
-        },
-        {
-          "title": "Norwegen gewinnt Biathlon-Weltcup auf Schalke",
-          "text": "In der Arena Schalke siegt die norwegische Mannschaft. Der Wettbewerb fand im Rahmen des Biathlon-Events statt.",
-          "sources": [
+              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-garmisch-partenkirchen-frauen,vierschanzentournee-weltcup-garmisch-partenkirchen-bericht-frauen-100.html"
+            },
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/biathlon/norwegen-schnappt-sich-sieg-in-der-arena,world-team-challenge-100.html"
-            }
-          ],
-          "channel": "Sport",
-          "published": "2026-12-30T19:50:00+01:00"
-        },
-        {
-          "title": "Schauspielerin Gudrun Ritter gestorben",
-          "text": "Die Berliner Theater- und Filmschauspielerin ist im Alter von 90 Jahren gestorben.",
-          "sources": [
+              "url": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html"
+            },
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html"
+              "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner-qualifikation-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-qualifikation-maenner-100.html"
             }
           ],
           "channel": "Startseite",
-          "published": "2026-12-30T19:32:46.492000+01:00"
+          "published": "2026-12-31T16:10:56.465000+01:00"
+        },
+        {
+          "title": "Lawine in Kaschmir verschüttet mindestens 65 Menschen",
+          "text": "Schneefälle haben im indisch kontrollierten Teil Kaschmirs Ortschaften von der Außenwelt abgeschnitten.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2026-12-31T20:18:26.950000+01:00"
+        },
+        {
+          "title": "Eva Lys sagt Australian Open ab",
+          "text": "Die Tennisspielerin leidet an Arthritis und fehlt bei den Australian Open.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/tennis/eva-lys-sagt-fuer-australian-open-ab,eva-lys-absage-australian-open-100.html"
+            }
+          ],
+          "channel": "Sport",
+          "published": "2026-12-31T11:00:48.184000+01:00"
         }
       ]
     }
