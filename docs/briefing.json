@@ -1,33 +1,45 @@
 {
-  "date": "2027-01-01",
-  "lead": "Deutschland hat das Jahr 2027 begrüßt, Bundeskanzler Merz hat in seiner Neujahrsansprache zu Zuversicht aufgerufen. Im Nahen Osten und bei den Zöllen der USA spitzt sich die Lage zu.",
+  "date": "2027-01-02",
+  "lead": "USA und Israel haben neue Angriffe auf Iran gestartet, der Konflikt eskaliert weiter. Zugleich ist die Waffenruhe zwischen Russland und der Ukraine offiziell beendet.",
   "sections": [
     {
       "name": "Weltpolitik",
       "items": [
         {
-          "title": "Iran-Konflikt: USA beraten über weitere Schritte",
-          "text": "US-Sicherheitsberater besprechen laut Handelsblatt weitere Schritte gegen Iran, die Ölpreise steigen deutlich. Irans Außenminister warnt die USA.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html"
-            }
-          ],
-          "channel": "Top-Themen",
-          "published": "2026-12-31T14:24:33+00:00"
-        },
-        {
-          "title": "Größter Gefangenenaustausch im Ukraine-Krieg",
-          "text": "Ukraine und Russland haben den bislang größten Austausch von Soldaten aus der Gefangenschaft abgeschlossen.",
+          "title": "USA und Israel greifen Iran an",
+          "text": "Die USA und Israel haben Ziele in Iran angegriffen, aus mehreren Großstädten werden Explosionen gemeldet. Israel und die USA bestätigen eine neue Angriffswelle.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+              "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+            },
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-31T12:11:31.253000+01:00"
+          "published": "2027-01-02T05:47:17.972000+01:00"
+        },
+        {
+          "title": "Waffenruhe in der Ukraine beendet",
+          "text": "Die Waffenruhe zwischen Russland und der Ukraine ist offiziell ausgelaufen, in Kiew wurde Raketenalarm ausgelöst. Die Ukraine meldet zahlreiche russische Angriffe vor Ende der Waffenruhe.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-raketenalarm-in-kiew-kurz-nach-ende-der-neujahrs-waffenruhe/27982126.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2027-01-02T06:47:44.472000+01:00"
         }
       ]
     },
@@ -35,32 +47,28 @@
       "name": "Deutschland",
       "items": [
         {
-          "title": "Neujahrsansprache von Kanzler Merz",
-          "text": "Merz ruft zu Zuversicht und Zusammenhalt auf und hält an den Reformen bei Rente, Gesundheit und Soziales fest.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html"
-            }
-          ],
-          "channel": "inland",
-          "published": "2026-12-31T18:07:55.796000+01:00"
-        },
-        {
-          "title": "Cyberangriff auf Brandenburger Landtag",
-          "text": "Ein mutmaßlicher Cyberangriff betrifft den Landtag. Auch das Berliner Abgeordnetenhaus könnte betroffen sein.",
+          "title": "Cyberangriffe treffen deutsche Politik",
+          "text": "Landtage und ein CDU-Tool sind von Cyberangriffen betroffen. Die Bundespolitik debattiert parallel über den EU-Emissionshandel.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cyberangriffe-treffen-politik-landtage-und-cdu-betroffen/100137034.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-31T18:11:13+00:00"
+          "published": "2027-01-01T13:22:00+00:00"
+        },
+        {
+          "title": "Debatte über Böllerverbot nach Silvester",
+          "text": "Die unterschiedliche Bilanz der Silvesternacht lässt die Debatte über ein Böllerverbot wieder aufleben.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
+            }
+          ],
+          "channel": "inland",
+          "published": "2027-01-01T18:38:20.640000+01:00"
         }
       ]
     },
@@ -68,52 +76,52 @@
       "name": "Wirtschaft & Märkte",
       "items": [
         {
-          "title": "Trump erhöht Zölle auf kanadische Autos",
-          "text": "Die Zölle auf Autos aus Kanada steigen auf 35 Prozent, auch wichtige Autoteile sollen betroffen sein.",
+          "title": "BMW und Mercedes rufen in China zurück",
+          "text": "Rund 770.000 Autos müssen in China zurückgerufen werden, bei BMW wegen Brandgefahr, bei Mercedes wegen Bremsschläuchen.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-31T21:56:29+00:00"
+          "published": "2027-01-01T08:28:36+00:00"
         },
         {
-          "title": "Zölle auf Kupfer lassen Preise steigen",
-          "text": "Ab Januar 2027 fallen 15 Prozent Zoll an, später 30 Prozent. Die Rohstoffpreise reagierten deutlich.",
+          "title": "Luxuskonzerne verlieren 250 Milliarden Euro",
+          "text": "LVMH, Kering und Hermès haben zusammen stark an Börsenwert verloren. Als Gründe werden geopolitische Krisen und fehlende Käufer nach Preiserhöhungen genannt.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
+              "url": "https://www.handelsblatt.com/unternehmen/luxusbranche-lvmh-kering-und-hermes-verlieren-fast-250-milliarden-euro-an-wert/100276275.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-31T07:19:53+00:00"
+          "published": "2027-01-01T13:46:51+00:00"
         },
         {
-          "title": "Wall Street schließt 2026 mit Verlusten",
-          "text": "Dow, S&P 500 und Nasdaq verlieren zum Jahresende, während die Ölpreise steigen.",
+          "title": "Country Garden setzt Zahlungen aus",
+          "text": "Der chinesische Immobilienkonzern stoppt erneut Zahlungen auf Auslandsschulden. Das Unternehmen befindet sich in einem Umschuldungsjahr.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html"
+              "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-chinesischer-immobilienriese-country-garden-setzt-erneut-zahlungen-aus/100281360.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-31T21:33:23+00:00"
+          "published": "2027-01-01T08:47:55+00:00"
         },
         {
-          "title": "Einhell holt Batterieproduktion nach Europa",
-          "text": "Der bayerische Werkzeughersteller baut ein neues Batteriewerk in Ungarn auf.",
+          "title": "Unternehmensanleihen gewinnen an Attraktivität",
+          "text": "Die Renditen von Unternehmensanleihen sind gestiegen, unter anderem wegen neuer Anleihen von Hyperscalern. Experten sehen mehr Chancen als Risiken.",
           "sources": [
             {
               "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/technologie-einhell-holt-die-produktion-aus-china-zurueck-nach-europa/100276496.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/anleihen/anleihen-laesst-sich-mit-firmenbonds-2027-geld-verdienen/100274061.html"
             }
           ],
           "channel": "Top-Themen",
-          "published": "2026-12-31T11:59:19+00:00"
+          "published": "2027-01-01T11:49:27+00:00"
         }
       ]
     },
@@ -121,20 +129,16 @@
       "name": "Startup-Szene",
       "items": [
         {
-          "title": "Entourage World übernimmt The Icon League",
-          "text": "Die Münchner Sportplattform Entourage World übernimmt die Icon League zum 31. Dezember 2026. Toni Kroos steigt aus.",
+          "title": "Deutschlands jüngste Einhörner planen 2027",
+          "text": "Nach einem erfolgreichen Jahr 2026 kündigen neue Milliardenfirmen wie Quantum Systems, Isar Aerospace und Proxima Fusion große Pläne an.",
           "sources": [
             {
-              "name": "Gründerszene",
-              "url": "https://www.businessinsider.de/gruenderszene/toni-kroos-icon-league-wechselt-den-besitzer-das-aendert-sich/18p80t9/"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/fussball/ende-des-hypes-icon-league-vor-dem-aus,icon-league-vor-dem-aus-100.html"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/start-ups/start-ups-das-planen-deutschlands-juengste-einhoerner-im-neuen-jahr/100271892.html"
             }
           ],
-          "channel": "Startups",
-          "published": "2026-12-31T11:29:30+00:00"
+          "channel": "Top-Themen",
+          "published": "2027-01-01T13:55:35+00:00"
         }
       ]
     },
@@ -142,48 +146,40 @@
       "name": "Sport & Gesellschaft",
       "items": [
         {
-          "title": "Scharfenberg gewinnt Podest bei Vierschanzentournee",
-          "text": "Scharfenberg springt in Garmisch aufs Podest und schreibt Tournee-Geschichte. Die Springer um Geiger blieben in der Qualifikation zurück.",
+          "title": "Gedenken an Opfer von Crans-Montana",
+          "text": "Bei einer Trauerfeier erinnerten Überlebende und Angehörige an die Opfer des Brandes in Crans-Montana.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-garmisch-partenkirchen-frauen,vierschanzentournee-weltcup-garmisch-partenkirchen-bericht-frauen-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html"
-            },
-            {
-              "name": "Tagesschau",
-              "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner-qualifikation-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-qualifikation-maenner-100.html"
-            }
-          ],
-          "channel": "Startseite",
-          "published": "2026-12-31T16:10:56.465000+01:00"
-        },
-        {
-          "title": "Lawine in Kaschmir verschüttet mindestens 65 Menschen",
-          "text": "Schneefälle haben im indisch kontrollierten Teil Kaschmirs Ortschaften von der Außenwelt abgeschnitten.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html"
             }
           ],
           "channel": "ausland",
-          "published": "2026-12-31T20:18:26.950000+01:00"
+          "published": "2027-01-01T18:45:53.306000+01:00"
         },
         {
-          "title": "Eva Lys sagt Australian Open ab",
-          "text": "Die Tennisspielerin leidet an Arthritis und fehlt bei den Australian Open.",
+          "title": "Großbritannien verschärft Tabakverkauf",
+          "text": "In Großbritannien ist ein Gesetz in Kraft getreten, das den Tabakverkauf für jüngere Jahrgänge verbietet. Ziel ist eine langfristig rauchfreie Gesellschaft.",
           "sources": [
             {
               "name": "Tagesschau",
-              "url": "https://www.sportschau.de/tennis/eva-lys-sagt-fuer-australian-open-ab,eva-lys-absage-australian-open-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+            }
+          ],
+          "channel": "ausland",
+          "published": "2027-01-01T17:09:13.402000+01:00"
+        },
+        {
+          "title": "Deimel ersetzt Paschke im Skispringen",
+          "text": "Im Skispringen rückt der Youngster Deimel für Paschke ins Team, die Vierschanzentournee geht weiter.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html"
             }
           ],
           "channel": "Sport",
-          "published": "2026-12-31T11:00:48.184000+01:00"
+          "published": "2027-01-01T19:51:20.937000+01:00"
         }
       ]
     }
